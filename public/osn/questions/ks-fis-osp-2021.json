@@ -1,0 +1,51 @@
+[
+  {
+    "id": "klorofil-fis-osp-2021-q1",
+    "number": 1,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah balok bermassa m1 diletakkan di atas bidang miring licin bermassa M dengan sudut kemiringan θ. Sistem balok dan bidang miring tersebut kemudian diletakkan di atas lantai yang licin. Balok lain bermassa m2 dihubungkan dengan balok m1 melalui sistem katrol ringan, licin dan tali tak bermassa seperti pada gambar. Bila percepatan gravitasi g, hitung percepatan bidang miring M terhadap lantai. Asumsikan m2 bergerak turun, balok m1 dan bidang miring selalu kontak, dan tali selalu tegang.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2021-q2",
+    "number": 2,
+    "type": "essay",
+    "stemHtml": "<p>Sistem rem antiterkunci atau Anti-Lock Braking System (ABS) adalah suatu sistem pengereman untuk mencegah terjadinya &quot;penguncian&quot; roda ketika dilakukan pengereman mendadak/keras. Ketika pengereman mendadak terdeteksi oleh sistem ABS, torka efektif pengereman yang dikerjakan pada roda mobil dikurangi (dengan cara &quot;digetarkan&quot;) sehingga perlambatan mobil akan dimaksimalkan dan tidak terjadi slip antara ban dengan jalan. Dengan demikian, tingkat kecelakaan dapat berkurang, penyetiran mobil tetap terkendali, dan jarak pengereman lebih singkat. Pada soal ini, kita tinjau sebuah mobil bermassa M dengan 4 roda berjari-jari r dengan beban identik. Koefisien gaya gesek statis dan kinetis roda dengan jalan adalah μs dan μk. Ketika mobil direm, torka pengereman sebesar τf diaplikasikan pada setiap roda. Anggap massa roda jauh lebih kecil dari massa mobil, dan anggap roda benda pejal. a. Buatlah sketsa grafik perlambatan mobil a terhadap torka pengereman τf yang diaplikasikan! Cari juga kondisi τf di mana perlambatan maksimum terjadi, dan nyatakan dalam variabel μs, μk, M, r dan percepatan gravitasi g! b. Hitunglah perbandingan jarak pengereman η= sABS/sτf,maks di mana sABS adalah jarak pengereman oleh sistem ABS, dan sτf,maks adalah jarak pengereman dengan torka τf maksimal (tanpa sistem ABS), jika diketahui μs= 1 dan μk= 0,5.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2021-q3",
+    "number": 3,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah partikel bermassa M dengan kecepatan awal v0 menumbuk sistem yang terdiri dari dua batang identik homogen A dan B bermassa m dan memiliki panjang L. Batang A awalnya diletakkan secara horizontal dan batang B membentuk sudut α terhadap horizontal seperti gambar di bawah. Batang A dan B dihubungkan oleh sebuah sendi/engsel licin yang massanya dapat diabaikan dan dapat bergerak bebas. Diketahui tumbukan ini terjadi di atas meja datar licin dan berlangsung secara elastis sempurna. Partikel tepat menumbuk ujung kiri batang A secara tegak lurus. Tentukan: a. kecepatan partikel sesaat setelah tumbukan! b. syarat perbandingan M/m agar partikel berbalik arah setelah tumbukan! Sekarang tinjau gerakan sistem batang dalam kerangka pusat massa kedua batang. Untuk soal bagian c dan d, ambil nilai α= π/2 rad dan M= m. Tentukan: c. kecepatan masing-masing batang sesaat setelah tumbukan dalam kerangka pusat massa kedua batang! Setelah tumbukan, sudut antara kedua batang akan berubah terhadap waktu, namun tidak akan lebih kecil dari suatu sudut minimum θm. Terdapat juga kondisi dimana kedua batang akan sejajar. Tentukan: d. nilai θm!</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2021-q4",
+    "number": 4,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah sistem terdiri dari tiga buah partikel yang masing-masing bermassa m1 = m, m2 = 2m dan m3 = 3m. Ketiga partikel dihubungkan oleh tiga buah batang tegar/kaku identik tak bermassa dengan panjang L sehingga ketiganya berada pada titik-titik sudut segitiga sama sisi. Pada saat awal (t= 0), pusat massa sistem berada pada ketinggian yo dari tanah dengan orientasi seperti pada gambar. Sistem kemudian dilemparkan dengan laju pusat massa v0, sudut elevasi α, dan laju angular ω0. Diketahui percepatan gravitasi adalah g dan abaikan hambatan udara. Tentukan: a. kecepatan awal masing-masing partikel! b. ω0 agar pada saat pusat massa berada di titik tertinggi lintasannya, orientasi sistem sama seperti keadaan awal! Nyatakan dalam v0, g, dan α. c. posisi partikel m1 sebagai fungsi dari waktu!</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2021-q5",
+    "number": 5,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah pesawat akan terbang dari Bumi menuju Mars dan akhirnya kembali ke Bumi. Asumsikan bahwa lintasan Bumi dan Mars mengelilingi Matahari berbentuk lingkaran, masing-masing dengan jari-jari lintasan Rb= 1 AU = 150 juta km dan Rm= 1,52 AU. Periode orbit Bumi mengitari Matahari adalah 1 tahun. Pesawat tersebut bergerak karena pengaruh gravitasi Matahari dengan lintasan berbentuk tangensial terhadap masing-masing orbit (saat berangkat dan tiba di kedua planet) sedemikian sehingga saat di Bumi pesawat tersebut berada pada titik perihelion (terdekat dari Matahari), sedangkan saat di Mars pesawat tersebut berada pada titik aphelion (terjauh dari Matahari). Asumsikan bahwa pengaruh pesawat terhadap gerak Bumi saat tepat meninggalkan atau tepat tiba di Bumi dapat diabaikan. Demikian juga dengan pengaruh pesawat terhadap gerak Mars. Asumsikan pula bahwa jari-jari ukuran Bumi maupun Mars dapat diabaikan, jika dibandingkan dengan jarak kedua planet ke Matahari. a. Tentukan waktu yang dibutuhkan pesawat untuk pergi dari Bumi ke Mars! b. Saat pesawat tepat meninggalkan Bumi, tentukan jarak antara Bumi - Mars, agar kemudian tepat tiba di Mars sesuai dengan lintasan yang diinginkan di atas! c. Tentukan pula jarak antara Bumi - Mars saat pesawat tepat tiba di Mars. d. Ketika pesawat akan meninggalkan Mars, pesawat tersebut perlu menunggu sejumlah waktu tertentu terhitung sejak tiba di Mars, agar ketika tepat meninggalkan Mars, pesawat tersebut dapat tepat tiba di Bumi kembali. Tentukan waktu minimal yang diperlukan, sejak pesawat meninggalkan Bumi hingga tepat kembali tiba di Bumi!</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2021-q6",
+    "number": 6,
+    "type": "essay",
+    "stemHtml": "<p>Poros berulir (lead screw) adalah suatu jenis perangkat sederhana yang mengubah gerakan rotasi ke gerakan translasi. Salah satu penggunaannya adalah untuk dongkrak mobil. Pada soal ini, kita meninjau suatu poros berulir dengan jarak ulir d. jari-jari r, dan koefisien gesekan μ. Poros ini diputar dengan torka sebesar τ untuk mengangkat suatu beban bermassa M secara vertikal (lihat gambar). a. Tentukan torka minimum yang diperlukan untuk mengangkat beban tersebut! Nyatakan jawaban kalian dalam parameter M, d, r, μ, dan percepatan gravitasi g. b. Efisiensi mekanik perangkat tersebut adalah η= EP/W di mana EP adalah perubahan energi potensial massa, dan W adalah usaha yang dikeluarkan untuk mengangkat massa tersebut. Tentukan efisiensi mekanik η dari perangkat tersebut dalam parameter d, r, dan μ! Hitung juga nilainya jika diketahui d= 2 × 0,1 cm, r= 1 cm, dan μ= 0,2. c. Fitur self-locking pada poros berulir adalah sebagai berikut: setelah massa mencapai suatu ketinggian yang diinginkan, torka putaran T dapat &quot;dilepas&quot; dan massa akan tetap berada pada ketinggian tersebut dan tidak tergelincir&quot; turun. Carilah kondisi supaya self-locking dapat terjadi dinyatakan dalam d, r, dan μ! Apakah poros dengan nilai numerik pada soal (b) memiliki fitur self-locking? d. Carilah kondisi pada nilai efisiensi mekanik η untuk memiliki fitur self-locking!</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2021-q7",
+    "number": 7,
+    "type": "essay",
+    "stemHtml": "<p>Dua planet bermassa M1, dan M2, dengan jarak r saling berevolusi terhadap pusat massa mereka secara melingkar. Suatu massa m yang terletak pada pemukaan planet M, beradius R mengalami gaya non- inersial (fiktif) yang memodifikasi percepatan massa tersebut. Anggap massa m sangat kecil (m&lt; M1, M2) dan abaikan segala efek rotasi planet M1. a. Tuliskan vektor gaya fiktif yang dirasakan oleh massa m! Nyatakan jawaban kalian dalam parameter m, M2, r, konstanta gravitasi G, dan vektor satuan arah. b. Dengan mengasumsikan R≪r, percepatan radial (searah dengan R) yang dirasakan oleh massa m pada permukaan planet M, memiliki bentuk sebagai aR= −g+ AR r3 dimana g= GM1/R2 adalah percepatan gravitasi pada permukaan planet M. Carilah bentuk A, dan nyatakan dalam parameter M2, G, dan sudut azimuth! Petunjuk: untuk memudahkan penyelesaian, nyatakan langkah-langkah Anda dalam unit vektor R̂ dan î. c. Kita juga dapat mendefinisikan energi potensial pada massa m dalam bentuk: EP= Bh+ C(R+ h)2 dimana h= 0 adalah permukaan planet M1. Carilah bentuk B dan C, dan nyatakan dalam m, g, M2, r, G, dan ψ! d. Jika planet M1 tertutupi semuanya oleh air, maka tinggi permukaan air laut berubah terhadap sudut azimuth. Estimasikan perbedaan ketinggian air Δh= hmax−hmin, dan nyatakan jawaban Anda dalam parameter r, R, dan perbandingan massa planet η= M1/M2! Anggap h≪R. Hitung juga nilai numeriknya untuk sistem Bumi - Bulan dengan η= 80, R= 6400 km, dan r= 60R!</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  }
+]

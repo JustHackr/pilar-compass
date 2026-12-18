@@ -1,0 +1,37 @@
+[
+  {
+    "id": "klorofil-fis-osn-2017-q1",
+    "number": 1,
+    "type": "essay",
+    "stemHtml": "<p>GERAKAN KUMBANG DI PINGGIR PIRINGAN Sebuah piringan lingkaran (massa M, jari-jari a) digantung pada engsel/sumbu simetri mendatar tanpa gesekan yang melalui titik pusat piringan O (lihat gambar). Seekor kumbang K bermassa m bergerak merambat di tepian piringan dengan kelajuan konstan u. Piringan mula-mula O M dikondisikan dalam keadaan diam dahulu kemudian dilepas bersamaan dengan saat kumbang berada di titik terbawah a tepian piringan. Tentukan besar minimum kelajuan u yang u diperlukan agar kumbang akhirnya berhasil mencapai posisi tertinggi di tepian piringan tersebut. K</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osn-2017-q2",
+    "number": 2,
+    "type": "essay",
+    "stemHtml": "<p>KESETIMBANGAN DUMPBELL Sebuah pojokan terdiri dari dinding dan lantai yang membentuk sudut θ seperti ditunjukkan pada gambar di bawah. Sebuah dumbbell yang terdiri dari dua bola identik yang bermassa m dan terhubungkan oleh sebuah batang tak bermassa dengan panjang d. Dumbbell disimpan seperti pada gambar dan berada dalam posisi setimbang. Diketahui percepatan gravitasi adalah g dan anggap bola sebagai partikel titik. Abaikan semua gaya gesekan. Jln. Mr. Cokrokusumo No.54 RT.015/005, Kel. Cempaka, Kec. Cempaka, Kota Banjarbaru, Kalimantan Selatan, Kode Pos 70733 Arah Gravitasi dinding d θ rc Tentukanlah : a. Nilai sin θ dinyatakan dalam δ= rcd ⁄ . b. Nilai sin θ untuk kasus δ= rcd ⁄ . c. Besar masing-masing gaya yang diberikan dumbbel pada dinding dan lantai (dinyatakan dalam δ, m, dan g). d. Jenis keseimbangan dari system dumpbell tersebut.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osn-2017-q3",
+    "number": 3,
+    "type": "essay",
+    "stemHtml": "<p>RODA MELUNCUR Tinjau sebuah roda pejal dengan massa M, jari-jari a dan momen inersia I terhadap sumbu roda yang melewati pusat massanya (lihat gambar). Roda berputar disekitar sumbunya dengan kelajuan sudut konstan ω0, lalu dilepaskan pada posisi tegak di atas bidang lantai datar sehingga roda sempat tergelincir (slip) selama waktu τ lalu selanjutnya mulai menggelinding tanpa slip. Diketahui koefisien gesek antara roda dengan bidang lantai datar adalah μ. ω0 M a I μ a. Tentukan besar τ dan kecepatan pusat massa roda v saat menggelinding. Buat sketsa grafik hubungan antara gaya F yang bekerja, kecepatan v dan kecepatan sudut ω terhadap waktu t. b. Katakan roda dalam soal (a) di atas memiliki kelajuan pusat massa awal v0 selain kelajuan sudut ω0 sehingga roda mulai menggelingding tanpa slip tepat pada saat t = τ. Tentukan nilai τ tersebut dan kelajuan pusat massa v(τ). Hitung besar energi kinetik yang hilang karena harus mengatasi gaya gesek agar tidak slip. c. Sekarang tinjau roda dalam soal (a) di atas yang telah memiliki kelajuan pusat massa awal v0 dan kelajuan sudut −ω0. Dalam kasus sekarang, roda tergelincir dulu selama τ dan kemudian menggelinding tanpa slip. Tentukan nilai τ tersebut dan kelajuan pusat massa v(τ).</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osn-2017-q4",
+    "number": 4,
+    "type": "essay",
+    "stemHtml": "<p>GERAK PLANET DI ANGKASA BERDEBU Sebuah planet yang massa m mengorbit Matahari yang bermassa M. Terdapat awan debu yang tersebar merata pada di luar angkasa dengan kerapatan ρ termasuk diantara planet tersebut dan matahari. Diketahui bahwa konstanta gravitasi umum adalah G serta pengaruh gesekan dan tumbukan antara partikel debu dan planet dapat diabaikan. m M r ρ a. Tunjukkan bahwa awan debu memberikan penambahan gaya gravitasi planet terhadap Matahari yang sebanding dengan jarak planet dan Matahari r dalam bentuk F′ = kmr. Tentukan nilai konstanta k. Jln. Mr. Cokrokusumo No.54 RT.015/005, Kel. Cempaka, Kec. Cempaka, Kota Banjarbaru, Kalimantan Selatan, Kode Pos 70733 b. Tinjau kasus dimana planet bergerak dengan momentum sudut yang konstan sebesar L. L juga merupakan nilai momentum sudut jika planet bergerak melingkar dengan jari-jari ro. Tentukan persamaan gerak planet dalam arah radial yang menghubungkan r0, L, G, M, m, dan k. c. Tentukan periode revolusi planet mengelilingi Matahari jika diasumsikan orbit planet adalah lingkaran. Nyatakan jawaban dalam L, m, dan r0. d. Pada suatu ketika planet mengalami sedikit simpangan kecil pada arah radial sehingga orbitnya terganggu. Tunjukkan bahwa planet mengalami gerak osilasi harmonik sederhana pada arah radial. e. Asumsikan nilai F′ cukup kecil jika dibandingkan dengan gaya tarik Matahari. Tunjukkan bahwa orbit planet membentuk “precessing ellipse”. Hint : gerakan precessing ellipse adalah gerakan dengan bentuk dasar elips, namun sumbu elips tersebut juga ikut berputar (lihat gambar di bawah). Anda tidak perlu menggunakan persamaan elips untuk mengerjakan soal ini. f. Tunjukkan waktu yang dibutuhkan planet untuk kembali ke titik semula (titik sebelum mengalami simpangan) untuk pertama kalinya. Nyatakan jawaban dalam L, m, k, dan r0, g. g. Apakah arah putar dari sumbu elips sama gerakan precessing ellipse searah atau berlawanan arah kecepatan sudut planet? Jelaskan.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osn-2017-q5",
+    "number": 5,
+    "type": "essay",
+    "stemHtml": "<p>GERAKAN ELEKTRON DAN RADIASI LARMOR Sebuah bola pejal berjari-jari R memiliki muatan total Q dengan persebaran densitas muatan merata. Sebuah elektron bermuatan – e bermassa m dan bergerak bebas di daerah dalam dalam dan luar bola tersebut. Elektron tersebut bergerak membentuk orbit lingkaran pada jarak r dari pusat bola. Dalam gerakannya, elektron tersebut dipercepat dengan gaya sentripetal sehingga akan terjadi radiasi P yang dapat dinyatakan dengan P= Cξan dimana C adalah konstanta tak berdimensi dengan nilai C = 1/6π, ξ adalah konstanta fisik sebagai fungsi dari muatan Q, laju cahaya c, dan permitivitas ruang vakum εo, serta a adalah percepatan muatan dan n konstanta tak berdimensi. Persamaan di atas dikenal sebagai Lamor Formula. e− R e− r e− Q e− Sebelumnya, abaikan radiasi pada soal berikut. a. Ambil r &lt; R, tentukan periode T gerak orbit elektron (nyatakan dalam r, R, Q, e, m, dan εo)! b. Ambil r &gt; R, tentukan periode T gerak orbit elektron (nyatakan dalam r, R, Q, e, m, dan εo)! c. Asumsikan elektron berada pada posisi diam di r = 2R, tentukan kelajuan elektron saat melewati titik pusat bola bermuatan (nyatakan dalam R, Q, e, m, dan εo)! Sekarang radiasi tak diabaikan d. Tentukan ekspresi ξ(q, c, ε0) dan n, lalu tentukan formula Larmor P di atas (nyatakan dalam R, Q, e, m, dan εo)! Asumsikan bentuk orbit setelah mengalami radiasi tetap berbentuk lingkaran dan jari- jari orbit tersebut berubah sebesar |∆r| ≪ r. e. Ambil &lt; R , tentukan perubahan jari-jari orbit ∆r dalam satu orbit (nyatakan dalam r, R, Q, e, m, εo,dan c)! f. Ambil &gt; R , tentukan perubahan jari-jari orbit ∆r dalam satu orbit (nyatakan dalam r, R, Q, e, m, εo,dan c)! g. Tentukan waktu yang dibutuhkan elektron untuk jatuh dari orbit r= R ke orbit r= R/2. Jln. Mr. Cokrokusumo No.54 RT.015/005, Kel. Cempaka, Kec. Cempaka, Kota Banjarbaru, Kalimantan Selatan, Kode Pos 70733</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  }
+]

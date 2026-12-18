@@ -33,4 +33,17 @@ describe("osn catalog", () => {
     expect(loadOsnQuestions("../secret")).toEqual([]);
     expect(loadOsnQuestions("")).toEqual([]);
   });
+  it("includes ingested Klorofil Kimia/Fisika (757 Qs) and 18 TOKI Informatika papers", async () => {
+    const { loadOsnQuestions } = await import("@/lib/osn/loadQuestions");
+    const klorofil = OSN_PAPERS.filter((p) => p.id.startsWith("ks-"));
+    const toki = OSN_PAPERS.filter((p) => p.id.startsWith("toki-"));
+    expect(klorofil.length).toBe(46);
+    expect(klorofil.reduce((s, p) => s + p.questionCount, 0)).toBe(757);
+    expect(toki.length).toBe(18);
+    expect(toki.reduce((s, p) => s + p.questionCount, 0)).toBeGreaterThanOrEqual(300);
+
+    // Spot check loading JSON from public/osn/questions
+    expect(loadOsnQuestions("ks-kim-osk-2024").length).toBeGreaterThan(10);
+    expect(loadOsnQuestions("toki-osnk2025").length).toBeGreaterThan(10);
+  });
 });

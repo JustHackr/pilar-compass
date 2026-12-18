@@ -1,0 +1,212 @@
+[
+  {
+    "id": "klorofil-fis-osk-2022-q1",
+    "number": 1,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah bola dilempar ke atas secara vertikal dengan kecepatan awal v0 = 7 m/s dari ketinggian awal h= 5m. Waktu yang dibutuhkan hingga bola mencapai tanah adalah .... detik.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2022-q2",
+    "number": 2,
+    "type": "essay",
+    "stemHtml": "<p>Ada 3 buah mobil A,B, dan C yang mula-mula diam dan berada pada posisi yang sama. Pada saat t= 0, mobil bergerak ke kanan dengan kecepatan konstan v0. Pada t= T, mobil B bergerak ke kanan dengan kecepatan awal v0 dan percepatan a. kemudian pada waktu t= 4T, mobil C bergerak ke kanan dengan kecepatan awal v0 dan percepatan 9a. Suatu saat, ketiga mobil tersebut tepat berada pada posisi yang sama. Agar hal ini dapat dipenuhi, hubungan antara v0, a, dan T dapat dinyatakan dalam bentuk n= v0/aT. Nilai n adalah ....</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2022-q3",
+    "number": 3,
+    "type": "essay",
+    "stemHtml": "<p>Titik M dan N berada pada garis lurus. Benda A bergerak dari M menuju N dengan kecepatan awal 18 m/s dan percepatan 2 m/s2 berlawanan arah geraknya. Benda B bergerak dari N ke M dengan kecepatan awal 12 m/s dan percepatan 3 m/s juga berlawanan arah geraknya. Sepanjang perjalanan, kedua titik pertemuan 2 kali dengan selang waktu antara kedua pertemuan 4 s. Jarak antara titik M dan N adalah ... m.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2022-q4",
+    "number": 4,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah proyektil ditembakkan ke udara dengan kelajuan v0 = 30 m/s sehingga memiliki jangkauan tembak maksimum. Peluru akan melewati dua titik yang tingginya h. Jika jarak dua titik tersebut, d= 18 meter, maka ketinggian h adalah ... m.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2022-q5",
+    "number": 5,
+    "type": "essay",
+    "stemHtml": "<p>Benda m berada di atas bidang miring M yang memiliki sudut θ (cos θ= 2/3 ). Semua permukaan licin. Tentukan perbandingan a/A, dengan a = percepatan m terhadap bidang miring, dan A = percepatan bidang miring terhadap tanah.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2022-q6",
+    "number": 6,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah partikel bermassa m= 3 kg diikat pada ujung tali tegar tak bermassa dengan panjang 2.4 m. Ujung tali satunya diporos tetap. Partikel tersebut diputar dengan kecepatan sudut konstan Ω sehingga bergerak dalam bidang horizontal. Sudut antara tali dan sumbu vertikal adalah θ. Percepatan gravitasi adalah g. Jika sudut konstan θ= θ0 dengan cos θ0 = 1 3 adalah sudut antara tali dengan garis vertikal sehingga massa berada pada bidang horizontal yang tetap. Maka besar sudut rotasi Ω adalah ... rad/menit.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2022-q7",
+    "number": 7,
+    "type": "essay",
+    "stemHtml": "<p>Benda bermassa m= 10 gram bergerak melingkar dipermukaan kerucut bagian dalam pada jarak d= 15 cm dari ujung kerucut yang sudut θ= 35° (tan 35° = 0.7) menuju sumbu vertikal (lihat gambar). Jika koefisien gesek μ= 0.3 dan akselerasi gravitasi g. frekuensi sudut terbesar dari gerak benda adalah ... rad/detik.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2022-q8",
+    "number": 8,
+    "type": "essay",
+    "stemHtml": "<p>Tinjau sebuah balok bermassa 1 kg yang awalnya bergerak 4 m/s dan kemudian didorong dengan gaya sebesar 10 N. Jika diketahui lantai licin, maka energi kinetik sistem setelah bergerak 1.5 detik adalah .... J.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2022-q9",
+    "number": 9,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah balok awalnya diam ditarik dengan gaya F= 50 N dengan sudut θ terhadap horizontal. Jika diketahui lantai kasar dengan koefisien gesek kinetis μ= 0.4, maka nilai cot θ agar benda mencapai energi kinetik maksimum setelah bergerak 3 m adalah ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2022-q10",
+    "number": 10,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah benda ketinggian awal 68 m dari permukaan tanah dilemparkan vertikal ke atas dengan kecepatan awal tertentu. Kecepatan benda pada saat di titik yang berada 35 m di bawah awal adalah dua kali kecepatan benda di posisi 35 m posisi di atas posisi awal. Ketinggian maksimum benda diukur dari permukaan tanah adalah ... m.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2022-q11",
+    "number": 11,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah partikel bermassa m= 3 kg bergerak pada lintasan bidang xy dengan persamaan x= x0 cos ω1t dan y= y0 cos ω2t. Diketahui x0 = 3,5 meter, y0 = 2 meter, ω1 = 3 rad/detik, ω2 = 7 rad/detik. Gaya yang bekerja pada partikel tersebut adalah gaya konservatif. Di titik asal O, besar EP= 0, suatu saat, partikel EP tersebut sama dengan 270 Joule. Besar EK pada saat tersebut adalah ... J.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2022-q12",
+    "number": 12,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah benda berada h meter di atas titik A meledak menjadi dua bagian dengan m2 = 1.5m1 pada arah yang berlawanan. Ketika m1 dan m2 mengenai tanah yang keduanya berjarak x terhadap titik A, tetapi selang waktu antara tumbukan m1 dan m2 adalah 2.5 s. Ketinggian awal h adalah... m.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2022-q13",
+    "number": 13,
+    "type": "essay",
+    "stemHtml": "<p>Benda m= 0.1 kg dijatuhkan tanpa kecepatan awal dari ketinggian awal h mengalami gaya gesek udara konstan F= 0.5 N. Saat mencapai permukaan tanah, bola memantulkan pinjaman sempurna kemudian ketinggian maksimum yang baru h′. Jika diketahui ketinggian maksimum bola terakhir 10% dari ketinggian awal, maka tumbukan bola dengan tanah sudah terjadi berapa kali ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2022-q14",
+    "number": 14,
+    "type": "essay",
+    "stemHtml": "<p>Tiga benda (dari kiri ke kanan bermassa αm, m, dan αm). Benda m diberi kecepatan awal v konstan seperti pada gambar. Agar terjadi 2 kali tumbukan, maka nilai α maksimum adalah ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2022-q15",
+    "number": 15,
+    "type": "essay",
+    "stemHtml": "<p>Gambar menampilkan sistem 3 bola identik. Bola ke-2 dan ke-3 dalam keadaan diam dan kontak satu sama lain. Bola 1 bergerak dengan kelajuan 0,75 v0(v0 =18 m/s) disepanjang garis yang melewati titik kontak bola-2 dan bola-3. Jika bola -1 menumbuk bola-2 secara elastik, kelajuan bola 2 setelah tumbukan adalah ... m/s.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2022-q16",
+    "number": 16,
+    "type": "essay",
+    "stemHtml": "<p>Nilai tan θ saat bermassa m dan panjang L berada dalam kondisi setimbang (α = 53 derajat, β = 30 derajat) ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2022-q17",
+    "number": 17,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah batang homogen (massa M dan panjang L) salah satu intinya diletakkan di tepi sebuah meja dalam posisi vertikal. Batang kemudian dibiarkan dari keadaan diam bergerak menuruni meja dengan ujung meja berbentuk seperempat lingkaran. Nilai sinθ saat benda terlepas dari ujung meja ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2022-q18",
+    "number": 18,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah mata uang logam (massa m =15 gram dan jari-jari r = 2 cm) menggelinding tanpa slip di meja datar dengan kecepatan 6 cm/detik. Energi kinetik yang dimiliki koin logam tersebut adalah... μJ.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2022-q19",
+    "number": 19,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah batang homogen bermassa m dan panjang diam dengan salah satu titik bertumpu pada lantai licin dan satu ujung lainnya bersandar pada dinding licin. Lantai dan dinding saling tegak lurus. Mula-mula batang vertikal dan mulai meluncur. Berapa cosθ, dimana θ sudut antara batang dan dinding pada saat ketika batang lepas dari dinding?</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2022-q20",
+    "number": 20,
+    "type": "essay",
+    "stemHtml": "<p>Mengetahui suatu batang membentuk sudut teta terhadap dinding dengan keadaan awal θ = 30°. Jika acuan potensial energi di lantai sama dengan nol, perbandingan energi kinetik dan potensial saat batang lepas dari dinding adalah ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2022-q21",
+    "number": 21,
+    "type": "essay",
+    "stemHtml": "<p>Bola pejal memiliki massa m dan radius R memiliki kecepatan pusat massa awal v0 ke kanan dengan kecepatan sudut ω0 ke luar bidang. Bola menggelinding slip lalu tanpa slip. Hitung kecepatan pusat massa bola setelah menggelinding tanpa slip!</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2022-q22",
+    "number": 22,
+    "type": "essay",
+    "stemHtml": "<p>Suatu bola bermassa m menabrak batang yang diam dengan massa M pada bagian ujungnya jika bola diam setelah tumbukan. Perbandingan energi kinetik bola sebelum tumbukan dengan energi kinetik translasi batang setelah tumbukan ....</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2022-q23",
+    "number": 23,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah benda (massa = m) diam di atas tanah dan diikatkan pada katrol (silider pejal) bermassa M = 3m (tali tidak kendur). Benda diangkat setinggi h = 45 cm dan dibiarkan tanpa kecepatan awal. Kecepatan akhir benda saat menyentuh tanah lagi adalah ... m/s.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2022-q24",
+    "number": 24,
+    "type": "essay",
+    "stemHtml": "<p>Suatu sistem pegas bermassa digantungkan secara vertikal. Dari keadaan setimbangnya, massa ditarik sejauh 2 cm sehingga mengalami osilasi dengan periode 3,14 detik. Apabila kemudian pegas disimpangkan sejauh 6 cm dari titik setimbangnya, maka periode osilasinya sekarang adalah ... detik.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2022-q25",
+    "number": 25,
+    "type": "essay",
+    "stemHtml": "<p>Dua pegas ringan dengan konstanta pegas k1 =30 N/m dan k2 = 14 N/m dihubungkan dengan balok bermassa 3m (m = 100 g) yang diletakkan di atas permukaan horizontal licin, seperti dibawa gambar . Pegas kendur saat di posisi setimbang. Hitung frekuensi gerak harmonik balok ... Hz.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2022-q26",
+    "number": 26,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah bandul bermassa m = 100 g dan panjang l = 5m terikat dengan pegas idekntik dengan konstanta pegas k = 0,1 N/m di kanan dan kiri bandul. Hitunglah periode osilasi bandul jika diberikan simpangan sudut kecil.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2022-q27",
+    "number": 27,
+    "type": "essay",
+    "stemHtml": "<p>Dua batang seragam yang identik a dan b masing-masing memiliki panjang l = 13 cm dan massa m =150 gram yang sama. Kedua batang disusun sehingga membentuk huhuf T di mana pusat massa batang a berada di ujung batang b. Jika sistem batang tersebut kemudian diberi sudut simpangan kecil, maka frekuensi osilasi batang adalah ... Hz.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2022-q28",
+    "number": 28,
+    "type": "essay",
+    "stemHtml": "<p>Suatu silinder pejal bermassa m = 500 g berada di atas papan bermassa M =100 g yang terhubung dengan pegas dengan konstanta k =20 N/m. Silinder menggelinding tanpa slip ketika bergerak relatif terhadap papan. Jika papan diberikan simpangan kecil, hitunglah periode osilasi papan.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2022-q29",
+    "number": 29,
+    "type": "essay",
+    "stemHtml": "<p>Seorang astronom amatir mengamati bahwa suatu planet yang tak dikenal di tata surya memiliki orbit berbentuk elips dengan sumbu semi mayornya 45 kali jari-jari revolusi Bumi. Jika saat mengamati planet yang berada di dekat Matahari, berapa tahun lagi planet tersebut dapat diamati pada posisi yang sama?</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2022-q30",
+    "number": 30,
+    "type": "essay",
+    "stemHtml": "<p>Asteroid kecil bergerak dengan kecepatan awal V dari tempat sangat jauh mendekati sebuah bintang bermassa M dan radius R. Seandainya lintasan asteroid tersebut tidak dibelokkan oleh gaya gravitasi bintang, maka jarak terdekat minimum asteroid dan bintang adalah b= 90R. Jika kelajuan minimum V agar tidak menabrak permukaan bintang adalah v0, maka dengan menyatakan dalam bentuk n= GM/Rv0 2. Maka nilai n = ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  }
+]

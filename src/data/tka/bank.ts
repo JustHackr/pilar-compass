@@ -1,5 +1,6 @@
 import { GRADE12_BI_QUESTIONS } from "@/data/tka/bi-questions";
 import { GRADE12_ELECTIVE_QUESTIONS } from "@/data/tka/elective-questions";
+import { GRADE12_EXTRA_ELECTIVE_QUESTIONS } from "@/data/tka/extra-elective-questions";
 import { GRADE12_EN_QUESTIONS } from "@/data/tka/en-questions";
 import { GRADE12_KIMIA_QUESTIONS } from "@/data/tka/kimia-questions";
 import { GRADE12_MATH_QUESTIONS } from "@/data/tka/questions";
@@ -27,6 +28,7 @@ const ALL_QUESTIONS: TkaQuestion[] = [
   ...GRADE6_MATH_QUESTIONS,
   ...GRADE9_BI_QUESTIONS,
   ...GRADE12_ELECTIVE_QUESTIONS,
+  ...GRADE12_EXTRA_ELECTIVE_QUESTIONS,
 ];
 
 export function questionsForSubject(

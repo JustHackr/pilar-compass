@@ -48,7 +48,11 @@ describe("tka catalog", () => {
       "sosiologi",
       "geografi",
       "sejarah",
+      "antropologi",
       "ppkn",
+      "bahasa_indonesia_lanjut",
+      "bahasa_inggris_lanjut",
+      "informatika",
     ]);
     expect(GRADE12_WAJIB.filter((s) => s.playable).map((s) => s.id)).toEqual([
       "matematika",
@@ -169,5 +173,15 @@ describe("tka catalog", () => {
     const study = questionById("en-o-09");
     expect(study?.image).toBe("/tka/en-study-tips.svg");
     expect(existsSync(join(process.cwd(), "public/tka/en-study-tips.svg"))).toBe(true);
+  });
+  it("unlocks the 4 verified G12 TKA electives with real skills, questions, and tryouts", async () => {
+    const { questionsForSubject, skillsForSubject } = await import("@/data/tka/bank");
+    const { tryoutsForSubject } = await import("@/data/tka/tryouts");
+    for (const id of ["bahasa_indonesia_lanjut", "bahasa_inggris_lanjut", "antropologi", "informatika"]) {
+      expect(isPlayableSubject("12", id)).toBe(true);
+      expect(skillsForSubject(id, "12").length).toBeGreaterThan(0);
+      expect(questionsForSubject(id, "12").length).toBeGreaterThanOrEqual(10);
+      expect(tryoutsForSubject("12", id).length).toBeGreaterThan(0);
+    }
   });
 });

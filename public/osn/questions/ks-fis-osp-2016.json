@@ -1,0 +1,51 @@
+[
+  {
+    "id": "klorofil-fis-osp-2016-q1",
+    "number": 1,
+    "type": "essay",
+    "stemHtml": "<p>BOLA MEMANTUL DI BIDANG MIRING Sebuah bola dilemparkan dengan kecepatan pada arah horisontal dari suatu puncak bukit yang memiliki sudut kemiringan θ terhadap horisontal. Setiap kali menumbuk permukaan bukit yang miring, tumbukan selalu bersifat elastik. Pada saat tumbukan ke n, bola tepat sampai di dasar bukit. Percepatan g mengarah vertikal ke bawah. v0 g θ a. Tentukan tinggi bukit (dinyatakan dalam v0, g, n, dan θ ). b. Hitung ketinggian puncak bukit tersebut jika θ= 300, v0 = 10 m/s, n = 10 kali dan g = 10 m/s2.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2016-q2",
+    "number": 2,
+    "type": "essay",
+    "stemHtml": "<p>MELEPAS MUATAN DI ANGKASA Sebuah pesawat ruang angkasa dikirim untuk mengamati sebuah planet berbentuk bola yang bermassa M dan berjari-jari R. Ketika pesawat tersebut menyalakan mesinnya sedemikian sehingga berada pada posisi diam terhadap planet tersebut dengan jarak d dari pusat planet tersebut (d &gt; R), pesawat tersebut menembakkan sebuah paket bermassa m dengan kecepatan awal v0. Massa m jauh lebih kecil daripada massa pesawat. Paket tersebut ditembakkan membentuk sudut θ terhadap garis radial yang menghubungkan pusat planet dan pesawat tersebut sehingga benda paket tersebut menyinggung permukaan planet. v0 M θ R d Tentukan: a. laju benda saat menyinggung permukaan planet. b. sudut θ agar paket tersebut tepat menyinggung permukaannyal c. kemudian untuk jarak d yang tetap, tentukan syarat untuk v0 (dinyatakan dalam G, M, R dan d) agar selalu ada sudut θ sedemikian sehingga paket tersebut dapat menyinggung planet.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2016-q3",
+    "number": 3,
+    "type": "essay",
+    "stemHtml": "<p>OSILASI SISTEM BATANG DAN MASSA KECIL DI ATAS PERMUKAAN SILINDER Gambar di bawah memperlihatkan sebuah papan pejal tipis homogen dengan panjang 2b dan massa M. Di kedua ujung papan dilekatkan massa m. Sistim papan ini dapat “menggelinding” (rolling) tanpa tergelincir (slip) di atas permukaan kasar suatu silinder yang berjari-jari a. Papan tersebut mula-mula setimbang, yaitu saat titik berat papan (titik G) tepat berada di titik puncak silinder tersebut (titik A), dan selanjutnya diberikan sedikit simpangan. Jika papan kemudian berosilasi dan θ adalah sudut AOC, tentukan besarnya periode osilasi kecil dari papan tersebut. m M G A C m a θ 2b O</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2016-q4",
+    "number": 4,
+    "type": "essay",
+    "stemHtml": "<p>TUMBUKAN DAN ROTASI Dua buah partikel dengan massa masing-masing adalah m dan M dihubungkan oleh sebuah batang tegar tak M bermassa dengan panjang l. Sistem berada pada suatu y meja mendatar licin dan membentuk sudut θ terhadap θ v0 garis vertikal seperti pada gambar. Sistem bergerak dengan laju pusat massa v0 dan laju angular ω0 = 0 m mendekati sebuah dinding vertikal licin. Jika koefisien restitusi tumbukan antara partikel 1 dengan dinding adalah e, tentukan: a. Kecepatan angular sistem sesaat setelah tumbukan. x b. Kecepatan partikel 1 dan partikel 2 sesaat setelah tumbukan.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2016-q5",
+    "number": 5,
+    "type": "essay",
+    "stemHtml": "<p>PELUNCUR BARANG Gambar di bawah memperlihatkan sebuah peluncur barang (slipway) yang sangat panjang, dan berbentuk bidang miring yang membentuk sudut β terhadap arah mendatar. Bidang miring tersebut dilengkapi dengan sangat banyak roda (roller) identik, dengan dua roda terdekat berada pada jarak d satu sama lain (lihat gambar). Semua roda tersebut memiliki sumbu-sumbu rotasi mendatar dan merupakan silinder-slinder baja pejal yang permukaannya diselubungi dengan lapisan karet yang tipis dan diabaikan massanya. Masing-masing silinder tersebut bermassa m dan berjari-jari r. Sebilah papan dengan massa M dan panjang jauh lebih besar daripada d, mulai dilepas dari puncak peluncur barang tersebut. Abaikan gesekan udara dan gesekan pada poros-poros roda tersebut. Tentukan kelajuan akhir (terminal speed) vmax papan tersebut. d m r β</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2016-q6",
+    "number": 6,
+    "type": "essay",
+    "stemHtml": "<p>MANIK-MANIK DI ATAS SEGITIGA Sebuah batang dengan massa M di-bengkok-an sehingga berbentuk siku-siku di B dengan sisi panjang AB adalah L seperti terlihat pada gambar di bawah. Dua buah manik– manik kemudian ditaruh pada kedua sisi batang tersebut dengan massa masing–masing m1 dan m2 , serta dihubungkan oleh sebuah benang tak bermassa dengan panjang l. Sudut antara lantai horizontal dengan sisi AB adalah θ. Abaikan semua gesekan pada semua kontak. B m1 α m2 L l A θ C Bila sistem di atas dalam keadaan setimbang, tentukan: a. Sudut α, yaitu sudut antara benang dan sisi panjang batang. b. Besar tegangan T pada benang. Dalam kasus umum, sistem tersebut tidak setimbang dimana nilai m2 &gt; m1. Jika batang ABC selama gerakannya diasumsikan tetap tegak, tentukan: c. Percepatan relatif setiap manik–manik terhadap batang sebagai fungsi α. d. Percepatan horizontal pusat massa batang, Ax , sebagai fungsi α. Jln. Mr. Cokrokusumo No.54 RT.015/005, Kel. Cempaka, Kec. Cempaka, Kota Banjarbaru, Kalimantan Selatan, Kode Pos 70733 e. Percepatan massa m1 terhadap lantai, a1, sebagai fungsi α. f. Percepatan massa m2 terhadap lantai, a2, sebagai fungsi α.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2016-q7",
+    "number": 7,
+    "type": "essay",
+    "stemHtml": "<p>TIGA BUAH SILINDER Tiga buah silinder identik masing-masing bermassa m dan jari-jari R disusun seperti pada gambar disamping (Anggap antara dua silinder bawah permukaannya hanya menyinggung). R m R R m m a. Apabila sistem dalam kondisi setimbang, tentukan nilai koefisien gesek statis minimum silinder dengan lantai! Asumsikan bahwa gesekan hanya terjadi pada permukaan silinder dengan lantai, sedangkan antar silinder bisa dianggap licin. Apabila kondisinya adalah ketiga silinder di atas memiliki permukaan yang licin, permukaan lantai juga licin, dan sistem ditahan agar tetap pada posisi seperti pada gambar di atas. Kemudian seketika sistem penahan dilepas dan ketiga silinder bebas bergerak. Tentukan: b. Besar percepatan silinder atas sesaat setelah sistem penahan dilepas. c. Besar gaya normal yang terjadi antar silinder sesaat setelah sistem penahan dilepas. Apabila kondisinya adalah tidak ada gaya gesek antar permukaan silinder, namun permukaan lantai sangat kasar sehingga ada gaya gesek yang cukup besar antara permukaan silinder dengan permukaan lantai. Sistem tiga silinder awalnya ditahan seperti pada gambar di atas kemudian seketika dilepaskan sehingga ketiga silinder Jln. Mr. Cokrokusumo No.54 RT.015/005, Kel. Cempaka, Kec. Cempaka, Kota Banjarbaru, Kalimantan Selatan, Kode Pos 70733 bergerak. Akibat adanya gaya gesek yang besar antara silinder dengan lantai, maka kedua silinder yang bawah akan mengalami gerakan tidak slip terhadap lantai. Tentukan: d. Besar percepatan silinder atas sesaat setelah sistem penahan dilepas. e. Besar gaya gesek yang terjadi antara permukaan silinder bawah dengan permukaan lantai.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  }
+]

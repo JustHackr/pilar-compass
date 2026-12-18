@@ -1,0 +1,58 @@
+[
+  {
+    "id": "klorofil-fis-osk-2019-q1",
+    "number": 1,
+    "type": "essay",
+    "stemHtml": "<p>Tumbukan Dua Pendulum Tinjau suatu sistem yang terdiri dari dua pendulum. Pendulum pertama bermassa M dengan panjang 2L dan pendulum kedua bermassa m dengan panjang L seperti terlihat pada gambar di bawah. Pendulum pertama dilepas dari sudut π/2 terhadap vertikal (di sebelah kiri porosnya) dan bertumbukan dengan pendulum kedua. Setelah tumbukan, pendulum pertama mencapai sudut π/2 (di sebelah kanan porosnya) sedangkan pendulum kedua sedemikian hingga berhasil berputar dengan lintasan berbentuk lingkaran penuh. Peristiwa ini diamati di suatu ruangan yang memiliki medan gravitasi g yang konstan dan berarah ke bawah. Penghubung setiap beban pendulum dengan porosnya adalah tali yang tidak elastis. Tentukan : a. Koefisien restitusi e. b. Perbandingan massa dari kedua pendulum ini, M/m. c. Bagaimana hasil bagian (a) dan (b) jika beban pada pendulum kedua adalah batang? Berapa tegangan maksimum batang? Diskusi : Mengapa penghubung setiap beban pendulum dengan porosnya haruslah tali? Jawabannya ada di gambar sistem, silahkan dipahami sendiri yah , intinya pada pendulum pertama haruslah tali, memang bisa berupa batang berporos, tapi ini tidak sesuai karena penghubung beban pada pendulum pertama sepertinya berupa sesuatu yang lurus dan tidak poros ditengahnya, ya ini cocok dengan tali, walaupun tidak disebutkan di naskah soal asli. Berbeda dengan pedulum kedua, baik batang ataupun tali, ini tetap bisa berlaku. Bagian (c) adalah modifikasi yang saya buat. Belajar Olimpiade Fisika dan Try Out Online Catatan : Naskah ini sedikit berbeda dengan naskah soal aslinya. Saya menambahkan berapa keterangan tambahan untuk memperjelas soal ini.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2019-q2",
+    "number": 2,
+    "type": "essay",
+    "stemHtml": "<p>Silinder Berongga di Pinggir Meja Sebuah silinder berongga berjari-jari r bermassa m berada di pinggir meja. Jika silinder itu jatuh menggelinding dari keadaan diam kemudian lepas dari meja pada sudut θ. Tentukan : a. Nilai θ tersebut dan b. Kecepatan pusat massa silinder saat itu! c. Bagaimana jika silinder berongga diganti dengan i. Silinder Pejal ii. Bola Berongga dengan kulit tipis iii. Bola Pejal Jari-jari setiap benda tetap sama yaitu r, tentukan hasil untuk bagian (a) dan (b) untuk setiap benda di atas! Diketahui percepatan gravitasi g dan arahnya ke bawah Petunjuk : Tinjau kasus umum untuk benda melingkar dengan momen inersia I= kmr2 θ</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2019-q3",
+    "number": 3,
+    "type": "essay",
+    "stemHtml": "<p>Balapan Empat Mobil Empat buah mobil masing-masing A, B, C, dan D melaju di jalan tol dua arah (timur-barat) dengan kecepatan konstan. Mobil A, mobil B, dan mobil C bergerak ke timur, sedangkan mobil D bergerak ke barat. Diketahui :  Mobil A menyalip mobil B pada pukul 10.00.  Mobil A menyalip mobil C pada pukul 11.00.  Mobil A berada pada posisi yang sama dengan mobil D pada pukul 12.00.  Mobil B berada pada posisi yang sama dengan mobil D pada pukul 14.00.  Mobil C berada pada posisi yang sama dengan mobil D pada pukul 16.00. a. Tentukan kapan mobil B menyalip mobil C! b. Ketika suatu rentang waktu tertentu di tinjau dari timur ke barat, urutan mobil berturut-turut adalah A–D–B–C, tentukan kapan ketika mobil B berada tepat ditengah- tengah antara mobil D dan C.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2019-q4",
+    "number": 4,
+    "type": "essay",
+    "stemHtml": "<p>Gerak Parabola Dua Benda Dua buah benda awalnya berada di atas permukaan tanah pada posisi yang sama (anggap sebagai benda titik). Pada saat t= 0 kedua benda diberi kecepatan, berturut-turut, sebesar v1 dan v2. Kecepatan benda pertama memiliki sudut θ1 terhadap horizontal dan kecepatan benda kedua memiliki sudut θ2 terhadap horizontal seperti tampak pada gambar. a. Tentukan syarat untuk besar kecepatan dan sudut pelemparan kedua benda agar minimal kecepatan dari kedua benda pernah saling tegak lurus sekali! b. Jika kejadian kecepatan kedua benda tegak lurus terjadi sebanyak dua kali. Tentukan interval waktu antara dua kejadian tersebut! c. Tentukan perpindahan benda pertama dari kejadian pertama ke kejadian kedua! d. Tentukan perpindahan benda kedua dari kejadian pertama ke kejadian kedua! v2 v1 θ2 θ1</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2019-q5",
+    "number": 5,
+    "type": "essay",
+    "stemHtml": "<p>Platform yang Bergerak Melingkar Pada suatu platform kerangka (bumi) yang berotasi pada sumbu O dengan kecepatan sudut ω0, terdapat platform A yang porosnya berjarak R dari pusat kerangka O. Asumsikan platform A berputar tanpa gesekan pada porosnya. Di atas platform A, terdapat beberapa orang yang tersebar di pinggiran platform, sehingga memiliki massa total M (anggap pusat massa benda tepat di atas poros) dan momen inersia I1. Pada awalnya, platform tersebut bergerak bersaman dengan kerangka (bumi), sehingga ωA,O = 0 (tidak ada gerak relatif antara platform A relatif terhadap kerangka O). Namun, jika ditinjau dari kerangka inersial (misalnya dari luar angkasa), platform A tersebut berotasi dengan kecepatan sudut |ω⃗⃗⃗A,I| = ω0, dan juga berevolusi terhadap pusat kerangka O. z ωA,I I1 A M O ω0 R Layaknya partikel-partikel angin topan yang berputar dan bergerak menuju pusatnya (di mana tekanan lebih rendah), orang-orang tersebut bergerak menuju pusat platform A, sehingga momen inersia platform A berkurang menjadi I2. Anggap pusat massa tidak berubah sepanjang perjalanan tersebut. Tentukan: Belajar Olimpiade Fisika dan Try Out Online a. Kecepatan sudut akhir platform A (ωA,O ′ ) relatif terhadap kerangka (bumi)! Nyatakan jawaban Anda dalam M, R, I1, I2, dan ω0! Apakah rotasinya searah atau berlawanan arah jarum jam? b. Energi yang harus dikeluarkan oleh orang-orang tersebut untuk mengubah momen inersia platform A dari I1 menjadi I2! Nyatakan jawaban Anda dalam M, R, I1, I2, dan ω0!</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2019-q6",
+    "number": 6,
+    "type": "essay",
+    "stemHtml": "<p>Benda Jatuh dari Atap Ruangan Berpegas Sebuah benda kecil bermassa m digantungkan pada atap ruangan dengan panjang tali yang dapat diabaikan. Ruangan tersebut bermassa M dan memiliki tinggi H serta berada di atas sebuah pegas dengan konstanta k. Sistem tersebut sedang berada dalam kondisi setimbang. Pada t= 0, tali penggantung dipotong sehingga benda m jatuh dengan percepatan g terhadap tanah. Asumsikan nilai M sangat besar. Tentukan waktu yang ditempuh benda hingga menumbuk lantai ruangan. (Petunjuk: untuk nilai x yang kecil, maka cos x≈1 −x2/2) M m g H k</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2019-q7",
+    "number": 7,
+    "type": "essay",
+    "stemHtml": "<p>Tiga Buah Partikel pada Lintasan Lingkaran Horizontal Tiga buah partikel A, B, dan C yang bermassa sama m dapat meluncur sepanjang lintasan lingkaran licin pada bidang horizontal seperti pada gambar. Partikel B dan C terhubung oleh suatu pegas dengan tetapan pegas k dan panjang naturalnya adalah R. Pada awalnya sistem B dan C berada dalam keadaan diam di sepanjang garis radial dan partikel A bergerak dengan laju v0. Jika koefisien restitusi tumbukan antara A dan B adalah e, tentukan panjang maksimum pegas selama gerakan! Belajar Olimpiade Fisika dan Try Out Online v0 A B k C R 2R</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2019-q8",
+    "number": 8,
+    "type": "essay",
+    "stemHtml": "<p>Karet pada Kerucut Terpancun Sebuah karet homogen memiliki massa m dan dapat dianggap seperti pegas yang memiliki konstanta elastisitas k. Ketika karet tersebut dalam kondisi tidak tertekan, karet tersebut berbentuk seperti cincin dengan jari-jari r (abaikan ukuran penampang lintang karet). Selanjutnya karet tersebut ditempatkan secara horizontal pada permukaan licin suatu kerucut terpancung dengan jari-jari atas r, jari-jari bawah R&gt; r, dan tinggi t. Percepatan gravitasi g ke bawah. Tentukan: a. Pertambahan jari-jari karet dinyatakan dalam m, g, k, r, R, dan t! b. Tinggi karet dari alas kerucut! Karet r t R Kerucut Terpancung (Bonus Osilasi Karet pada Kerucut Terpancung)</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  }
+]

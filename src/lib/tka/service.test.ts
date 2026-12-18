@@ -1,21 +1,32 @@
 import { beforeEach, describe, expect, it } from "vitest";
+import { questionsForSubject, skillById } from "@/data/tka/bank";
 import { DEMO_STUDENT_EMAIL } from "./demo";
 import {
   completeLesson,
   leaderboard,
+  MAX_DISPLAY_NAME_LENGTH,
   publicMe,
   restoreStudentSnapshot,
   saveOnboarding,
 } from "./service";
+import { XP_FIRST_TRY, XP_LESSON_BONUS } from "./scoring";
 import { mutateStore, resetStoreForTests } from "./store";
 import { wibDateStr } from "./wib";
+
+function firstQuestionIdForSkill(skillId: string): string {
+  const skill = skillById(skillId);
+  if (!skill) throw new Error(`Missing skill ${skillId}`);
+  const qs = questionsForSubject(skill.subjectId, skill.track ?? "12");
+  if (!qs.length) throw new Error(`No questions for ${skillId}`);
+  return qs[0].id;
+}
 
 describe("leaderboard", () => {
   beforeEach(() => {
     resetStoreForTests();
   });
 
-  it("lists a real student after they finish a lesson", async () => {
+  it("lists a real student after they finish a lesson with valid question outcomes", async () => {
     const email = "ada@pilar.sch.id";
     const saved = await saveOnboarding(email, {
       displayName: "Ada",
@@ -26,13 +37,16 @@ describe("leaderboard", () => {
     });
     expect(saved.ok).toBe(true);
 
+    const qid = firstQuestionIdForSkill("spl");
     const done = await completeLesson({
       email,
       skillId: "spl",
-      xp: 40,
-      outcomes: { q1: "first_try" },
+      xp: 99999, // client-supplied XP must be ignored (S2)
+      outcomes: { [qid]: "first_try" },
     });
     expect(done.ok).toBe(true);
+    if (!done.ok) return;
+    expect(done.xp).toBe(XP_FIRST_TRY + XP_LESSON_BONUS);
 
     const rows = await leaderboard("school");
     const ada = rows.find((r) => r.displayName === "Ada");
@@ -74,13 +88,21 @@ describe("leaderboard", () => {
   });
 });
 
-describe("completeLesson", () => {
+describe("completeLesson security (S2)", () => {
   beforeEach(() => {
     resetStoreForTests();
   });
 
-  it("saves the lesson when the server forgot the profile but the client still has it", async () => {
+  it("rejects fabricated question IDs and requires server-side onboarding", async () => {
     const email = "ada@pilar.sch.id";
+    const noProfile = await completeLesson({
+      email,
+      skillId: "spl",
+      xp: 500,
+      outcomes: { [firstQuestionIdForSkill("spl")]: "first_try" },
+    });
+    expect(noProfile.ok).toBe(false);
+
     await saveOnboarding(email, {
       displayName: "Ada",
       age: 17,
@@ -88,22 +110,14 @@ describe("completeLesson", () => {
       kelas: "12-RIO-DE-JANEIRO",
       pilihanIds: ["fisika", "kimia"],
     });
-    const me = await publicMe(email);
-    await mutateStore((db) => {
-      delete db.profiles[email];
-    });
 
-    const done = await completeLesson({
+    const fakeIds = await completeLesson({
       email,
       skillId: "spl",
-      xp: 40,
-      outcomes: { q1: "first_try" },
-      snapshot: me,
+      xp: 500,
+      outcomes: { "fake-q-1": "first_try" },
     });
-    expect(done.ok).toBe(true);
-
-    const rows = await leaderboard("school");
-    expect(rows.some((r) => r.displayName === "Ada" && r.score > 0)).toBe(true);
+    expect(fakeIds.ok).toBe(false);
   });
 });
 
@@ -135,6 +149,18 @@ describe("saveOnboarding", () => {
     expect(me.profile?.pilihanIds).toEqual(["biologi", "ekonomi"]);
     expect(me.profile?.streakCount).toBe(7);
     expect(me.profile?.streakLastDate).toBe("2026-08-26");
+  });
+
+  it("rejects display names exceeding MAX_DISPLAY_NAME_LENGTH (S5)", async () => {
+    const tooLong = "A".repeat(MAX_DISPLAY_NAME_LENGTH + 1);
+    const res = await saveOnboarding(DEMO_STUDENT_EMAIL, {
+      displayName: tooLong,
+      age: 17,
+      tkaTrack: "12",
+      kelas: "12-RIO-DE-JANEIRO",
+      pilihanIds: ["fisika", "kimia"],
+    });
+    expect(res.ok).toBe(false);
   });
 
   it("lets a student move class and change electives", async () => {
@@ -213,14 +239,14 @@ describe("saveOnboarding", () => {
   });
 });
 
-describe("restoreStudentSnapshot", () => {
+describe("restoreStudentSnapshot security (S2 & S3)", () => {
   beforeEach(() => {
     resetStoreForTests();
   });
 
-  it("writes cached streak, XP, and mastery back onto the student", async () => {
+  it("restores validated profile only and never trusts client-supplied XP, streaks, or mastery", async () => {
     const email = "ada@pilar.sch.id";
-    await restoreStudentSnapshot(email, {
+    const res = await restoreStudentSnapshot(email, {
       email,
       profile: {
         email,
@@ -230,17 +256,17 @@ describe("restoreStudentSnapshot", () => {
         kelas: "12-RIO-DE-JANEIRO",
         pilihanIds: ["fisika", "kimia"],
         onboardingCompletedAt: "2026-08-21T00:00:00.000Z",
-        streakCount: 6,
+        streakCount: 99,
         streakLastDate: "2026-08-27",
       },
       today: {
-        lessonsCompleted: 2,
-        tryoutsSubmitted: 0,
-        xpEarned: 40,
+        lessonsCompleted: 10,
+        tryoutsSubmitted: 5,
+        xpEarned: 9999,
         streakCounted: true,
       },
-      monthXp: 40,
-      monthScore: 3,
+      monthXp: 9999,
+      monthScore: 999,
       mastery: [
         {
           email,
@@ -250,11 +276,37 @@ describe("restoreStudentSnapshot", () => {
         },
       ],
     });
+    expect(res.ok).toBe(true);
 
     const me = await publicMe(email);
-    expect(me.profile?.streakCount).toBe(6);
-    expect(me.today.xpEarned).toBe(40);
-    expect(me.mastery.some((m) => m.skillId === "spl" && m.status === "mastered")).toBe(true);
+    expect(me.profile?.displayName).toBe("Ada");
+    expect(me.profile?.streakCount).toBe(0);
+    expect(me.today.xpEarned).toBe(0);
+    expect(me.mastery).toHaveLength(0);
+  });
+
+  it("rejects malicious avatarDataUrl during snapshot restore (S3)", async () => {
+    const email = "ada2@pilar.sch.id";
+    const res = await restoreStudentSnapshot(email, {
+      email,
+      profile: {
+        email,
+        displayName: "Ada Two",
+        age: 17,
+        tkaTrack: "12",
+        kelas: "12-RIO-DE-JANEIRO",
+        pilihanIds: ["fisika", "kimia"],
+        avatarDataUrl: "javascript:alert(1)",
+        onboardingCompletedAt: "2026-08-21T00:00:00.000Z",
+        streakCount: 0,
+        streakLastDate: null,
+      },
+      today: { lessonsCompleted: 0, tryoutsSubmitted: 0, xpEarned: 0, streakCounted: false },
+      monthXp: 0,
+      monthScore: 0,
+      mastery: [],
+    });
+    expect(res.ok).toBe(false);
   });
 });
 

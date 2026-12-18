@@ -1,0 +1,82 @@
+[
+  {
+    "id": "toki-osnp2023-q1",
+    "number": 1,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 1</strong></p><p>Tes Seleksi terdiri dari 2 Bagian dan dikerjakan dalam waktu maksimum 180 menit:<br />A. Analitika &amp; Logika: 10 soal isian singkat. Tuliskan jawaban pada kolom jawaban sesuai petunjuk<br />pada soal. Jika jawaban yang diminta merupakan ANGKA tuliskan dengan ANGKA TANPA<br />SATUAN. [Contoh: jawaban bernilai 5 dituliskan dengan angka 5 dan penulisan kata “lima” tidak<br />diperkenankan].<br />B. Penyelesaian Masalah dengan Pemrograman: 5 cerita yang masing-masing berisi:<br />● 2 (dua) soal, dijawab dengan isian singkat dengan ketentuan seperti pada soal bagian A, dan<br />● 1 (satu) soal, dijawab dengan membuat program menggunakan bahasa pemrograman<br />C/C++. Soal ini terdiri dari 3 subsoal (subtask).</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2023-q2",
+    "number": 2,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 2</strong></p><p>Ujian bersifat closed book. Peserta harus mengerjakan sendiri soal tanpa dibantu oleh pihak lain<br />maupun memanfaatkan perangkat lain ataupun buku/catatan.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2023-q3",
+    "number": 3,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 3</strong></p><p>Periksa kembali kelengkapan berkas soal. Jika berkas Anda tidak lengkap/rusak/cacat/tak terbaca,<br />mintalah kepada panitia untuk penggantian berkas. Nomor dan jumlah halaman tertulis pada setiap<br />lembar.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2023-q4",
+    "number": 4,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 4</strong></p><p>Peserta HANYA diperkenankan membawa tanda pengenal serta peralatan tulis, yaitu: pensil,<br />balpoin, pulpen, serta penghapus ke dalam ruang ujian. Peralatan lain seperti perangkat elektronik<br />dan perangkat komunikasi tidak diperkenankan dibawa ke dalam ruang ujian.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2023-q5",
+    "number": 5,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 5</strong></p><p>Peserta yang melakukan pelanggaran akan dibatalkan dari keikutsertaan test dan dinyatakan gugur.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2023-q6",
+    "number": 6,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 6</strong></p><p>Berkas soal:<br />A. BOLEH digunakan untuk coretan tetapi TIDAK BOLEH dilepas dari bundelnya. Jika bundelan<br />lepas secara tidak sengaja, pengawas diharapkan membundelnya kembali atau diganti dengan<br />berkas baru.<br />B. TIDAK BOLEH dibawa pulang dan panitia setempat harus menghancurkannya atau<br />menyimpannya hingga seluruh provinsi di Indonesia selesai melaksanakan OSN-P ini.</p><p>Bagian A: Analitika/Logika/Aritmatika (10 soal isian singkat)<br />1.</p><p>Pak Dengklek merupakan seorang pengoleksi nomor telepon cantik yang terdiri dari 7 digit angka,<br />d1d2d3d4d5d6d7. Sebuah nomor telepon dikatakan cantik jika sekuens tiga digit awal d1d2d3 bernilai sama<br />dengan sekuens d4d5d6 atau d5d6d7 (bisa juga keduanya). Jika setiap digit angka dapat berupa nilai antara<br />digit 0 sampai dengan 9, ada berapa banyak jumlah maksimal nomor telepon cantik yang bisa dikoleksi<br />oleh Pak Dengklek? {Tuliskan jawaban dalam bentuk ANGKA saja}.</p><p>2.</p><p>Ada sebanyak 7 bebek jantan (J) dan 13 bebek betina (B) yang akan membuat barisan dari kiri ke kanan.<br />Tingkat kerapian barisan didefinisikan sebagai banyaknya posisi i (dimana i&lt;20) sedemikian sehingga<br />bebek pada posisi i dan posisi i+1 berbeda jenis kelamin. Sebagai contoh barisan BJJBBBJBJBBBJBJBBJBB<br />memiliki tingkat kerapian barisan sebesar 12. Berapakah nilai rata-rata tingkat kerapian barisan dari<br />semua kemungkinan urutan barisan bebek. {Tuliskan jawaban dalam bentuk X/Y saja, dimana X dan Y<br />tidak memiliki faktor persekutuan}</p><p>3.</p><p>Pak Dengklek memiliki sebanyak 2009 kotak tertutup yang di dalamnya berisi beberapa permen dan<br />beberapa buah. Jumlah permen dan buah pada setiap kotak bisa saja berbeda. Pak Dengklek ingin<br />membagi kotak kotak tersebut kepada Kwik dan Kwek. Kwik yang pintar memutuskan untuk meminta<br />terlebih dahulu sejumlah kotak. Setelah Kwik menentukan banyaknya kotak, Pak Dengklek akan<br />membuka kotak satu persatu dan Kwik akan memutuskan akan memilih kotak tersebut atau tidak<br />sejumlah yang dia sebutkan sedemikian sehingga minimal setengah dari total permen dan setengah dari<br />total buah bisa dia dapatkan. Tentunya Kwik harus meminta seminimal mungkin jumlah kotak supaya<br />Kwek tidak keberatan. Berapa jumlah kotak yang harus diminta oleh Kwik? {Tuliskan jawaban d</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2023-q7",
+    "number": 7,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 7</strong></p><p>Pak Dengklek berencana membuka 8 kelas pelatihan, A, B, C, D, E, F, G, dan H untuk bebek-bebeknya.<br />Pak Dengklek menjadwalkan dia dan beberapa temannya untuk mengajar. Setiap kelas membutuhkan</p><p>Bidang Informatika/Komputer</p><p>OSN-P 2023</p><p>waktu sehari penuh. Dalam sehari, bisa lebih dari satu kelas yang dijadwalkan. Sayangnya, beberapa<br />kelas tidak bisa dijadwalkan pada hari yang sama, karena bisa jadi diampu oleh pengajar yang sama.<br />Berikut adalah informasi kelas-kelas yang tidak boleh dijadwalkan pada hari yang sama, untuk setiap<br />kelas:<br />Kelas</p><p>Kelas Lain Yang Tidak Boleh Bersamaan</p><p>A</p><p>B dan E</p><p>B</p><p>A, D dan E</p><p>C</p><p>D dan G</p><p>D</p><p>B, C, E, F, G, dan H</p><p>E</p><p>A, B, D, dan H</p><p>F</p><p>D, G dan H</p><p>G</p><p>C, D dan F</p><p>H</p><p>D, E, dan F</p><p>Berapa jumlah minimal hari yang diperlukan sedemikian sehingga 8 kelas tersebut bisa dijadwalkan<br />tanpa bentrok satu sama lain? {Tuliskan jawaban dalam bentuk ANGKA saja}</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2023-q8",
+    "number": 8,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 8</strong></p><p>Di belakang rumah Pak Dengklek, ada peternakan yang sangat luas yang di dalamnya terdapat sebanyak<br />50 hewan ternak yang terdiri dari 25 kambing, 16 sapi, dan 9 domba. Semua hewan ini disebar ke dalam<br />tiga subarea peternakan yang masing-masing diawasi oleh Kwak, Kwik, atau Kwok. Kwak mengawasi<br />sebanyak 18 hewan ternak, setengah diantaranya adalah kambing. Kwik mengawasi sebanyak 17 hewan<br />ternak, dua diantaranya adalah domba. Sedangkan Kwok mengawasi ketiga jenis hewan ternak dengan<br />jumlah yang sama. Jika setiap hewan dipastikan hanya diawasi oleh satu orang, berapakah jumlah sapi<br />yang diawasi oleh Kwik? {Tuliskan jawaban dalam bentuk ANGKA saja}</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2023-q9",
+    "number": 9,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 9</strong></p><p>Kwok baru mendapat pelajaran tentang bilangan bulat di sekolahnya. Sesampainya di rumah dia melihat<br />tembok dan langsung antusias untuk menuliskan semua digit yang dipelajari dari 1 sampai 999 tanpa<br />spasi seperti ilustrasi berikut:<br />12345678910111213…995996997998999<br />Setelah selesai menulis, Kwok penasaran, berapakah nilai dari digit ke 2023? {Tuliskan jawaban dalam<br />bentuk ANGKA saja}</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2023-q10",
+    "number": 10,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 10</strong></p><p>Pada fase group sebuah pertandingan, Kwak, Kwik, Kwek, dan Kwok berada dalam group yang sama.<br />Setiap bebek akan bertanding dengan bebek lainnya dengan ketentuan jika menang akan mendapat 3<br />poin, jika seri masing-masing 1 poin, jika kalah tidak mendapatkan poin. Kwak memenangkan<br />pertandingan saat melawan Kwik dan Kwok. Kwek bermain seri saat bertanding melawan Kwak dan<br />Kwok. Kwik menang melawan Kwok. Di akhir fase grup, Kwek menempati posisi runner up juara dengan<br />nilai 5 poin. Berapakah nilai yang diperoleh Kwek saat melawan Kwik? {Tuliskan jawaban dalam bentuk<br />ANGKA saja}<br />~o Akhir Lembar Soal Bagian A o~</p><p>Bidang Informatika/Komputer</p><p>OSN-P 2023</p><p>Bagian B: Problem Solving (5 Soal Cerita)</p><p>B1. Menjual Kentang<br />DESKRIPSI CERITA<br />Pak Dengklek baru berjalan-jalan di kota Wonosobo, sambil menikmati keindahan alam dan aneka makanan<br />yang tersedia di sana. Pak Dengklek menyadari bahwa salah satu hasil bumi dari Wonosobo yang terkenal<br />kualitasnya bagus adalah kentang. Pak Dengklek berencana mengangkut dua truk kentang dari Wonosobo lalu<br />menjualnya di Jakarta (sebut saja sebagai truk A dan truk B). Truk A telah berisi N buah kentang, dengan<br />bobot-bobot A1, A2, …, AN, dan truk B telah berisi M buah kentang dengan bobot-bobot B1, B2, …, BM.<br />Sebelum dikirimkan ke Jakarta, Pak Dengklek ingin memastikan bahwa rata-rata bobot kentang di truk A<br />harus lebih besar dari rata-rata bobot kentang di truk B, karena ia ingin menjual kentang-kentang pada truk A<br />dengan harga yang lebih mahal. Untuk dapat mencapai tujuan ini, Pak Dengklek berencana melakukan satu<br />kali pemindahan sejumlah (mungkin nol) kentang dari truk B ke truk A, dengan peraturan sebagai berikut:<br />1.<br />2.<br />3.</p><p>Apabila Pak Dengklek memindahkan sebuah kentang dengan bobot b dari truk B ke truk A, maka<br />semua kentang yang ada di truk B dengan bobot &gt; b juga harus dipindahkan ke truk A.<br />Setelah dilakukan pemindahan, truk B tidak boleh kosong (minimal harus tersisa 1 buah kentang di<br />truk B).<br />Setelah proses pemindahan selesai, rata-rata bobot kentang di truk A harus lebih besar dari rata-rata<br />bobot kentang di truk B.</p><p>Pak Dengklek tentunya ingin agar proses ini dapat dilakukan seefisien mungkin. Dapatkah Anda membantu<br />Pak Dengklek</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  }
+]

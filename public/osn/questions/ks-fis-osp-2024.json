@@ -1,0 +1,51 @@
+[
+  {
+    "id": "klorofil-fis-osp-2024-q1",
+    "number": 1,
+    "type": "essay",
+    "stemHtml": "<p>Batang Uniform di Atas Lantai Kasar Sebuah batang uniform dengan massa M dan panjang L diletakkan di atas lantai horizontal di mana koefisien gesek kinetik antara batang dan lantai tersebut adalah μ. Jika sebuah gaya F diterapkan pada sebuah titik A yang berjarak s dari pusat batang dengan arah selalu tegak lurus batang sedemikian sehingga titik A tersebut selalu bergerak dengan laju konstan v dengan arah tegak lurus terhadap batang, maka hitunglah: (a) jarak pusat rotasi dari titik pusat batang, (b) besar gaya F yang diperlukan agar kondisi di atas tercapai.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2024-q2",
+    "number": 2,
+    "type": "essay",
+    "stemHtml": "<p>Silinder Pejal Homogen Diketahui sebuah silinder pejal homogen memiliki jari-jari R dan massa m. (a) Sebuah bidang horizontal menopang silinder dalam posisi vertikal stasioner. Sebuah benda A dihubungkan dengan silinder melalui benang horizontal AB sepanjang l0 (Gambar di bawah, tampak dari atas). Kecepatan awal v diberikan ke benda A seperti ditunjukkan pada gambar. Bila dianggap tidak ada gesekan, tentukan waktu yang dibutuhkan benda A untuk bergerak di sepanjang bidang datar hingga ia membentur silinder? Nyatakan dalam R, l0, dan v0. (b) Sekarang silinder tersebut tidak lagi dihubungkan dengan benda A dan tali AB. Silinder secara bebas diputar pada sumbunya dengan kecepatan sudut ω0 dan kemudian diletakkan secara mendatar di suatu sudut dinding-lantai. Koefisien gesekan antara dinding-lantai dengan silinder adalah μ. Berapa putarankah yang dilakukan silinder sebelum ia berhenti? Nyatakan dalam μ, ω0, R, dan g.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2024-q3",
+    "number": 3,
+    "type": "essay",
+    "stemHtml": "<p>Bejana Air Berotasi Sebuah bejana berbentuk silinder berisi air diputar terhadap sumbu vertikalnya dengan kecepatan sudut konstan ω. Tentukan: (a) bentuk permukaan bebas dari air (nyatakan dalam ω, r, dan g), (b) distribusi tekanan air di dasar bejana sepanjang jari-jarinya dimana tekanan di titik pusatnya sama dengan p0! (c) Sebuah piringan horizontal tipis berjari-jari R= 10 cm diletakkan di dalam rongga silinder tersebut dan isi air nya diganti dengan minyak yang viskositasnya η= 0.08 Pas. Jarak bebas antara piringan dan bidang horizontal rongga tersebut adalah h= 1.0 mm. Hitunglah daya yang dihasilkan oleh gaya viskos yang bekerja pada piringan ketika berputar dengan kecepatan sudut ω= 60 rad/s! Abaikan efek akhir yang terjadi.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2024-q4",
+    "number": 4,
+    "type": "essay",
+    "stemHtml": "<p>Brachistochrone Waktu pergerakan benda dari titik O ke A di bawah pengaruh percepatan gravitasi bumi g akan bervariasi terhadap bentuk lintasan benda tersebut. Terdapat satu lintasan licin yang menyebabkan waktu pergerakan menjadi minimum, lintasan tersebut bernama brachistochrone. Lintasan ini memiliki fungsi kurva sebagai berikut: x= a(θ−sinθ), y= −a(1 −cos θ), dimana θ merupakan sebuah parameter dan a adalah suatu konstanta tertentu yang dapat dicari. Tinjau sebuah titik B yang merupakan titik terendah lintasan tersebut. Jarak vertikal O ke B adalah h, benda tidak memiliki kecepatan awal saat dilepaskan dari O. (a) Nyatakan a dalam h! Tentukan waktu pergerakan benda dari titik O ke B (t)! (b) Tinjau dua kasus berikut: (i) Jika lintasan O ke B adalah garis lurus, tentukan waktu pergerakannya (ti)! Bandingkan dengan jawaban soal bagian (a), apakah lebih besar atau lebih kecil? (ii) Jika lintasan O ke B seperti Gambar 2 (dimana transisi dua garis tegak lurus dianggap halus sehingga tidak ada tumbukan), tentukan waktu pergerakannya (tii)! Bandingkan dengan jawaban soal bagian (a), apakah lebih besar atau lebih kecil? Setelah mencapai titik B benda akan melanjutkan gerakannya. Tinjau saat benda sudah bergerak dengan jarak tempuh s dari titik B (sekarang ambil acuan s= 0 dan t= 0 di titik B). (c) Tentukan persamaan gerak benda! Tentukan juga jarak tempuhnya sebagai fungsi waktu, s(t)! (d) Jika pada awalnya benda dilepaskan dari posisi y≠0 namun tetap pada fungsi lintasan brachistochrone di atas, tentukan waktu untuk mencapai titik B, (t′)! Jelaskan makna fisis dari jawaban tersebut. Lintasan brachistochrone dapat dibayangkan dengan meninjau gerakan menggelinding dari sebuah roda. Tinjau titik P yang awalnya berada di posisi terendah dari sebuah roda berjari-jari R yang menggelinding ke sumbu x positif dengan kecepatan konstan v, titik tersebut akan memiliki fungsi posisi (berbentuk sikloid) yang serupa dengan kurva parametrik brachistochrone. (e) Ambil posisi awal titik P sebagai pusat koordinat, tuliskan fungsi posisi kurva sikloid tersebut sebagai fungsi waktu, x(t) dan y(t)!</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2024-q5",
+    "number": 5,
+    "type": "essay",
+    "stemHtml": "<p>Model Gaya Hambat dalam Cairan Suatu benda bermassa M bergerak horizontal ke kanan dengan besar kecepatan u, menuju sebuah benda lain bermassa m yang diam. Kemudian setelah terjadi tumbukan secara elastik sempurna, benda bermassa M terhambur sebesar α dari arah kecepatan awalnya dan besar kecepatannya menjadi v. Tentukan: (a) Sudut α dalam besaran-besaran yang diketahui! (b) Sudut hambur maksimum untuk suatu sistem dengan massa m, M tertentu! (Petunjuk: Karena massa tertentu, maka α hanya bervariasi terhadap keadaan akhir sistem). Misalkan benda bermassa M berbentuk bola dengan jejari r yang sangat kecil (dapat dianggap partikel titik dalam dinamikanya) memasuki cairan mempunyai rapat massa ρ dengan partikel bermassa m≪M yang diam dimana partikel-partikel cairan terdistribusi merata dan sangat rapat. Anggap setiap tumbukan (bahkan dengan sejumlah partikel) bersifat elastik, sehingga hamburan yang terjadi selalu maksimum dan menuju ke arah yang sama terhadap kecepatan massa M sebelum setiap tumbukan (ilustrasi pada gambar di bawah). Keterangan α adalah sudut hambur dari M. Tentukan (c) Jejari kelengkungan lintasan massa M akibat defleksi oleh gas! (Petunjuk: Asumsikan sudut hambur α sangat kecil di setiap tumbukan) (d) Sudut hambur terbesar massa M setelah memasuki daerah berisi gas! Apakah massa M dapat berbalik arah dan keluar dari daerah tersebut?</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2024-q6",
+    "number": 6,
+    "type": "essay",
+    "stemHtml": "<p>Partikel Pada Kawat Berotasi Sebuah partikel bermassa m dapat bergeser secara bebas tanpa gesekan sepanjang kawat AB. Kawat AB dihubungkan dengan sebuah motor yang berada di titik O melalui batang tegar sepanjang h ke titik C sedemikian sehingga OC dan CB tegak lurus. Motor akan membuat sistem berotasi dengan laju sudut ω= dθ/dt yang konstan. Diketahui posisi, kecepatan, dan percepatan partikel relatif terhadap titik C masing-masing adalah q(t), vq(t) = dq/dt, dan aq(t) = d2q/dt2, besar percepatan gravitasi adalah g, dan kondisi gerak awal partikel adalah q(0) = 0, vq(0) = 0, dan θ(0) = 0. (a) Jika kecepatan partikel relatif terhadap kerangka inersial O dapat dituliskan dalam bentuk, v⃗(t) = vxî + vyĵ, tentukan vx dan vy! Nyatakan jawaban Anda dalam t, ω, q, v, dan h. (b) Tentukan energi mekanik partikel di kerangka inersial O! Nyatakan jawaban Anda dalam t, ω, g, q, vq, m dan h. (c) Tentukan percepatan partikel relatif terhadap titik C, aq(t) dinyatakan dalam t, ω, g dan q! (d) Jika posisi partikel relatif terhadap titik C dapat dituliskan dalam bentuk q(t) = Pcosh(ωt) + Qcos(ωt), tentukan P dan Q! Nyatakan jawaban Anda dalam g dan ω.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2024-q7",
+    "number": 7,
+    "type": "essay",
+    "stemHtml": "<p>Dua Bola Kecil dan Batang Dua buah bola kecil masing-masing bermassa m1 dan m2 dihubungkan oleh batang tegar tak bermassa dengan panjang L. Lihat Gambar. Mula-mula posisi batang tegar dalam keadaan vertikal menempel pada dinding, dengan m1 di atas, dan m2 di bawah. Kemudian bola m2 diberikan kecepatan awal yang sangat kecil ke kanan, sehingga bola m1 bergerak ke bawah. Pada suatu saat ketika bola m1 mulai meninggalkan dinding, sudut antara batang dengan dinding adalah dengan sinθ0 = 3/5. Asumsikan dinding dan lantai licin. Percepatan gravitasi g ke bawah. Tentukan: (a) nilai m2/m1, (b) kecepatan sudut batang ketika m1 tepat meninggalkan dinding!</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  }
+]

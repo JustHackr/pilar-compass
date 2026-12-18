@@ -1,0 +1,37 @@
+[
+  {
+    "id": "klorofil-fis-osp-2025-q1",
+    "number": 1,
+    "type": "essay",
+    "stemHtml": "<p>Batu Apung Sebuah batu apung dilemparkan ke dalam danau berisi air dengan massa jenis yang bergantung pada kedalamannya, ρ= ρ0ed/D, dengan d adalah kedalaman, D adalah kedalaman karakteristik yang bernilai 100 m pada suhu 10 °C, dan ρ0 = 1000 kg/m3 adalah massa jenis air di permukaan. Setelah memasuki air, batu awalnya bergerak ke bawah hingga kedalaman d0 = 110 m, tetapi kemudian berhenti dan mulai bergerak ke atas karena gaya apung. (a) Asumsikan batu berupa kubus dengan panjang rusuknya r dan rapat massanya ρb! Tuliskan persamaan gaya yang bekerja pada batu selama batu berada di dalam air dengan suhu 10 °C! (b) Jika r= 10 cm, tentukan percepatan yang dialami batu saat batu berada pada titik terendahnya! (c) Tentukan pada kedalaman berapa batu tidak lagi dipercepat ke atas jika ρb = 2500 kg/m3! Asumsikan bahwa r≪d! (d) Setelah melewati posisi ekuilibrium yang ditemukan pada soal (c), batu akan dipercepat ke bawah sehingga terjadi gerak osilasi. Perkirakan periode osilasi dari batu tersebut! (e) Selanjutnya, dilakukan ekperimen dengan cara mengganti batu dengan batu lain yang massanya dua kali lipat lebih besar tetapi berasal dari jenis bahan yang sama sehingga rapat massanya sama. Tentukan periode osilasi dari batu yang baru tersebut!</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2025-q2",
+    "number": 2,
+    "type": "essay",
+    "stemHtml": "<p>Sistem Balok dan Katrol Bermassa Terdapat sistem katrol seperti pada gambar di bawah (gambar kiri). Diketahui massa dan jari-jari ketiga katrol sama, masing-masing m dan r, lalu massa balok A dan B masing-masing adalah 20m dan 2m. Anggap ada suatu mekanisme tertentu sehingga balok A hanya bergerak translasi, tanpa rotasi. Permukaan ketiga katrol sangat kasar sehingga tali dan katrol bergerak tanpa slip. Percepatan gravitasi di tempat tersebut adalah g dan asumsikan bentuk katrol adalah silinder pejal. (a) Jika balok A bergerak ke bawah dengan percepatan aA, tentukanlah (nyatakan dalam a dan r): (i) Percepatan balok B! (ii) Percepatan sudut katrol 1! (iii) Percepatan pusat massa dan percepatan sudut katrol 2! (iv) Percepatan pusat massa dan percepatan sudut katrol 3! (b) Tentukanlah aA (nyatakan dalam g)! Sekarang balok B diganti sebuah pegas yang dihubungkan ke lantai dengan konstanta k (gambar kanan). Pada keadaan setimbangnya, sistem diberikan simpangan sehingga sistem berosilasi. Anggap tali terbuat dari bahan yang cukup kuat sehingga bisa menerima gaya kontraksi maupun kompresi. (c) Saat sistem berada dalam keadaan setimbang, tentukan perubahan panjang pegas dari keadaan rileksnya! (d) Tentukan periode osilasi sistem!</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2025-q3",
+    "number": 3,
+    "type": "essay",
+    "stemHtml": "<p>Balok di Lintasan Melingkar Kasar Sebuah balok bermassa m meluncur pada lintasan melingkar berjari-jari r yang dinding dan lantainya memiliki koefisien gesek kinetik μ terhadap balok. Lantai terletak pada bidang horizontal dan dindingnya vertikal. Balok tersebut selalu bersentuhan dengan dinding dan lantai. Balok tersebut memiliki kecepatan awal v0. Anggaplah bahwa v adalah kecepatan balok setelah melewati sudut θ. Gunakan notasi g untuk percepatan gravitasi. (a) Tentukan gaya gesekan total yang bekerja pada balok! (b) Jika dE menyatakan hilangnya energi kinetik akibat kerja W yang dilakukan gaya gesek pada balok ketika balok bergerak melalui sudut dθ, tentukan kehilangan energi akibat kerja gaya gesek saat balok bergerak melalui sudut dθ! (c) Jika E0 adalah energi kinetik awal, tentukan nilai E0 sebagai fungsi dari m, μ, g dan r! (d) Tentukan momentum awal jika balok tersebut mengitari lintasan tepat satu kali sebelum berhenti!</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2025-q4",
+    "number": 4,
+    "type": "essay",
+    "stemHtml": "<p>Gerak di Sepanjang Kurva Tinjau sebuah benda yang sedang bergerak di sepanjang kurva, vektor posisinya setiap saat dapat dituliskan dalam bentuk: r⃗= (t3 −4t)î + (t2 + 4t)ĵ + (8t2 −3t3)k̂ dimana t dalam detik. Diketahui percepatan (dalam SI) benda tersebut dapat dituliskan dalam bentuk: a⃗= atT̂ + acN̂ = dv dtT̂ + v2 ρN̂ dimana at percepatan tangensial, ac percepatan sentripetal, T̂ vektor satuan tangensial, N̂ vektor satuan normal, v kelajuan benda, dan ρ jari-jari kelengkungan kurva. Dan diketahui Formula Frenet-Serret berbentuk: dT̂ ds= χN̂; dB̂ ds= −τN̂; dN̂ ds= τB̂ −χT̂; T̂ = dr⃗ ds dimana χ kelengkungan kurva (curvature), τ torsion, dan B̂ vektor satuan binormal. Jika diketahui χ= 1/ρ, tentukan pada saat t= 2 detik, besarnya nilai: (a) Percepatan tangensial, at (b) Jari-jari kelengkungan kurva ρ, dan (c) Percepatan sentripetal, ac.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2025-q5",
+    "number": 5,
+    "type": "essay",
+    "stemHtml": "<p>Sistem Roda di Bidang Miring Sistem roda terdiri dari dua buah silinder pejal identik yang bermassa m dan berjari-jari R dan memiliki pusat di C1 dan C2. Kedua pusat silinder dihubungkan oleh sebuah batang ringan dengan panjang L (massa batang diabaikan). Momen inersia silinder terhadap sumbu putar yang tegak lurus melalui pusatnya adalah I= mR2/2 dan terhadap sumbu putar yang sejajar dengan silinder adalah Is= mR2/4. Kedua silinder dapat berotasi terhadap pusatnya secara saling bebas satu sama lain. Sistem diletakkan pada sebuah bidang miring dengan sudut kemiringan β terhadap horizontal, dan kedua silinder berotasi tanpa slip. Tinjau sistem koordinat (X, Y, Z) seperti pada gambar. Bidang XY adalah bidang yang sejajar dengan permukaan bidang miring, dan sumbu Z adalah sumbu yang tegak lurus terhadap permukaan bidang miring. Diketahui besar kecepatan sudut rotasi silinder 1 dan 2 terhadap titik pusat masing-masing adalah ω1(t) dan ω2(t), sudut yang dibentuk batang terhadap horizontal adalah θ dan Ω(t) = dθ/dt. Gunakan (XO, YO) sebagai titik pusat massa sistem sehingga VOx= dXO/dt dan VOy= dYO/dt adalah kecepatan translasi titik pusat massa sistem. Besar percepatan gravitasi adalah g. (a) Tentukan energi kinetik sistem dalam sistem koordinat (X, Y, Z). Nyatakan jawaban Anda dalam VOx, VOy, m, L, Ω, ω1, ω2, dan R. (b) Syarat agar kedua silinder dapat bergerak tanpa slip adalah tiga relasi berikut: (i) VOx+ p1(ω1 + ω2) = 0, (ii) VOy+ p2(ω1 + ω2) = 0, (iii) Ω + p3(ω1 −ω2) = 0. Tentukan p1, p2, dan p3. Nyatakan jawaban Anda dalam L, R, dan θ. (c) Jika pada awalnya, batang berada dalam keadaan horizontal dan silinder 1 berputar dengan kecepatan sudut awal ω1(0) = ω10 dan Ω(0) = Ω0. Tentukan kecepatan sudut ω1 dan ω2 sebagai fungsi dari waktu. Nyatakan jawaban Anda dalam ω10, Ω0, L, R, g, β dan t.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  }
+]

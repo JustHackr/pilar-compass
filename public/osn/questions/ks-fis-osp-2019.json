@@ -1,0 +1,51 @@
+[
+  {
+    "id": "klorofil-fis-osp-2019-q1",
+    "number": 1,
+    "type": "essay",
+    "stemHtml": "<p>Tumbukan Sistem Batang Partikel dengan Dindin Licin Sebuah sistem terdiri dari dua buah partikel masing-masing bermassa M dan m yang dihubungkan oleh suatu batang tegar tidak bermassa dengan panjang l. Sistem berada pada suatu meja horizontal licin yang pada ujungnya terdapat sebuah dinding yang juga licin. Sistem yang sedang bergerak kemudian menumbuk dinding secara elastik sempurna. Diketahui ketika sesaat sebelum menumbuk dinding, sistem bergerak dengan laju pusat massa v0, laju sudut terhadap pusat massa ω0, dan menumbuk dinding dengan sudut θ0 = 450 seperti ditunjukkan pada gambar. M ω 0 y v 0 x m dinding θ0 = 450 licin Tentukan: a. kecepatan sudut sistem sesaat setelah tumbukan! b. kecepatan pusat massa sistem sesaat setelah tumbukan!</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2019-q2",
+    "number": 2,
+    "type": "essay",
+    "stemHtml": "<p>Sistem Massa Katrol di Atas Bidang Miring Pada gambar disamping ini, benda berpenampang lintang segitiga bermassa m1, bergerak menuruni bidang miring yang diam dan licin dengan sudut kemiringan α . Salah satu sudut pada m1 juga sama dengan α , sedangkan sudut dimana terdapat katrol licin tak bermassa adalah siku-siku. Disisi bidang vertikal m1 terdapat massa m2, sedangkan di atas bidang horizontal m1 terdapat massa m3. Kedua massa m2 dan m3 terhubung oleh tali tak bermassa yang dilewatkan pada katrol tersebut (lihat gambar di bawah). Permukaan antara m1 dengan m2 dan m3 bersifat licin. Percepatan gravitasi g ke bawah. m3 g α m1 m2 α Tentukan: a. besar percepatan m1 relatif terhadap bidang miring! b. syarat nilai α dinyatakan dalam besaran-besaran massa di atas agar m2 bergerak naik relatif terhadap m1!</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2019-q3",
+    "number": 3,
+    "type": "essay",
+    "stemHtml": "<p>Kesetimbangan Partikel pada Cincin Berputar Sebuah partikel bermassa m bergerak tanpa gesekan pada cincin berjari-jari R yang berotasi dengan kecepatan sudut Ω terhadap sumbu vertikal seperti ditunjukkan pada gambar. Sudut antara garis yang menghubungkan pusat O ke massa m dengan garis vertikal ke bawah adalah θ . Percepatan gravitasi g ke bawah. Ω O R m a. Tentukan sudut θ yang merupakan sudut kesetimbangan stabil dan tidak stabil. Tentukan pula nilai kecepatan sudut kritis pada kesetimbangan stabil. b. Misalnya θ0 adalah sudut kesetimbangan stabil. Partikel m tersebut kemudian diberikan osilasi kecil di sekitar sudut θ0. Tentukan kecepatan sudut osilasi kecil tersebut. Apakah nilainya lebih kecil, sama atau lebih besar dari Ω?</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2019-q4",
+    "number": 4,
+    "type": "essay",
+    "stemHtml": "<p>Sistem Balok, Bola, dan Dinding Sebuah bola (dapat dianggap sebagai benda titik/partikel) bermassa m bergerak dengan kelajuan v0 menumbuk balok bermassa M yang sedang diam. Balok berada pada jarak L dari sebuah dinding yang dapat memantulkan bola secara elastik. Nilai m jauh lebih kecil dari M. Diketahui bahwa lantai licin dan tumbukan terjadi terus menerus (bolak-balik) serta abaikan lebar balok. a. Jika jarak balok dari dinding pada suatu saat tertentu adalah l(l ≠ L) dan kelajuan bola pada saat itu adalah v(v≠v0). Tentukan l (dinyatakan dalam L, v0, dan v) m v0 M L b. Untuk bagian ini, terdapat bola lain (bola 2) yang identik dengan bola pertama (bola 1). Bola 2 menumbuk balok secara elastik dengan kelajuan v0 juga, namun dari arah berlawanan. Terdapat pula dinding di sisi yang sama dengan bola 2 pada jarak L dari balok (lihat gambar bawah). Diketahui tumbukan pertama antara bola 1 dan 2 dengan balok terjadi bersamaan. Tentukan periode osilasi kecil balok terhadap posisi awalnya! (Asumsikan nilai periode ini jauh lebih besar daripada interval waktu tumbukan antara bola-bola dan balok). Belajar Olimpiade Fisika dan Try Out Online m v0 M v0 m L L</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2019-q5",
+    "number": 5,
+    "type": "essay",
+    "stemHtml": "<p>Batang Pejal yang Digantung dengan Dua Tali Sebuah batang tipis pejal dengan massa M dan panjang L dihubungkan dengan atap menggunakan 2 tali tak bermassa masing-masing sepanjang l yang dipasang sejajar pada kedua ujung batang. Pada saat t= 0, sebuah impuls J diberikan tegak lurus batang dan tali pada ujung batang B . Percepatan gravitasi adalah g. g l T1 T2 × T M ⨂J M A B L a. Tentukan kecepatan ujung-ujung batang vA dan vB sesaat setelah pemberian impuls tersebut. Ambil arah impuls sebagai arah positif. b. Tentungan tegangan tali kedua tali T1 dan T2 sesaat setelah pemberian impuls. c. Setelah waktu yang sangat lama, pusat massa batang tidak bergerak namun batang berosilasi secara rotasional terhadap pusat massa. Tentukan frekuensi osilasi f tersebut. Belajar Olimpiade Fisika dan Try Out Online d. Setelah osilasi berhenti akibat damping, salah satu tali dipotong. Tentukan tegangan tali pada tali yang masing terhubung T sesaat setelah tali yang lain dipotong.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2019-q6",
+    "number": 6,
+    "type": "essay",
+    "stemHtml": "<p>Pemodelan Sederhana Bola Basket Dalam mempelajari dinamika tumbukan bola basket dengan tanah, kita dapat menganalogikannya dalam suatu model sederhana seperti terlihat pada gambar. Model ini merupakan suatu sistem yang terdiri dari massa m (massa bola basket) yang dikelilingi oleh pegas tidak bermassa dengan konstanta k. k model k m k k Tumbukan antara bola dan tanah biasanya terjadi secara cepat dengan gaya kontak yang cukup besar, sehingga kontribusi dari gaya gravitasi dapat diabaikan selama proses tumbukan. a. Dalam pemodelan tersebut, tentukanlah fungsi kompresi x terhadap waktu! Nyatakan jawaban anda dalam kecepatan bola sesaat sebelum tumbukan v0, massa bola basket m, dan konstanta pegas k . b. Hitung waktu kontak antara bola dengan lantai tkontak, gaya kontak maksimum F0, dan kompresi pegas maksimum x0! Nyatakan jawaban-jawaban Anda dalam parameter v0, m, dan k. Hitung pula nilai numerik ketiga parameter tersebut jika diketahui kecepatan v0 = 10 m/s, massa bola m= 0,5 kg, dan konstanta pegas k= 80 kN/m. Belajar Olimpiade Fisika dan Try Out Online c. Tentukan gaya kontak F sebagai fungsi t sesuai model di atas. Tentukan pula total impuls yang diterima oleh bola basket. d. Secara fenomenologi, hubungan antara gaya kontak F dengan kompresi bola d tidak linear, sehingga pemodelan bola basket di atas tidak begitu akurat. R a A d Data eksperimen menunjukkan bahwa F= kdn, dan nilai n ditentukan oleh geometri area kontak. Pada soal ini, kita menganggap lantai cukup keras sehingga bola mengalami deformasi seperti pada gambar di samping (d≪R). Menurut pemodelan Hertzian Contact tekanan pada area kontak dapat dinyatakan dengan persamaan: p(r) = p0 (1 −r2 2 a2) dimana r adalah jarak dari titik pusat kontak A, a adalah jari-jari lingkaran area kontak, dan p0 adalah tekanan di titik pusat kontak A dengan hubungan kesebandingan p0 ∝√d. Tentukan nilai n pada kasus ini!</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2019-q7",
+    "number": 7,
+    "type": "essay",
+    "stemHtml": "<p>Peluncuran Roket ke Matahari (Parker Solar Probe) Pada tanggal 12 Agustus 2018, NASA meluncurkan roket ke Matahari (Parker Solar Probe) untuk pertama kalinya. Pada soal ini, kita akan mengestimasi kecepatan luncur yang diperlukan roket bermassa m untuk mencapai Matahari, dan membandingkanya dengan kecepatan luncur untuk keluar dari tata surya (misi Voyager). Dalam hal ini, kita abaikan interaksi roket dengan planet-planet lainnya. a (i) bumi vbumi matahari (ii) Anggap Bumi (bermassa MB) mengelilingi Matahari (bermassa MM) secara melingkar dengan jari-jari a dan kecepatan vbumi. Terdapat dua pilihan situs untuk meluncurkan roket: (i) searah dengan kecepatan Bumi dan (ii) berlawanan arah dengan kecepatan Bumi. Anggap Bumi tidak berotasi dan tidak ada gesekan dengan atmosfer. a. Hitung kecepatan Bumi mengintari Matahari vbumi (nyatakan jawaban anda dalam parameter MM, a dan konstanta gravitasi G). Belajar Olimpiade Fisika dan Try Out Online b. Tinjau kasus peluncuran roket keluar dari tata surya. Anggap proses ini terjadi dalam dua tahapan independen: keluar dari gravitasi Bumi, dan kemudian keluar dari gravitasi Matahari. Tentukan situs peluncuran manakah yang membutuhkan energi yang lebih kecil, (i) atau (ii)! Hitung kecepatan luncur vl yang diperlukan (nyatakan jawaban anda dalam vbumi, α= MM/MB , dan β= a/R). c. Tinjau kasus peluncuran roket menuju Matahari . Anggap proses ini terjadi dalam dua tahapan independen: keluar dari gravitasi Bumi, dan kemudian meluncur menuju Matahari. Tentukan situs peluncuran manakah yang membutuhkan energi yang lebih kecil, (i) atau (ii)! Hitung kecepatan luncur vl yang diperlukan (nyatakan jawaban anda dalam vbumi, α= MM/MB , dan β= a/R). Petunjuk: Supaya “menyentuh” Matahari perihelion Roket (jarak terdekat ke Matahari) harus sangat kecil sekali (relatif terhadap jarak Bumi-Matahari a), dan bisa dianggap nol. d. Tentukan nilai numerik vl 2/vbumi 2 untuk kedua kasus di atas jika diketahui rasio β/α= 0,07 dan √2 = 1,4. Kesimpulan apakah yang bisa Anda peroleh terkait peluncuran kedua roket untuk kedua kasus b) dan c) di atas?</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  }
+]

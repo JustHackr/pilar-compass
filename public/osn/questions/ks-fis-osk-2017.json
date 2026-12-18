@@ -1,0 +1,51 @@
+[
+  {
+    "id": "klorofil-fis-osk-2017-q1",
+    "number": 1,
+    "type": "essay",
+    "stemHtml": "<p>(15 poin) Sebuah pegas telah didesain sedemikian untuk diletakkan di dasar lantai suatu kolom lift pada sebuah gedung bertingkat (lihat gambar samping). Pegas ini berfungsi untuk mengamankan orang yang di dalam lift ketika kabel lift putus dan kemudian lift terjatuh. Diketahui massa total lift dan penumpangnya adalah M dan percepatan gravitasi g. Jika pada saat lift berada pada ketinggian h diatas puncak pegas, kabel lift putus dan kemudian lift terjatuh, tentukan: a) konstanta pegas k agar penumpang lift merasakan percepatan yang tidak lebih besar dari pada 5g pada saat lift akan berhenti untuk pertama kali! b) amplitudo osilasi dinyatakan dalam h, jika setelah berhenti pegas itu kemudian berosilasi.</p><p><em>Kunci resmi (ringkasan): (solusi resmi) a) Percepatan maksimum 5g hanya terjadi pada saat gayanya maksimum: Fmax = M amax (1) Gaya maksimum terjadi pada saat pegas terkompresi maksimum. Dari Hk Newton diperoleh: Ft = Fpgs – Mg = Ma = 5 Mg  Fpgs = 6 Mg Karena gerak lift merupakan jatuh bebas dan dalam pengaruh gaya konservatif maka berlaku kekekalan A energi. Di posisi A dan B berlaku kondisi: vA = 0, yA = x + h, xA = 0 v</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2017-q2",
+    "number": 2,
+    "type": "essay",
+    "stemHtml": "<p>(13 poin) Sebuah benda bermassa M bergerak secara vertikal pada sebuah poros (seperti gambar di samping) akibat pengaruh dari sebuah gaya F yang besarnya konstan namun arahnya Poros berubah setiap waktu. Diketahui bahwa  = bt, dimana b merupakan sebuah konstanta dan t adalah waktu dalam detik. Jika koefisien gesek kinetik antara benda dan poros adalah dan bila k benda itu mulai bergerak dari keadaan diam (yaitu ketika   0 0 ), tentukan besar gaya F yang akan menyebabkan benda berhenti setelah   .</p><p><em>Kunci resmi (ringkasan): (solusi resmi) Diagram gaya: Poros FcosӨ FsinӨ f Mg Persamaan kesetimbangan (sumbu x):  F  0 x F sin  N  0  N  F sin   F sin bt Gaya gesek: f = k N = k F sin bt Persamaan gerak (sumbu y):  Fy  Ma F cos   Mg  f  Ma dv F cos bt  Mg   F sin bt  M dt k Dilindungi Undang-undang Diunduh dari www.urip.info t   v  F cos bt  Mg   F sin bt dt   Mdv k F  F  t sin bt  Mgt  k c</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2017-q3",
+    "number": 3,
+    "type": "essay",
+    "stemHtml": "<p>(12 poin) Sebuah piringan pejal bermassa M, dan berjari-jari R (I = 1⁄2MR2) dipasang pada ujung sebuah batang tak bermassa dengan panjang L. Ujung batang lainnya diberi poros tetap yang licin. Mula-mula batang disimpangkan dengan sudut  = π/3 rad terhadap garis vertikal. Jika piringan dilepaskan tanpa kecepatan awal, tentukanlah kecepatan pusat massa piringan v di titik terendahnya dengan kondisi (lihat gambar di bawah): a) Piringan di lem ke batang (lihat Gambar A). b) Piringan dipasang dengan poros licin (Gambar B). c) Sama dengan (b), hanya saja terdapat lintasan lingkaran berjari-jari (L+R) yang cukup kasar sehingga piringan tidak slip pada permukaan tersebut (Gambar C). Dilindungi Undang-undang Diunduh dari www.urip.info</p><p><em>Kunci resmi (ringkasan): (solusi resmi) a) Setiap titik piringan mengalami perpindahan yang berbeda, tergantung jarak dari poros rotasi. Karena perpindahan piringan mengikuti poros rotasi, yang berjarak L dari pusat massa piringan, kita dapat menghitung pergerakan piringan sebagai benda tegar yang memiliki momen inersia I. I’ = Ipm + M L2 = 1⁄2MR2 + ML2 I’ = 1⁄2M (R2 + 2L2) .................. (1) Karena tidak ada gaya non</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2017-q4",
+    "number": 4,
+    "type": "essay",
+    "stemHtml": "<p>(15 poin) Sebuah bola A bermassa m menumbuk bola B dengan massa 2m yang mula-mula diam (seperti yang ditunjukkan gambar di bawah). Sesaat setelah tumbukan, bola B meluncur pada lintasan yang berbentuk seperempat lingkaran berjari-jari R dan kemudian pada sudut β, gerakan bola B menjadi gerak proyektil. Diketahui bahwa tumbukan antara kedua bola bersifat lenting sebagian dengan koefisien restitusi e, dan kedua bola dapat dianggap sebagai benda titik. Tentukan besar kecepatan bola A saat menumbuk bola B. B A R </p><p><em>Kunci resmi (ringkasan): (solusi resmi) Kekekalan momentum linier: P  P  P &#x27;  P &#x27; A B A B mv  0  mv &#x27;  2 mv &#x27; A A B v  v &#x27;  2 v &#x27; A A B ......................................... (1) v &#x27;  v &#x27; v &#x27;  v &#x27; e   B A   B A v  v 0  v B A A ev  v &#x27;  v &#x27; A B A v &#x27;  v &#x27;  ev A B A .............................................. (2) Dilindungi Undang-undang Diunduh dari www.urip.info substitusi vA’ dari persamaan (2)</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2017-q5",
+    "number": 5,
+    "type": "essay",
+    "stemHtml": "<p>(15 poin) Sebuah balok kecil (massa m1) berada di atas suatu bidang miring (massa m2, sudut kemiringan ) yang diletakkan di atas alat timbangan berat (lihat gambar). Diketahui bidang miring memiliki ketinggian h dan titik pusat massanya berada pada ketinggian h/3 dari alas bidang miring. Sementara itu pada saat awal, titik pusat massa balok m1 berada di ketinggian h dari alas bidang miring. Tentukan: (a) letak posisi vertikal titik pusat massa sistem balok- bidang miring tersebut. (b) komponen vertikal kecepatan pusat massa balok dinyatakan sebagai fungsi waktu t, saat balok kecil tergeser/bergerak ke bawah di atas permukaan bidang miring (c) posisi vertikal titik pusat massa balok sebagai fungsi waktu t. (d) nilai pembacaan pada alat timbangan berat saat balok kecil mulai bergeser.</p><p><em>Kunci resmi (ringkasan): (solusi resmi) (a) Letak posisi vertikal titik pusat massa (CM) sistem balok-bidang miring: m ( h )  m ( h / )3  m  m / 3  ycm  1 2   1 2  h m  m  m  m  1 2 1 2 (b) Komponen vertikal kecepatan pusat massa balok dinyatakan sebagai fungsi waktu t : dy 1  dh dh  m dh m v cm  cm   m 1  m 2   1 1  1 v y dt m  m 1 dt 2 dt m  m dt m  m 1 y 1 2 1 2 1 2 v y 1 t ( ) Mencari :  F</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2017-q6",
+    "number": 6,
+    "type": "essay",
+    "stemHtml": "<p>(15 poin) Diketahui dua batang seragam yang disusun seperti pada gambar berikut. Batang dengan panjang D dipasang tegaklurus terhadap batang dengan panjang L1 + L2 (lihat gambar). Massa batang total adalah M. Ujung batang D diletakkan pada poros O yang licin, sedangkan pada ujung batang L1 dan batang L2 dipasang massa masing-masing berturut-turut M1 dan M2. Ternyata pada keadaan setimbang, batang D membentuk sudut  terhadap vertikal. Percepatan gravitasi g ke bawah. Tentukan tan dinyatakan dalam besaran-besaran di atas. Dilindungi Undang-undang Diunduh dari www.urip.info</p><p><em>Kunci resmi (ringkasan): (solusi resmi) Diagram gaya untuk sistem tersebut adalah Disini, L m  1 M , 3 L L D   1 2 L m  2 M , 4 L L D   1 2 D m  M 5 L L D   1 2 m  m  m  M . 3 4 5 Setiap gaya dapat diuraikan ke dalam komponen sin dan cos sebagai berikut, Ambil torka searah (berlawanan) putaran jarum jam bernilai positif (negatif). Syarat kesetimbangan adalah total torka di O sama dengan nol. O   0 Dilindu</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2017-q7",
+    "number": 7,
+    "type": "essay",
+    "stemHtml": "<p>(15 poin) Pada sistem massa-pegas-katrol di samping ini, diketahui pegas tak bermassa dengan tetapan k digantung vertikal pada atap tetap. Panjang pegas mula-mula dalam keadaan tidak tertarik atau tertekan adalah y0. Di bawah pegas tergantung sebuah katrol silinder bermassa M berjari-jari R dengan momen inersia I = MR2/2. Pada katrol tersebut terdapat tali tak bermassa yang tidak dapat mulur yang menghubungkan massa m dan m . 1 2 Jika m  m , tentukan kecepatan sudut osilasi pegas. 1 2</p><p><em>Kunci resmi (ringkasan): (solusi resmi) Diagram gaya adalah sebagai berikut. Dilindungi Undang-undang Diunduh dari www.urip.info Persamaan panjang tali: y  y   R  konstan 1 2 Dengan diturunkan dua kali ke t maka  y   y  a  a  0 1 2 1 2 a   a (1) 2 1 Ambil arah positif ke bawah. Persamaan gerak m : m g  T  m (  y   y )  m ( a  a ) (2) 1 1 1 1 1 1 Persamaan gerak m : m g  T  m (  y   y )  m (</em></p>",
+    "choices": []
+  }
+]

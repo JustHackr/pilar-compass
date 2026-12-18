@@ -1,0 +1,51 @@
+[
+  {
+    "id": "klorofil-fis-osp-2020-q1",
+    "number": 1,
+    "type": "essay",
+    "stemHtml": "<p>Perhatikan gambar berikut. Terdapat tiga buah silinder identik bermassa m dan berjari-jari r yang disusun seperti gambar di atas. Diketahui momen inersia setiap silinder adalah ηmr2 dengan η&gt; 0. Saat keadaan awal, semua silinder ditahan diam lalu dilepas secara spontan. Hitunglah percepatan silinder paling atas sesaat sistem mulai bergerak dalam kasus: a. Terdapat gesekan antara dua silinder bawah dengan lantai (silinder tidak dapat slip terhadap lantai), tetapi tidak ada gesekan antara ketiga silinder! b. Lantai licin, tetapi terdapat gesekan antara ketiga silinder! c. Antara kasus pada subsoal (a) dan (b), manakah yang lebih besar?</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2020-q2",
+    "number": 2,
+    "type": "essay",
+    "stemHtml": "<p>Perhatikan gambar berikut (gambar tidak berskala). Saat keadaan awal (gambar kiri), terdapat susunan tiga massa identik lurus bermassa m yang terhubung dengan batang tak bermassa sepanjang L (terdapat poros di A). Mulamula susunan massa m diam kemudian partikel m di tengah ditumbuk secara sentral dan elastik oleh partikel lain bermassa 2m dengan kecepatan v (partikel m atas dan bawah diam sesaat setelah tumbukan). Abaikan medan gravitasi dan dimensi dari partikel dan batang. Analisa kasus-kasus berikut: a. Saat sembarang waktu setelah tumbukan, diketahui partikel massa m atas dan bawah masing-masing membentuk sudut θ terhadap horizontal. Hitunglah kecepatan (u) partikel m tengah relatif kerangka acuan diam, dan kecepatan rotasi (ω) partikel m atas/bawah relatif partikel m tengah! b. Saat suatu waktu tertentu, terdapat momen yang mana partikel 2m dengan m atas dan bawah berada dalam satu garis lurus (gambar kanan). Tentukan nilai sudut φ tersebut!</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2020-q3",
+    "number": 3,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah bola kulit (berongga) berjari-jari R dengan massa total M, mula-mula berotasi bebas pada sumbunya dengan kecepatan sudut Ω = 2π/T0. Sumbu rotasi melewati kutub utara dan selatan dari bola tersebut. Mula-mula terdapat partikel m berada tepat di kutub utara. Partikel tersebut membutuhkan waktu nT0 untuk sampai di kutub selatan bola melalui garis bujur dengan kecepatan konstan V (akibat gerakan partikel, kecepatan sudut bola berubah-ubah). Berikut adalah ilustrasinya. Bersamaan dengan partikel tiba di kutub selatan, bola kulit telah menempuh satu periode rotasi. Momen inersia bola kulit adalah I= 2 3 MR2. Hitunglah nilai n!</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2020-q4",
+    "number": 4,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah bola pejal bermassa m dan berjari-jari R bergerak di atas meja kasar dengan kelajuan awal v0. Ujung meja berupa seperempat lingkaran berjari-jari r dan ketinggian ujung meja terhadap lantai adalah h dengan h≫R≫r. Asumsikan bola tidak pernah slip saat kontak dengan meja, tentukan: a. Sudut θ di mana bola meninggalkan ujung meja! b. Kelajuan dan kecepatan sudut bola saat lepas kontak dengan ujung meja! Selanjutnya, asumsikan selang waktu tumbukan antara bola dengan lantai sangat singkat, dan sesaat setelah tumbukan bola kembali menggelinding tanpa slip di atas lantai, tentukan: c. Kecepatan akhir bola menggelinding di lantai! d. Nilai minimum dan maksimum kecepatan awal bola v0 agar kejadian di atas dapat terjadi! Jika lantai akan mengalami kerusakan apabila resultan gaya yang diterima lantai melebihi suatu gaya maksimum Fmax, perkirakanlah: e. Waktu kontak tersingkat antara bola dengan lantai sebelum bola akhirnya menggelinding tanpa slip, untuk kedua kasus nilai ekstrem v0!</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2020-q5",
+    "number": 5,
+    "type": "essay",
+    "stemHtml": "<p>Perhatikan ilustrasi berikut. Dua buah bandul (anggap partikel) digantung pada sebuah atap miring dengan jarak antarbandul H. Massa masing-masing bandul adalah m1 dan m2 dengan panjang tali bandul masing-masing L1 dan L2. Terdapat pegas k tak bermassa yang menghubungkan kedua bandul, dan medan percepatan gravitasi bumi g konstan. Saat keadaan awal (gambar di atas), kedua bandul diam dan memiliki ketinggian yang sama relatif tanah, dan pegas dalam kondisi rileks. Kemudian, kedua bandul diberi perturbasi sehingga mulai berosilasi pada bidang planar (bidang kertas). Tentukan kecepatan sudut mode osilasi sistem tersebut. Selanjutnya, tentukan pula kecepatan sudut mode osilasi sistem tersebut untuk kasus di mana atap horizontal, massa kedua bandul sama m1 = m2 = m, dan panjang kedua bandul sama L1 = L2 = L!</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2020-q6",
+    "number": 6,
+    "type": "essay",
+    "stemHtml": "<p>Perhatikan ilustrasi kapal katamaran berikut. Katamaran (Catamaran) merupakan tipe kapal yang memiliki dua lambung (hull) paralel. Kapal katamaran sering digunakan untuk kegiatan berlayar ataupun sebagai kapal feri cepat karena memiliki gesekan air yang relatif lebih rendah jika dibandingkan dengan kapal satu lambung (monohull). Kedua lambung kapal berbentuk balok dengan jarak antarlambung L, luas penampang A, massa total kapal M, momen inersia kapal terhadap pusat massanya I, dan lebar lambung kapal d (dengan d ≪ L). Diketahui massa jenis air di sana ρ. Saat kondisi setimbang, kedua lambung kapal tercelup sejauh h1 dan ketinggian pusat massa kapal dari permukaan air adalah h2 a. Tentukanlah periode osilasi kapal jika kapal tersimpang sedikit sebesar θ! Nyatakan jawaban Anda dalam I, ρ, A, g, L, h1, dan h2. Abaikan osilasi vertikal kapal. b. Nilai h′ = h2 + 1 2 h1 merupakan ketinggian pusat massa kapal dari pusat gaya angkat pada lambung kapal. Apa syarat h′ supaya kapal tetap stabil (tidak terbalik)? Nyatakan jawaban Anda dalam M, ρ, A, dan L. c. Bandingkan katamaran dengan kapal monohull biasa. Apabila kedua kapal tersebut memiliki dimensi kapal yang sama dengan nilai h1 yang serupa, tentukan kapal mana yang mampu menampung beban lebih besar dan kapal mana yang memiliki stabilitas lebih tinggi!.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2020-q7",
+    "number": 7,
+    "type": "essay",
+    "stemHtml": "<p>Tinjau suatu sistem mekanika empat batang. Sistem ini sering dijumpai pada industri alat mekanik, contohnya di pembuatan mesin mobil, robot-robot pabrik, bahkan pada kipas angin konvensional. Sistem mekanika empat batang dapat disederhanakan sebagai berikut: terdapat satu batang yang diam sebagai acuan pergerakan batang lainnya, dua batang utama yang memiliki panjang sama, dan satu batang sebagai penggerak sistem ini. Batang terakhir ini biasanya dihubungkan ke motor listrik sebagai penyedia torsi. Keempat batang ini dihubungkan satu sama lain pada ujung-ujungnya seperti gambar di bawah. Batang putih (atas) merupakan batang penggerak (yang digerakkan oleh motor, dengan dimensi dan massa motor bisa diabaikan), batang ini memiliki panjang L/2 dan diputar dengan kecepatan sudut konstan ω. Dua batang abu-abu merupakan batang utama yang panjangnya L. Batang hitam merupakan batang yang tidak dapat bergerak dengan panjang kL (dengan 0 &lt; k&lt; 0,5). Tentukan: a. Kecepatan sudut batang kiri ω1 dinyatakan dalam ω, θ1, θ2, dan φ! b. Jangkauan sudut yang bisa dibentuk oleh batang kiri di kuadran I dan II (0 ≤θ1 ≤π)! Nyatakan jawaban Anda dalam k. Untuk kondisi selanjutnya, ambil nilai k mendekati 0,5 dan tinjau jenis gerakan dengan kondisi θ1 tidak selalu sama dengan θ2. c. Ketika batang kiri berada dalam posisi tegak lurus terhadap batang bawah (pada kondisi 90° = θ1 ≠ θ2), gambarkan secara kuantitatif keadaan sistem empat batang tersebut! d. Tentukan kecepatan sudut batang kiri ω1s dalam ω sesuai kondisi pada subsoal (c)! Tentukan pula percepatan sudut batang kiri α1s dalam ω pada saat itu! Sekarang misalkan motor yang menggerakkan batang atas dicabut, sehingga sistem ini dapat bergerak bebas. Pada awalnya, batang atas diposisikan horizontal dan berada pada titik tertingginya. Lalu batang kiri diberikan gangguan kecil ke kiri sehingga sistem ini mulai bergerak. Asumsikan sistem tersebut terdiri dari batang yang homogen dan terdapat percepatan gravitasi g. e. Tentukan kecepatan sudut batang kiri pada kondisi 90° = θ1 ≠θ2! Nyatakan jawaban Anda dalam g dan L.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  }
+]

@@ -1,0 +1,416 @@
+[
+  {
+    "id": "klorofil-kim-osp-2017-q1",
+    "number": 1,
+    "type": "pilgan",
+    "stemHtml": "<p>Larutan pekat asam klorida, HCI, adatah tarutan 36% w/w HCI dalam air. Larutan ini memiliki rapat massa 1, 18 g/cm3. Konsentrasi larutan tersebut adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>1,16 M</p>",
+      "<p>9,87 M</p>",
+      "<p>11,65 M Folder OSN</p>",
+      "<p>19,70 M</p>",
+      "<p>23,30M</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osp-2017-q2",
+    "number": 2,
+    "type": "pilgan",
+    "stemHtml": "<p>Suatu reaksi kimia dapat disebut sebagai suatu reaksi oksidasi jika: (1) mengatami perubahan bilangan oksidasi yang lebih tinggi dari semuta (2) kehitangan etektron (3) menerima proton (4) bersenyawa dengan oksigen (5) berubah menjadi fasa gas Jawaban yang paling tepat adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>1, 2, 3</p>",
+      "<p>1, 2,4</p>",
+      "<p>1, 3, 5</p>",
+      "<p>1, 3, 4</p>",
+      "<p>2,4,5</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osp-2017-q3",
+    "number": 3,
+    "type": "pilgan",
+    "stemHtml": "<p>Dari reaksi-reaksi berikut: (1) Cb+ I03-+ 20H- ~ 104-+ 2 c1- + H20 (2) Cb+ 20H- ~ c10- + c1- + H20 (3) 3Cto- ~ 2c1- + CI03-. (4) H2 +Cb~ 2HCI yang merupakan reaksi disproporsionasi (auto oksidasi-reduksi) adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>1, 2, 3</p>",
+      "<p>2, 4</p>",
+      "<p>2,3</p>",
+      "<p>3, 4</p>",
+      "<p>1, 3, 4</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osp-2017-q4",
+    "number": 4,
+    "type": "pilgan",
+    "stemHtml": "<p>Molalitas senyawa para-diklorobenzena (CsH4Cb) dalam suatu larutan yang dibuat dengan cara metarutkan 2,65 g CsH4Cb dalam 50 ml benzena (kerapatan = 0,879 g/mL) adatah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>0,018 m</p>",
+      "<p>0,041 m</p>",
+      "<p>0,180m</p>",
+      "<p>0,410m</p>",
+      "<p>1,810m</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osp-2017-q5",
+    "number": 5,
+    "type": "pilgan",
+    "stemHtml": "<p>Sebanyak 10 g parafin, C20H•2, suatu zat terlarut yang tak mudah menguap, dilarutkan dalam 50 g benzena, C5H5. Pada suhu 53 °C, tekanan uap murni benzena adalah 300 torr. Tekanan uap larutan pada suhu tersebut adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>298 torr</p>",
+      "<p>292 torr</p>",
+      "<p>284 torr</p>",
+      "<p>275 torr</p>",
+      "<p>267 torr</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osp-2017-q6",
+    "number": 6,
+    "type": "pilgan",
+    "stemHtml": "<p>Kreatinin adalah produk samping dari metabolisme nitrogen yang dapat digunakan untuk indikasi fungsi renal. Sebanyak 4,04 g sampel kreatinin dilarutkan dalam air menghasilkan 100 ml larutan dengan tekanan osmosis sebesar 8,73 mmHg pada 25 °C. Massa molekul kreatinin adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>4,3 x 105 g/mol</p>",
+      "<p>8,6 x 105 g/mol</p>",
+      "<p>4,3 x 104 g/mol</p>",
+      "<p>8,6 x 104 g/mol</p>",
+      "<p>1,3 x 103 g/mol</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osp-2017-q7",
+    "number": 7,
+    "type": "pilgan",
+    "stemHtml": "<p>Sampel senyawa dengan berat 7,85 g memiliki rumus empiris C5H4, dilarutkan dalam 301 g benzena. Titik beku larutan ini 1,05 °C di bawah titik beku benzena murni (Diketahui kfbenzena = 5,12 °C/m). Rumus molekul senyawa ini adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>CsH•</p>",
+      "<p>C10Ha</p>",
+      "<p>C1sH12</p>",
+      "<p>C20H16</p>",
+      "<p>C2sH20</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osp-2017-q8",
+    "number": 8,
+    "type": "pilgan",
+    "stemHtml": "<p>Suatu larutan metanol 60% dalam air membentuk sistem azeotrop, sehingga ketika dilakukan distilasi sederhana tidak akan memisah dengan sempurna. Di antara pernyataan berikut: (1) !&#x27;!.Hpelarutae metanol-air &lt; 0 (eksoterm) (2) Larutan metanol-air mengalami penyimpangan positif hukum Raoul! (3) lnteraksi metanol-air &gt; interaksi metanol-metanol; interaksi air-air (4) !&#x27;!. Vpelarntae metanol-air &gt; 0 (endoterm) yang dapat menjelaskan fenomena di atas adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>1, 2 dan 3</p>",
+      "<p>1dan3</p>",
+      "<p>2 dan 4</p>",
+      "<p>1</p>",
+      "<p>4</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osp-2017-q9",
+    "number": 9,
+    "type": "pilgan",
+    "stemHtml": "<p>Di antara molekul berikut ini: :·i:: :F: I • i= .. .cr; 1. · .. f&#x27;;:B&lt;:: • • • 2 .•• I • 3. :F-1···&quot;&#x27;• I .. .. 1&quot;: • ·o&lt;/N.::--.. • &#x27;0&quot; :f. .. I. ·f.· :F: yang mempunyai struktur (struktur-struktur) titik Lewis yang benar adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>1, 2 dan 3</p>",
+      "<p>Hanya 1 dan 2</p>",
+      "<p>Hanya 2 dan 3</p>",
+      "<p>Hanya 2</p>",
+      "<p>Hanya 3</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osp-2017-q10",
+    "number": 10,
+    "type": "pilgan",
+    "stemHtml": "<p>Metilbenzoat, disebut jug a &quot;min yak Niobe&quot;, digunakan dalam parfum (minyak-wangi), memiliki struktur sebagai berikut. Karbon 1 &quot;&quot;&#x27;- . &quot;&quot;&#x27;I ~ H/ Karbon 3 c c I H &quot;c/ .::::::,c/ :\\..--c-H II I \\H ,,..c......_ .:re-..... H C H I Karbon2 H Hibridisasi atom karbon 1, 2 dan 3 dalam struktur minyak Niobe di atas berturut turut adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>sp, sp, sp2</p>",
+      "<p>sp, sp2, sp3</p>",
+      "<p>sp&quot;, sp&quot;, sp&#x27;&#x27;</p>",
+      "<p>sp&quot;, sp&quot;, sp2</p>",
+      "<p>sp, sp, sp3</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osp-2017-q11",
+    "number": 11,
+    "type": "pilgan",
+    "stemHtml": "<p>Dalam pembakaran sempurna gas asetilena, C2H2, perubahan hibridisasi yang dapat terjadi pada atom karbon (bila ada) adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>sp3 ke sp</p>",
+      "<p>sp2 ke sp3</p>",
+      "<p>sp2 ke sp</p>",
+      "<p>sp ke sp3</p>",
+      "<p>sp ke sp</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osp-2017-q12",
+    "number": 12,
+    "type": "pilgan",
+    "stemHtml": "<p>Jumlah ikatan pi (it) yang terdapat dalam molekul berikut ini adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>2</p>",
+      "<p>4</p>",
+      "<p>6</p>",
+      "<p>7</p>",
+      "<p>10</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osp-2017-q13",
+    "number": 13,
+    "type": "pilgan",
+    "stemHtml": "<p>Suatu kristal senyawa logam fluorida, ion-ion fluorida menempati posisi kisi kubus di setiap sudut (pojok) dan pada bagian muka, sedangkan 4 atom logam menempati posisi di dalam badan kubus dari sel satuan kristalnya. Ru mus molekul logam fluorida tersebut adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>MF</p>",
+      "<p>MF2</p>",
+      "<p>MF3</p>",
+      "<p>M•F1•</p>",
+      "<p>MF a</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osp-2017-q14",
+    "number": 14,
+    "type": "essay",
+    "stemHtml": "<p>Reaksi (CH3)3CCI dalam larutan basa sesuai dengan persamaan berikut: (CH3)3CCI + OH- -7 (CH3)3COH + c1- Mekanisme reaksi yang disepakati untuk reaksi tersebut adalah: (CH3)3CCI -7 (CH3)3C+ + c1- (lambat) (CH3)3C+ + OH- -7 (CH3)3COH (cepat) Pernyataan hukum laju yang paling tepat untuk reaksi tersebut adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-kim-osp-2017-q15",
+    "number": 15,
+    "type": "pilgan",
+    "stemHtml": "<p>Gas N20• sebanyak 0,31 mol dimasukkan ke dalam wadah 5 L pada 50 °C. Sebagian dari N20• kemudian terdisosiasi menjadi N02, dengan reaksi: N20•(g) &quot;&#x27;2N02(g). Jika tekanan total pada kesetimbangan adalah 2,20 atm, maka tetapan kesetimbangan, K0, reaksi tersebut adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>0,14</p>",
+      "<p>1,14</p>",
+      "<p>2,42</p>",
+      "<p>11,40</p>",
+      "<p>24,30</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osp-2017-q16",
+    "number": 16,
+    "type": "pilgan",
+    "stemHtml": "<p>Anda mempunyai dua jenis larutan penyangga (buffer), yaitu larutan penyangga &quot;A&quot; dan larutan penyangga &quot;B&quot; yang dibuat dengan menggunakan asam propanoat dan kalsium propanoat (yang biasa digunakan sebagai pengawet makanan). Jika larutan penyangga &quot;A&quot; mengandung 0, 10 M asam dan garamnya, sedangkan larutan penyangga &quot;B&quot; mengandung 0,20 M asam dan garamnya, maka pernyataan di bawah ini yang paling tepat adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>Kedua larutan penyangga akan mempunyai pH yang sama dan kapasitas buffer yang sama.</p>",
+      "<p>Larutan &quot;B&quot; akan mempunyai pH lebih tinggi dan kapasitas buffer lebih besar.</p>",
+      "<p>Larutan &quot;B&quot; akan mepunyai pH lebih rendah dan keduanya akan mempunyai kapasitas buffer yang sama</p>",
+      "<p>Larutan &quot;B&quot; akan mepunyai pH lebih rendah dankapasitas buffer lebih besar</p>",
+      "<p>Kedua larutan akan mempunyai pH yang sama, dan larutan &quot;B&quot; mempunyai kapasitas buffer lebih besar.</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osp-2017-q17",
+    "number": 17,
+    "type": "essay",
+    "stemHtml": "<p>Sebanyak 25,0 ml larutan asam monoprotik dititrasi dengan 0,115 M NaOH dan diperoleh kurva titrasi di bawah ini. 12.0 pH 100 ~ larutan : ~- . / •Titik Ekivalen 4.0~ 2.() 5 10 15 20 25 30 35 40 45 ml larutan Na OH 0, 115 M yang ditambahkan Di antara indikator berikut yang paling tepat untuk titrasi ini adalah lndikator DKa</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-kim-osp-2017-q18",
+    "number": 18,
+    "type": "pilgan",
+    "stemHtml": "<p>Di antara senyawa berikut yang mempunyai kelarutan molar paling besar dalam air adalah Senvawa «;</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>CdCQ3 5,2 x 10-12</p>",
+      "<p>Cd(OH)2 5,9 x 10-15</p>",
+      "<p>CaF2 4,0 x 10-11</p>",
+      "<p>Agl 8,3 x 10-17</p>",
+      "<p>ZnC03 2,0 x 10-10</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osp-2017-q19",
+    "number": 19,
+    "type": "pilgan",
+    "stemHtml": "<p>Arus listrik 0,0965 A dialirkan ke dalam 50 ml larutan NaCl 0, 1 M selama 1000 detik, maka konsentrasi OH- dalam larutan adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>0,0005 M</p>",
+      "<p>0,0010 M</p>",
+      "<p>0,0020 M</p>",
+      "<p>0,0100M</p>",
+      "<p>0,0200 M</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osp-2017-q20",
+    "number": 20,
+    "type": "pilgan",
+    "stemHtml": "<p>Gambar berikut adalah suatu sel Volta dengan elektroda magnesium yang dicelupkan ke dalam larutan magnesium klorida (MgCl2) dan elektroda perak (Ag) yang dicelupkan kedalam larutan perak nitrat, AgN03. ~---&lt;V~--~ kawat . .,. ~!Fil I II ,,., Vottmeter penghubung ~- ~ch I ~,~, I I ~., I Mg(s) + Ag&#x27;(aq) Ag(s) + Mg2•(aq) Kedua setengah sel dihubungkan oleh jembatan garam. Cara yang paling tepat untuk menambah potensial sel adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>Penambahan NaCl ke dalam kedua setengah sel.</p>",
+      "<p>Menaikkan konsentrasi Mg2&#x27; dan menurunkan konsentrasi Ag&#x27;.</p>",
+      "<p>Menambah ukuran elektroda Mg dan mengurangi ukuran elektroda Ag.</p>",
+      "<p>Mengurangi ukuran elektroda Mg dan menambah ukuran elektroda Ag.</p>",
+      "<p>Menurunkan konsentrasi Mg2&#x27;.</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osp-2017-q21",
+    "number": 21,
+    "type": "pilgan",
+    "stemHtml": "<p>Nilai tetapan kesetimbangan untuk reaksi berikut ini pada 298 K adalah 2Ag&#x27;(aq) + 21-(aq) ~ l2(s) + 2Ag(s) E&quot; = +0,265 v</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>87,90</p>",
+      "<p>7,73 x 103</p>",
+      "<p>2,99x104</p>",
+      "<p>1,60x107</p>",
+      "<p>9,21 x 108</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osp-2017-q22",
+    "number": 22,
+    "type": "pilgan",
+    "stemHtml": "<p>Suatu senyawa tak dikenal ditemukan dan memiliki rumus molekul C10H2002. Di antara kelompok senyawa berikut yang bukan merupakan kelompok yang mungkin dimiliki oleh senyawa ini adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>alkuna</p>",
+      "<p>alkena</p>",
+      "<p>alkohol</p>",
+      "<p>ester</p>",
+      "<p>eter</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osp-2017-q23",
+    "number": 23,
+    "type": "pilgan",
+    "stemHtml": "<p>Nama senyawa berikut yang paling sesuai dengan konvensi tata nama resmi IUPAC adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>3,3-dikloro-5-propilheptana</p>",
+      "<p>3,3-dikloro-5-etilheptana</p>",
+      "<p>5,5-dikloro-3-propilheptana</p>",
+      "<p>6,6-dikloro-4-etiloktana</p>",
+      "<p>3,3-dikloro-5-etiloktana</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osp-2017-q24",
+    "number": 24,
+    "type": "pilgan",
+    "stemHtml": "<p>Senyawa C6H5CH3 (toluena) memiliki ciri berikut, kecua/i</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>Bersifat aromatik seperti benzena.</p>",
+      "<p>Mengalami delokalisasi elektron dalam strukturnya.</p>",
+      "<p>Mengalami reaksi substitusi elektrofilik pada aromatik.</p>",
+      "<p>Mengalami reaksi eliminasi melepaskan ion CH3• dan H20.</p>",
+      "<p>Dapat dioksidasi membentuk C6HsCOOH (asam benzoat).</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osp-2017-q25",
+    "number": 25,
+    "type": "pilgan",
+    "stemHtml": "<p>Pasangan senyawa golongan ester dan amina adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>CH3COOH dan CH3CONH2</p>",
+      "<p>CH3CH20H dan CH3COOCH3</p>",
+      "<p>CH3CH2COOCH3 dan CH3CH2NH2</p>",
+      "<p>CH3CQCH3 dan CH3NH2</p>",
+      "<p>CH30CH3 dan CH3CONH2</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osp-2017-q26",
+    "number": 26,
+    "type": "pilgan",
+    "stemHtml": "<p>Oksidasi senyawa asam (R)-3-bromo-5-hidroksipentanoat (lihat struktur di bawah ini) akan menghasilkan senyawa asam 3-bromopentanadioat. Sifat optis senyawa asam 3-bromopentanadioat adalah ~ HO OH</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>Campuran dua diastreoisomer dengan jumlah yg berbeda</p>",
+      "<p>Campuran rasemat</p>",
+      "<p>Senyawa akhiral</p>",
+      "<p>Senyawa meso</p>",
+      "<p>Senyawa enansiomer</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osp-2017-q27",
+    "number": 27,
+    "type": "pilgan",
+    "stemHtml": "<p>Hubungan antara dua struktur senyawa sistein di bawah ini adalah COOH COOH = NH2</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>ldentik</p>",
+      "<p>Konformasi berbeda dari senyawa yang sama</p>",
+      "<p>Diastereomer</p>",
+      "<p>Enansiomer</p>",
+      "<p>Isomer konstitusi</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osp-2017-q28",
+    "number": 28,
+    "type": "essay",
+    "stemHtml": "<p>Di antara produk reaksi-reaksi berikut yang menunjukkan produk utama adalah 6 ~ A ex: ~Br () B. C. D. E.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-kim-osp-2017-q29",
+    "number": 29,
+    "type": "pilgan",
+    "stemHtml": "<p>Senyawa berikut ini mempunyai isomer geometri. I II Di antara pilihan di bawah ini yang paling tepat menunjukkan urutan skala prioritas paling tinggi menurut aturan CIP (Cahn, Ingold dan Prelog) adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>I. - C2Hs &gt; H2C=CH- II. -CH2-0H &gt; -COH</p>",
+      "<p>I. - C2Hs &gt; H2C=CH- 11.-COH &gt; CH2-0H</p>",
+      "<p>I. H2C=CH- &gt; -C2Hs II. -CH2-0H &gt; -COH</p>",
+      "<p>I. H2C=CH- &gt; -C2Hs II. -CH2-0H &gt; -COH</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osp-2017-q30",
+    "number": 30,
+    "type": "essay",
+    "stemHtml": "<p>Prociuk yang dihasilkan dari reaksi senyawa 2-metil anilin di bawah ini adalah CC NH2 ? 1. NaN02 + HCI• 2.CuBr • CH3 A. B. C. D. CC NHBr E. CH3 BAGIAN B: Essay</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-kim-osp-2017-q31",
+    "number": 31,
+    "type": "essay",
+    "stemHtml": "<p>(18 poin) Asam sulfat dapat terbentuk di alam melalui oksidasi mineral mineral sulfida, misalnya mineral pirit, FeS2. Air yang dihasilkan dapat mempunyai tingkat keasaman yang sangat tinggi. Air yang bersifat asam ini mampu melarutkan berbagai mineral sulfida, dan menghasilkan warna-warna cerah dan aliran air tersebut bersifat racun. Oksidasi mineral padat pirit (FeS2) di aliran air alam dapat menghasilkan besi(ll) dan asam sulfat. a. Tuliskan reaksi setara oksidasi pirit dalam air (termasuk fasanya). (2 poin) Selanjutnya, di aliran air alam yang bersifat asam tersebut, ion besi(ll) dapat dioksidasi lebih lanjut menjadi ion besi(lll). b. Tuliskan reaksi setara oksidasi besi(ll) menjadi besi(lll) di dalam air di lingkungan asam (termasuk fasanya). (2 poin) Adanya ion besi(lll) dalam air tersebut dapat mengoksidasi pirit, dan proses oksidasi ini dapat mempercepat peningkatan kadar asam karena terbentuknya asam sulfa!. c. Tuliskan reaksi setara ion besi(lll) dengan pirit dalam air. (2 poin) Ion besi(lll) juga dapat terhidrolisis dan mengendap sebagai besi(lll) hidroksida yang berwarna kuning dan selanjutnya membentuk besi(lll) oksida. d. Tuliskan reaksi setara pembentukan besi(lll) hidroksida dan besi(lll) oksida dalam air. (3 poin) Bila pirit dioksidasi dengan udara kaya oksigen, maka akan terbentuk besi(lll) dan gas belerang dioksida. e. Tuliskan reaksi setara beserta fasanya untuk reaksi pembakaran pirit (FeS2) menjadi oksida besi dan belerang dioksida. (2 poin) f. Hitung berat volume belerang dioksida (pada 600 K dan 1 atm) dan berat besi(lll) oksida yang dihasilkan dari proses oksidasi sempurna 1 kg bijih pirit yang mengandung 84% FeS2. (7 poin)</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-kim-osp-2017-q32",
+    "number": 32,
+    "type": "essay",
+    "stemHtml": "<p>(15 poin) Gambar di bawah ini menunjukkan 1 L larutan HX, HY dan HZ dalam air, tetapi molekul air tidak digambarkan secara visual. Tanda &#x27;&amp;&#x27; mewakili molekul HX, HY atau HZ, tanda &#x27;#&#x27; mewakili ion hidronium H30• dan tanda &#x27;@&#x27; mewakili anion x-, Y-atau z- . Setiap tanda mewakili 1 mol partikel. &amp; # @ &amp; @ &amp; # @ @ # # &amp; # @ &amp; # @ @ &amp; # &amp; @ # HX HY HZ a. Tuliskan reaksi penguraian ketiga asam tersebut. (3 poin) b. Hitung tetapan ionisasi ketiga asam tersebut. (6 poin) c. Urutkan kekuatan asam-asam tersebut mulai dari yang paling lemah. (3 poin) d. Urutkan kekuatan basa konjugasi dari ketiga asam tersebut mulai dari yang paling lemah. (3 poin)</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-kim-osp-2017-q33",
+    "number": 33,
+    "type": "essay",
+    "stemHtml": "<p>(23 poin) Suatu unsur X dengan Cl2 dapat membentuk 3 senyawa yaitu XCl2, XCI., dan XCl5. Salah satu senyawa oksidanya adalah X03, dan X dapat bereaksi dengan Na membentuk senyawa Na2X. a. Tentukan dan jelaskan apakah X merupakan unsur logam ataukah non-logam. (3 poin) b. Tentukan dan jelaskan golongan dan periode unsur X dalam label periodik unsur. (3 poin) c. Gambarkan struktur Lewis untuk XCl2, XCl4, XCl5, dan X03. (8 poin) d. Berdasarkan gambar struktur yang Anda buat (seal c), tentukan dan jelaskan molekul yang bersifat polar. (4 poin) e. Tuliskan orbital hibrida atom X dalam molekul XCl4 dan XCl5. (2 poin) f. Unsur X dapat membentuk senyawa MgX. lkatan ion yang manakah yang lebih kuat Na2X ataukah MgX. Jelaskan. (3 poin)</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-kim-osp-2017-q34",
+    "number": 34,
+    "type": "essay",
+    "stemHtml": "<p>(17 poin) Pengukuran kinetika reaksi penguraian gas N02 dilakukan dalam silinder tertutup bervolume 1 L. Reaksi yang terjadi: 2N02(g) ---&gt; 2NO(g) + 02(g) Setiap percobaan diawali dengan mengisi silinder dengan gas N02 hingga tekanannya mencapai Po pada temperatur T. Tekanan dalam silinder (Pi) dicatat setiap 30 detik selama reaksi berlangsung. Data yang diperoleh adalah sebagai berikut l(detik) 0 30 60 90 P,(atm) 0,8 1,176 1,188 1,192 PN02 (atm) 0,8 a b c a. Tentukan tekanan parsial gas N02 setelah reaksi berlangsung selama 30, 60 dan 90 detik. (6 poin) Kurva 1/[N02] terhadap waktu (t) telah dibuat untuk menentukan persamaan laju reaksi penguraian gas N02. Dua kurva untuk reaksi pada temperatur berbeda (460 dan 477 K) ditunjukkan di bawah ini. • T=460K O T=477K y = 1.951x + 10 s 0 500 ;:;;j400 ~300 50 100 150 200 250 300 350 400 Waktu (detlk) b. Tentukan persamaan laju reaksi penguraian gas N02. (2 poin) c. Tentukan nilai tetapan laju (k) reaksi tersebut pada 460 K. Nyatakan dengan satuan yang tepat. (2 poin) d. Jika reaksi penguraian gas N02 dilakukan pada 460 K dan [N02]0 = 0, 1 M, hitung waktu yang diperlukan agar [N02] = 0,05 M. (3 poin) e. Tentukan energi pengaktifan reaksi (Ea) penguraian gas N02. (4 poin)</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-kim-osp-2017-q35",
+    "number": 35,
+    "type": "essay",
+    "stemHtml": "<p>(15 poin) Kubana (CsHs) adalah kristal padat hidrokarbon sintetis yang terdiri dari delapan atom karbon yang terletak pada sudut-sudut kubus, dengan satu atom karbon terikat pada setiap atom karbon lainnya. Kubana yang memiliki kerapatan 1,29 g/cm3 merupakan hidrokarbon dengan kerapatan tertinggi. Ketika satu satuan volume kubana dibakar, jumlah energi yang dihasilkan adalah 1,58 kali lebih besar daripada energi yang dihasilkan dari pembakaran satu satuan volume senyawa aromatik stirena (CsHs) (kerapatan = 0,909 g/cm3); 1,80 kali lebih besar daripada pembakaran satu satuan volume oktana (CsH18) (0,703 g/cm3); dan 6,06 kali lebih besar daripada pembakaran satu satuan volume hidrogen cair (0,070 g/cm3). Kubana Stirena a. Berdasarkan strukturnya, tuliskan jenis orbital hibrida atom C (sp, sp2 atau sp3) pada kubana (CsHs). (2 poin) b. Hitung berapa energi (kJ/dm3) yang dihasilkan ketika satu satuan volume H2 cair dibakar. Diketahui: entalpi pembentukan standar C02 dan C8H18 secara berturut- turut adalah -393,9 kJ/mol dan -250,0 kJ/mol. (4 poin) c. Hitung entalpi pembakaran dan entalpi pembentukan standar untuk kubana (kJ/mol). (3 poin) d. Hitung entalpi pembakaran dan entalpi pembentukan standar untuk stirena (kJ/mol). (3 poin) e. Jelaskan mengapa entalpi pembentukan standar kubana dan stirena berbeda. (3 poin)</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-kim-osp-2017-q36",
+    "number": 36,
+    "type": "essay",
+    "stemHtml": "<p>(24 poin) Fenol, yang juga dikenal sebagai asam karbolat adalah senyawa aromatik dengan formula CsHsOH. Senyawa ini berwarna putih dan dapat menguap. Fenol pertama kali di ekstrak pada awal abad ke-19 dari tar batubara, tetapi kini diproduksi dengan skala besar (sekitar 7 milyar kg/tahun) dari minyak bumi. Sebagian besar fenol digunakan untuk memproduksi aspirin, pewarna, resin sebagai bahan plastik dan zat perekat. Sekarang fenol dapat disintesis melalui beberapa metode, di antaranya sebagai berikut: ----- o-S03H 1. NaOH ()OH (Reaksi 1) ,7 300-350 °C ,7 0-CI 2.W 1. NaOH. H20 - ()OH (Reaksi 2) ,7 370 °C ,7 2.W a. Gambarkan mekanisme reaksi dari Reaksi 1 dan Reaksi 2. (8 poin) b. Tuliskan nama senyawa antara (intermediet) pada Reaksi 1 dan Reaksi 2. (4 poin) c. Salah satu metode sintesis fenol dalam industri menggunakan katalis asam, di antaranya yaitu reaksi kumen hidroperoksida dengan asam sulfat seperti berikut: (YOH v Kumen hldrukslperokslda Selesaikan mekanisme reaksi berikut untuk menghasilkan fenol dan aseton. (4 poin) _cl. H (:O• . O-OH I 0 I O, I H C(CH3)z ~I + o-C(CH3)z ~I o--C(CH3) ,__.. ,,::::&#x27; ,,::::&#x27; CH3 o- d. Senyawa fenol (pKa = 10) lebih bersifat asam dibandingkan alkohol lainnya (etanol pKa = 16, tett-butilalkohol pKa = 18). Tentukan urutan keasaman jika fenol tersubstitusi gugus-gugus seperti pada gambar berikut. (4 poin) C( G ~ -OCH3, -CH3, -Cl, -N02 e. Tentukan produk-produk dari reaksi fenol di bawah ini dan gambarkan strukturnya. (4 poin) Y OH -- # CH3</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-kim-osp-2017-q37",
+    "number": 37,
+    "type": "essay",
+    "stemHtml": "<p>(22 poin) Parasetamol atau asetaminofen adalah obat penghilang rasa sakit dan demam yang paling banyak digunakan karena obat ini memiliki sedikit efek samping dan lebih ringan di perut, berbeda dengan aspirin dan ibuprofen yang dapat menyebabkan iritasi lambung. Parasetamol memiliki khasiat analgesik dan antipiretik. Struktur parasetamol adalah sebagai berikut. a. Tuliskan nama IUPAC dari parasetamol. (2 poin) b. Parasetamol dapat disintesis dari fenol (CsHsOH) melalui reaksi substitusi elektrofilik terhadap aromatik dengan skema reaksi sebagai berikut. Gambarkan struktur senyawa D, E dan F dalam proses sintesis D D parasetamol. (9 poin) 6 OH H2S04 encer + NaN03 LJ D D 0 0 ¢ OH NaBH4 )lo)l__ HNI( Parasetamol c. Cara sintesis parasetamol lainnya adalah metode Hoechst-Celanese di industri farmasi sebagaimana skema berikut. Gambarkan struktur senyawa G, dan H. (6 poin) ¢ CF,COOH I soa, 1 Ambe~yst 15 HNI( G H 0 Para.setamol d. Gambarkan struktur hasil hidrolisis parasetamol dalam suasana asam dan tuliskan nama senyawa tersebut berdasarkan IUPAC. (5 poin) + + + + +SEMOGA BERHASIL+ + + + +</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  }
+]

@@ -1,0 +1,261 @@
+[
+  {
+    "id": "klorofil-fis-osk-2021-q1",
+    "number": 1,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah satelit bermassa m berada pada orbit geosinkronus di sekitar bumi yang bermassa M dan berjari- jari R sehingga periode orbit satelit mengitari bumi sama dengan periode rotasi bumi terhadap sumbunya. Kecepatan sudut rotasi bumi sama dengan ω. Konstanta gravitasi universal sama dengan G. Jika jari-jari orbit geosinkronus satelit menurut pusat bumi sama dengan r, maka r bisa saja dinyatakan sebagai r= kGαmβMγRδωε dengan k suatu bilangan positif, serta α, β, γ, δ, dan ε merupakan bilangan pangkat. Nilai k+α+β γ+δ+ε sama dengan ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2021-q2",
+    "number": 2,
+    "type": "essay",
+    "stemHtml": "<p>Densitas ρ dari sebuah silinder homogen dapat ditentukan melalui pengukuran massa m, panjang l, dan diameter silinder d. Jika hasil pengukurannya menunjukkan: m= 67.34 ± 0.02 g, l= 25.18 ± 0.05 mm, dan d= 32.17 ± 0.04 mm, maka densitas silinder tersebut memiliki ketidakpastian Δρ sebesar .... kgm−3.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2021-q3",
+    "number": 3,
+    "type": "essay",
+    "stemHtml": "<p>Dua buah peluru ditembakkan secara bersamaan dengan kecepatan awal v0 = 25 m/s dari ketinggian h= 25 m. Peluru pertama bersudut θ terhadap horizontal, sedangkan peluru kedua bersudut awal 180° terhadap peluru pertama. Nilai cos θ= 0.6. Ketika kedua peluru mencapai tanah, jarak antara keduanya adalah .... meter.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2021-q4",
+    "number": 4,
+    "type": "essay",
+    "stemHtml": "<p>Suatu partikel sedang bergerak dengan lintasan parabola dalam pengaruh gravitasi dan hambatan udara diabaikan. Pada saat partikel memiliki besar komponen kecepatan vertikal 9 m/s, sudut kecepatan terhadap sumbu horizontal adalah 60°. Jika di saat lain besar komponen kecepatan di arah vertikal adalah 3 m/s, maka besarnya sudut kecepatan terhadap sumbu horizontal adalah ....</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2021-q5",
+    "number": 5,
+    "type": "essay",
+    "stemHtml": "<p>Dua partikel ditembakkan secara bersamaan dalam pengaruh gravitasi dan hambatan parabola dengan vektor kecepatan awal masing-masing adalah v1 = [1 5 ] m/s dan v2 = [u 1] m/s. apabila selama gerak hanya terjadi satu kali keadaan dimana kedua kecepatan partikel saling tegak lurus, maka nilai u adalah .... (nyatakan dalam bilangan bulat tanpa angka di belakang koma). Petunjuk: ambil angka yang terkecil.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2021-q6",
+    "number": 6,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah benda bergerak lurus sepanjang garis lurus dalam arah yang konstan. Jarak yang ditempuh benda s (dalam meter) sebagai fungsi waktu t (dalam sekon) dapat digambarkan seperti kurva di bawah. Kecepatan maksimum benda adalah ... m/s.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2021-q7",
+    "number": 7,
+    "type": "essay",
+    "stemHtml": "<p>Ada sebuah kapal berlayar dari pelabuhan dengan kecepatan 30 m/s. Kemudian mercusuar memancarkan sinyal secara bersamaan di dua medium yang berbeda yaitu di air dan di udara yang berturut-turut memiliki kecepatan 1500 m/s dan 300 m/s. Selisih waktu ketika kapal menerima sinyal dari air dan ketika kapal menerima sinyal dari udara adalah 12 s. Berapakah jarak antara kapal dan pelabuhan ketika kapal menerima sinyal melalui air?</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2021-q8",
+    "number": 8,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah kapal pesiar bergerak sepanjang ekuator ke arah timur dengan kecepatan v0 = 30 km/jam. Angin selatan tiba-tiba berhembus pada arah φ= 60° terhadap ekuator dengan kecepatan v= 15 km/jam. Sudut relatif angin terhadap kapal kerangka acuan tetap kapal θ= ⋯derajat.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2021-q9",
+    "number": 9,
+    "type": "essay",
+    "stemHtml": "<p>Ada tiga orang turis A, B, dan C yang bepergian dari hotel yang sama menuju tempat wisata W berjarak 8 km. Hanya ada satu sepeda yang dapat digunakan oleh maksimal dua orang. Anggap bahwa lintasan dari hotel menuju W adalah lintasan lurus satu dimensi. Mereka mengatur cara sebagai berikut: A dan B naik sepeda dari hotel menuju W dengan kecepatan 20 km/jam. Pada saat bersamaan C mulai berjalan kaki dari hotel menuju W dengan kecepatan 4 km/jam. Sampai di tempat tertentu, B turun dari sepeda dan melanjutkan perjalanan menuju W dengan berjalan kaki dengan kecepatan 4 km/jam. Di saat bersamaan A berbalik arah menuju C dengan bersepeda dengan kecepatan yang sama 20 km/jam. Ketika A bertemu C, C ikut naik sepeda bersama A dan berbalik arah menuju W dengan kecepatan sepeda yang sama sebesar 20 km/jam. Ketiganya sampai di W pada waktu yang sama. Waktu yang dibutuhkan dari hotel ke W adalah .... menit.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2021-q10",
+    "number": 10,
+    "type": "essay",
+    "stemHtml": "<p>Terdapat sistem roda rantai tak slip yang terdiri dari tiga buah roda dengan radius ra= 2 cm, rb= 4 cm, dan rc= 3 cm. Diketahui pusat roda b dan c dapat bergerak bebas, sedangkan roda a tidak. Masing- masing roda memiliki kecepatan sudut rotasi ωa= 8 rad/s, ωb= 10 rad/s, dan ωc= 6 rad/s. Kecepatan sudut revolusi relatif antara roda b dan c adalah .... rad/s.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2021-q11",
+    "number": 11,
+    "type": "essay",
+    "stemHtml": "<p>Dua gaya horizontal F1 dan F2 bekerja pada sebuah piringan bermassa 4 kg dan meluncur di atas permukaan es yang licin dimana permukaan es tersebut dapat digambarkan sebagai sistem koordinat xy. Gaya F1 dalam arah +x, sedangkan gaya F2 memiliki besar 8 N. Gambar di bawah memberikan komponen arah x dari kecepatan piringan (vx) sebagai fungsi dari waktu t selama meluncur. Bila nilai kosinus sudut antara arah tetap dari gaya F1 dan F2 adalah 3/4, maka besarnya gaya F1 adalah ... N.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2021-q12",
+    "number": 12,
+    "type": "essay",
+    "stemHtml": "<p>Pada sistem tanpa gesekan di bawah ini, nilai sinα= 3 5 dan sinβ= 4 5. Agar m1 = 2 kg dan m2 = 4 kg tidak bergerak relatif terhadap kereta, percepatan yang harus diberikan kepada kereta adalah .... m/s2.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2021-q13",
+    "number": 13,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah silinder A bermassa mA berada di atas sebuah balok miring dengan massa mB dan kemiringan sudut θ= 30° terhadap bidang datar. Balok berada di atas lantai licin, dan gaya gesel antara balok dan silinder diabaikan. Jika rasio mB mA= 2, tentukan percepatan silinder A!</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2021-q14",
+    "number": 14,
+    "type": "essay",
+    "stemHtml": "<p>Dua buah partikel (manik-manik) bermassa m berada pada sudut 60° terhadap horizontal pada cincin bermassa M secara simetris seperti gambar di bawah. Setelah dua partikel tersebut dilepaskan, pada suatu saat tertentu cincin lepas kontak terhadap lantai. Hal ini terjadi saat partikel berada pada sudut 15° terhadap horizontal. Agar hal ini dapat terjadi, maka perbandingan M/m adalah ....</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2021-q15",
+    "number": 15,
+    "type": "essay",
+    "stemHtml": "<p>Tinjau sebuah balok bermassa 10 kg yang sedang diam. Balok tersebut kemudian didorong gaya sebesar 200 N, tetapi balok tersebut tetap diam. Jika diketahui lantai kasar dengan koefisien gesek statis μs, maka pada balok bekerja gaya gesek sebesar .... N.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2021-q16",
+    "number": 16,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah ember yang bermassa M= 0.582 kg penuh berisi air dengan massa 1 kg mula-mula diam di tanah. Ember tersebut ditarik dengan gaya F0 = 17 N ke atas. Karena terdapat lubang pada bagian bawah ember, air di dalam ember bocor keluar dengan jumlah air persatuan waktu yang konstan dengan kelajuan nol relatif terhadap ember tersebut. Saat waktu T= 8 detik, air di dalam ember tersebut kosong. Kecepatan ember pada waktu T sama dengan .... m/s.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2021-q17",
+    "number": 17,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah bola dengan massa 0.5 kg terikat pada ujung tali yang sangat ringan dan melakukan gerak rotasi vertikal dengan jari-jari 75 cm. Bola memiliki kecepatan 5 m/s pada saat posisi talinya mendatar. Nilai percepatan gravitasi dianggap g= 9.8 m/s2. Gaya tegagan tali saat bola berada di titik terendah lingkaran adalah .... N.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2021-q18",
+    "number": 18,
+    "type": "essay",
+    "stemHtml": "<p>Tinjau sebuah balok bermassa 5 kg yang awalnya bergerak dengan kecepatan 10 m/s dan kemudian didorong dengan gaya sebesar 100 N. Jika diketahui lantai licin maka energi kinetik sistem setelah 1 detik adalah .... J (nyatakan dalam bilangan bulat tanpa angka di belakang koma).</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2021-q19",
+    "number": 19,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah rantai diletakkan pada sebuah meja licin seperti pada gambar. Jika panjang rantai L= 0.375 m dan panjang rantai yang menggantung b= 0.265 m, serta rantai bergerak ke bawah, tentukan kecepatan rantai ketika tepat meninggalkan meja!</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2021-q20",
+    "number": 20,
+    "type": "essay",
+    "stemHtml": "<p>Suatu partikel bergerak menuruni bidang miring licin dari ketinggian 2R kemudian melewati suatu permukaan kasar datar dengan koefisien gesek kinetik 0.5 sepanjang L. Di ujung permukaan kasar terdapat lintasan setengah lingkaran licin berjejari R. Jika panjang permukaan kasar sama dengan jejari lingkaran, L= R, dan apabila partikel lepas kontak pada sudut θ dengan lintasan lingkaran, maka nilai cos θ adalah ....</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2021-q21",
+    "number": 21,
+    "type": "essay",
+    "stemHtml": "<p>Gaya F bekerja pada sebuah balok es bemassa 3 kg yang dapat bergerak sepanjang sumbu x. Komponen gaya Fx sebagai fungsi dari waktu t terlihat seperti pada gambar di bawah. Pada t= 0, balok bergerak dalam arah sumbu positif dengan laju v0. Jika laju dan arah gerak dari balok es tersebut pada t= 11 s adalah 8 m/s ke sumbu positif, maka laju awal balok es adalah .... m/s.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2021-q22",
+    "number": 22,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah partikel berada di puncak gundukkan es berbentuk setengah bola dengan jari-jari R= 60 cm. Partikel itu didorong sedikit dan mulai meluncur turun. Asumsikan bahwa tidak ada gesekan antara partikel dengan permukaan es. Saat partikel tersebut tepat meninggalkan permukaan es, ketinggian partikel dari dasar permukaan setengah bola tersebut adalah .... cm.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2021-q23",
+    "number": 23,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah balok bermassa 2 kg yang awalnya diam ditarik dengan gaya F= 20 N dan membentuk sudut θ hingga bergerak seperti pada gambar di samping. Jika diketahui lantai kasar dengan koefisien gesek kinetis 0.75, maka energi kinetik maksimum balok setelah bergerak sejauh 5 m adalah .... J.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2021-q24",
+    "number": 24,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah bola kecil bermassa mb= 4 kg bergerak pada bidang datar licin menuju pusat sebuah lubang dengan jari-jari R= 1 m. Pada jarak d= 2 m dari pusat lubang, terdapat kerikil bermassa mk&lt; mb yang menghalangi lintasan bola. Jika bola menumbuk kerikil secara elastis dan bola akhirnya tidak masuk lubang, massa minimum kerikil yang mungkin adalah .... kg.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2021-q25",
+    "number": 25,
+    "type": "essay",
+    "stemHtml": "<p>Sebatang logam homogen dengan massa m= 5 kg dan panjang l= 90 cm berada di atas bidang datar yang licin. Salah satu ujung batang mendapatkan impuls sebesar I= 3.0 Ns pada arah mendatar dan tegak lurus terhadap batang. Gaya yang bekerja pada separuh bagian batang dari separuh lainnya yang akan mempengaruhi gerakan batang adalah .... N (nyatakan dalam bilangan bulat tanpa angka di belakang koma).</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2021-q26",
+    "number": 26,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah partikel bermassa m= 2 kg bergerak dengan kecepatan v1 = 10 m/s menumbul baja secar tegak lurus dan terpantul dengan kecepatan v2 = 15 m/s. Jika selama tumbukkan tersebut gaya yang bekerja adalah 500 N, lama waktu tumbukkan adalah .... detik. (koreksi solusinya, ada sedikit kekkeliruan)</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2021-q27",
+    "number": 27,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah kereta bermassa M= 12 kg memiliki tiang yang mana sebuah bola bermassa μ= 1 gram tergantung pada suatu tali ringan yang terikat pada titik P di ujung atas tiang ini. Kereta dan bola tersebut memiliki kecepatan awal v. Kereta tersebut menabrak kereta lain yang bermassa m= 6 kg yang mula- mula diam dan selanjutnya kedua kereta tergandeng. Abaikan gesekan dan terlihat bahwa M, m≫μ. Panjang tali R= 50 cm. Besar v minimal supaya bola tersebut setelah tumbukan dapat bergerak melingkar terhadap titik P adalah .... m/s.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2021-q28",
+    "number": 28,
+    "type": "essay",
+    "stemHtml": "<p>Suatu bandul matematis dengan panjang tali l dan massa partikel m, diberi simpangan awal sebesar θ sehingga energi totalnya adalah E. Apabila suatu bandul lain memiliki panjang tali l dan massa partikel 2m, kemudian disimpangkan dengan sudut awal yang sama θ dan memiliki energi E′, maka perbandingan E′/E adalah ....</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2021-q29",
+    "number": 29,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah partikel bermassa m= 500 gram dihubungkan dengan tali elastik yang panjang mula-mulanya L= 120 cm. Tali tersebut bersifat seperti pegas dengan tetapan k= 50 N/m. Mula-mula tali dilengkungkan sehingga partikel ada tepat di atap kemudian dilepaskan tanpa kecepatan awal. Panjang tali maksimum ketika partikel berada pada posisi terbawah (titik B) sama dengan .... cm.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2021-q30",
+    "number": 30,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah pendulum berbentuk batang bermassa M= 300 gram dan panjang L= 4 meter. Sebuah kutu yang massanya M/3 dapat merangkak pelan sepanjang batang tersebut. Batang tersebut diputar pada salah satu ujungnya dan diayun pada sebuah bidang vertikal. Mula-mula kutu tersebut bergerak dari keadaan diam mulai dari ujung atas batang, dimana sudut sudut batang terhadap garis vertikal adalah θ0 (θ0 ≪1 radian). Selanjutnya kutu bergerak pelan dengan kecepatan v sepanjang batang menuju ujung bawah batang. Besar kecepatan sudut osilasi kecil ayunan pendulum ketika kutu tersebut telah bergerak sejauh l= 2 meter sama dengan .... rad/s.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2021-q31",
+    "number": 31,
+    "type": "essay",
+    "stemHtml": "<p>Terdapat pegas bermassa M= 3 kg yang salah satu ujungnya diikatkan ke dinding. Ujung pegas lainnya disimpangkan sehingga pegas berosilasi dengan periode T. Jika selama osilasi pegas diasumsikan selalu terdistribusi merata dan konstanta pegas adalah 400 N/m, maka periode osilasi T adalah .... . Petunjuk: ∫xndx= xn+1 n+1 + C.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2021-q32",
+    "number": 32,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah cincin tipis seragam bermassa M= 0.3 kg berjari-jari R= 20 cm tergantung vertikal dan berosilasi kecil terhadap titik P yang terletak pada cincin tersebut, seperti pada gambar. Besar kecepatan sudut osilasi kecil sama dengan .... rad/s.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2021-q33",
+    "number": 33,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah kerucut setinggi h= 30 cm dan jari-jari alas R= 20 cm diputar terhadap sumbu vertikal dengan kecepatan sudut awal ω0 = 5 rad/s. Sebuah garis lurus sepanjang selimut kerucut dibuat dari puncak hingga alas. Sebuah partikel bermassa m= 0.1 kg dilepaskan dari puncak dan menyusuri garis lurus ke bawah. Permukaan kerucut dan garis lintasan partikel licin. Nilai momen inersia kerucut terhadap sumbunya adalah I= 0.006 kgm2. Besar kecepatan sudut kerucut ketika partikel sampai di dasar kerucut sama dengan ... rad/s.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2021-q34",
+    "number": 34,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah bola pejal bermassa m= √85 kg dan berjari-jari r= 20 cm ingin digelindingkan di atas mangkuk 20 kasar berjari-jaro R= 1.2 m dengan radius revolusi pusat massa 0.5R. Agar bola tersebut berputar dengan vektor kecepatan sudut rotasi dengan besar ω= 18 rad/s yang arahnya horizontal, maka besar momentum sudut yang harus diberikan pada pusat massa bola adalah .... kgm2/s.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2021-q35",
+    "number": 35,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah batang AB homogen yang selalu dalam posisi mendatar memiliki massa m= 1.40 kg dan panjang l0 = 100 cm. Batang berotasi secara bebas melalui ujung A pada suatu sumbu vertikal OO’ yang stasioner. Titik A berada di tengah-tengah sumbu OO’ yang panjangnya l= 60 cm. Pada saat komponen horizontal dari gaya yang bekerja pada ujung bawah sumbu OO’ bernilai nol, komponen horizontal dari gaya yang di ujung atasnya adalah .... N.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2021-q36",
+    "number": 36,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah piringan bermassa m= 50 gram menggelinding tanpa slip di atas bidang miring dari keadaan diam. Kemiringan bidang adalah 30° terhadap horizontal. Piringan selanjutnya menggelinding pada bidang datar sejauh l= 50 cm sebelum akhirnya ia berhenti. Jika koefisien gesek pada bidang miring maupun bidang datar adalah μ= 0.15, maka kerja yang dilakukan oleh gaya gesel di seluruh lintasannya adalah .... J (tuliskan hingga dua angka di belakang koma).</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2021-q37",
+    "number": 37,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah bola seragam bermassa m= 5 kg dan berjari-jari R mula-mula berotasi terhadap suatu sumbu horizontal dengan kecepatan sudut ω0 sedemikian sehingga energi kinetik rotasi bola pada saat awal tersebut adalah Krot= 196 J. Bola kemudian diletakkan dengan hati-hati di atas lantai. Kecepatan awal pusat massa bola sama dengan nol. Momen inersia bola terhadap sumbu yang melalui pusat massanya adalah I= 2 5 mR2. Koefisien gesek kinetik antara bola dengan lantai adalah μ. Beberapa waktu kemudian setelah bola diletakkan di lantai, bola mulai menggelinding tanpa slip dengan kecepatan pusat massa sama dengan .... m/s.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  }
+]

@@ -1,0 +1,233 @@
+[
+  {
+    "id": "klorofil-fis-osk-2023-q1",
+    "number": 1,
+    "type": "essay",
+    "stemHtml": "<p>Kecepatan suatu partikel yang bergerak dalam satu dimensi x dinyatakan dengan persamaan v= k√x dengan k suatu konstanta yang bernilai 3 m1/2s−1. Asumsikan pada saat awal t= 0 partikel berada di posisi x= 0. Partikel tersebut diberikan dorongan yang sangat kecil ke arah sumbu x positif sehingga mulai bergerak. Suatu saat posisi partikel berada di x = 16 m. Besar kecepatan rata-rata partikel selama gerakan tersebut adalah .... m/s.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2023-q2",
+    "number": 2,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah partikel bermassa 2 kg berada di bawah pengaruh gaya sebagai fungsi waktu t yang berbentuk F(t) = 2 + 4t N dengan t dalam satuan detik. Pada saat awal, kecepatan partikel adalah v0 = 2 m/s. Besarnya usaha yang dilakukan selama 3 detik pertama sama dengan .... J.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2023-q3",
+    "number": 3,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah benda bergerak dengan kecepatan dalam bentuk v(t) = −t2 + 8t−15 dimana v dalam meter/detik. Benda mulai bergerak dari posisi x = 20 meter. Posisi benda ketika akan berbalik arah dari bergerak ke kanan menjadi ke kiri pada saat t = .... detik.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2023-q4",
+    "number": 4,
+    "type": "essay",
+    "stemHtml": "<p>Tinjau sebuah balok M = 5 kg yang sedang bergerak di atas lantai dengan kecepatan 10 m/s kemudian didorong dengan gaya 100 N. Jika diketahui lantai licin, maka energi kinetik sistem ketika 1 detik adalah .... J.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2023-q5",
+    "number": 5,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah tali dengan panjang L dan rapat massa tali persatuan panjang ρ seragam diberikan tegangan sebesar F. Frekuensi getaran tali tersebut adalah f yang bergantung pada besaran fisika ketiga di atas dan dinyatakan oleh sebuah persamaan f= kLαFβργ dengan k adalah suatu konstanta tak berdimensi. Misal tali tersebut memiliki frekuensi 6 Hz. Sekarang terdapat tali kedia dengan panjang 4L, rapat massa 2ρ dan diberi tegangan tali sebesar 18F. Frekuensi tali kedua sama dengan ..... Hz.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2023-q6",
+    "number": 6,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah bom pecah menjadi banyak bagian dengan kecepatan identik v0 = 9 m/s. Bom tersebut berada di sebuah ruangan yang sangat luas dengan tinggi atap h = 4 m. Partikel bom yang mengenai bagian atap akan langsung menghancurkannya dan membentuk lubang pada atap. Luas lubang yang terbentuk pada atap adalah .... m2.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2023-q7",
+    "number": 7,
+    "type": "essay",
+    "stemHtml": "<p>Pada t = 0, mobil A berada 10 km di depan B. Mula-mula kecepatan mobil A adalah v0A= 60 km/jam dan percepatannya aA = 10 km/jam2, sedangkan mobil B bergerak dengan kecepatan awal v0B= 50 km/jam dan percepatan aB = 20 km/jam2. Pada saat B di depan A sejauh 30 km, kecepatan B adalah ... km/jam.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2023-q8",
+    "number": 8,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah mobil bergerak lurus, pertama dengan percepatan a = 5,0 m/s2 (kecepatan awal sama dengan nol), kemudian bergerak secara beraturan, lalu mobil diperlambat dengan perlambatan yang sama, a, hingga mobil berhenti. Total waktu pergerakannya adalah 25 detik. Kecepatan rata-rata mobil selama waktu tersebut adalah 72 km/jam. Waktu yang dibutuhkan mobil untuk bergerak secara teratur saja adalah ... detik.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2023-q9",
+    "number": 9,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah bola kecil digantung dengan menggunakan sebuah tali. Pada awalnya tali berada pada posisi mendatar dan kemudian dilepaskan. Nilai tan θ pada saat percepatan total bola berarah mendatar adalah ....</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2023-q10",
+    "number": 10,
+    "type": "essay",
+    "stemHtml": "<p>Empat kumpulan tersusun seperti pada gambar di bawah dengan h = 1 cm, L = 2 m, Q = q = 1 μC, dan W = 100 N. Nilai x supaya sistem dalam keadaan setimbang sama dengan ... m. (k= 4πε0 = 9 × 109 Nm2C−2) 1</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2023-q11",
+    "number": 11,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah balok bermassa m = 0,075 kg meluncur dari titik P pada bidang licin dengan lintasan seperti pada gambar di samping ini. Jika R = 12 cm dan h= 5R, usaha yang dilakukan oleh gaya gravitasi pada balok dari titik P sampai titik Q adalah ..... J.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2023-q12",
+    "number": 12,
+    "type": "essay",
+    "stemHtml": "<p>Gabungan antara gaya gesek pengendara sepeda dengan jalanan dan udara dapat diformulasikan dalam persamaan F= αv di mana v adalah kecepatan pengendara dan α = 4 Ns/m. Dengan tenaga maksimal, pengendara dapat menghasilkan tenaga penggerak sebesar P = 600 watt. Kecepatan maksimum yang dapat dicapai pengendara di tanah datar tanpa angin sama dengan ... m/s.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2023-q13",
+    "number": 13,
+    "type": "essay",
+    "stemHtml": "<p>Silinder bermassa m = 1 kg dengan jejari r = 1 cm dalam keadaan diam ditopang balok pada titik B. Balok kemudian ditarik sehingga balok bergeser dengan laju konstan v = 0,2 m/s menjauhi silinder. Asumsikan awalnya balok sangat dekat dengan dinding. Abaikan silinder dengan dinding dan bola. Jarak A-B sama dengan √2 cm. Gaya besar yang diberikan dinding pada silinder adalah ... N.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2023-q14",
+    "number": 14,
+    "type": "essay",
+    "stemHtml": "<p>Kubus dengan sisir berisi 8 partikel identik bermassa m yang terletak pada setiap titik sudut kubus tersebut. Misalnya besarnya gaya gravitasi yang dirasakan oleh sebuah partikel akibat interaksi gravitasi dengan tujuh partikel lainnya dapat dinyatakan dalam F= c Gm2 r2 dengan G konstanta gravitasi universal dan c suatu bilangan rasional positif. Jika b adalah bilangan bulat positif terbesar yang nilainya lebih kecil dari c, maka b = ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2023-q15",
+    "number": 15,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah satelit rusak bermassa 950 kg ditarik pesawat luar angkasa. Keduanya dihubungkan oleh tali yang homogen sepanjang l = 50 m dengan rapat massa per satuan panjang μ = 1 kg/m. Pesawat bergerak sepanjang garis lurus dengan percepatan a = 5 m/s2. Gaya yang diberikan oleh pesawat kepada tali adalah ... N.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2023-q16",
+    "number": 16,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah planet bermassa M berbentuk bola berjari-jari R memiliki kerapatan massa yang seragam. Variabel r adalah jarak yang diukur dari pusat planet. Distribusi massa planet akan memberikan percepatan gravitasi lokal pada jarak r sebesar g(n) dengan n= r/R. Nilai g(n) maksimum diperoleh untuk n = ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2023-q17",
+    "number": 17,
+    "type": "essay",
+    "stemHtml": "<p>Seseorang bermassa m= 60 kg jatuh dari ketinggian h = 1 m. Saat mendarat, ia menekuk lutut hingga pusat massanya turun sejauh d = 10 cm. Gaya total yang dirasakan oleh tulang kaki selama proses terjadinya sama dengan ... N.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2023-q18",
+    "number": 18,
+    "type": "essay",
+    "stemHtml": "<p>Bola bilier dengan massa m = 200 gram dan diameter d = 6 cm terletak pada meja horizontal dengan koefisien gesek kinetik antara bola dengan meja adalah μ. Bola dipukul dari titik setinggi y di atas garis diameter yang sejajar meja. Bola bergerak menggelinding secara murni. Nilai y =.... mm.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2023-q19",
+    "number": 19,
+    "type": "essay",
+    "stemHtml": "<p>Udara pada kedalaman h akan mengalami perubahan elastis karena tekanan hidrostatik. Jika besarnya definisi udara adalah B = 4.7 × 1010, maka rapat volume dari energi membekukan udara pada kedalaman 1000 m adalah ... kJ/m3.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2023-q20",
+    "number": 20,
+    "type": "essay",
+    "stemHtml": "<p>Partikel A dan B bermassa sama sebesar M = 4 kg, masing-masing posisi pada x = 0 dan x = 2 meter. Partikel C bermassa m = 1 kg berada pada x = 1 meter kemudian bergerak ke kanan dengan kecepatan posisi u. Seluruh gerakan partikel hanya pada dimensi x. Seluruh tumbukan bersifat peminjaman sempurna. Banyak tumbukan maksimal yang mungkin terjadi adalah ... kali.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2023-q21",
+    "number": 21,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah balok bermassa m = 0,5 kg bergerak pada suatu lintasan horizontal yang diberi cairan oli sehingga balok merasakan gaya gesek yang bergantung pada kecepatan balok sesuai dengan persamaan F= −kv. Ketika kecepatan balok tersebut sama dengan 4 m/s, besar gaya gesek tersebut -2 N. Gerakan balok tersebut hanya pada satu dimensi, 2. Ketika balok dari titik asal x = 0 diberikan kecepatan awal ke kanan sebesar 9 m/s, jarak maksimum yang ditempuh balok adalah ... meter.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2023-q22",
+    "number": 22,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah batang dengan ujung-ujung A dan B memiliki massa M = 1 kg dan panjang L = 2,2 m berotasi pada suatu bidang horizontal licin dengan kecepatan sudut awal ω0= 1,5 rad/s terhadap sumbu vertikal tetap yang melalui salah satu ujung batang A. Pada saat itu, sebuah partikel kecil bermassa m = 70 g awalnya ada di A, lalu bergerak sepanjang batang sampai ke B. Kecepatan partikel relatif terhadap batang saat partikel tersebut mencapai ujung batang B adalah ... m/s.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2023-q23",
+    "number": 23,
+    "type": "essay",
+    "stemHtml": "<p>Pada tahun 2013, angin topan Haiyan telah mengakibatkan bencana dan kerugian harta benda di negara- negara Pasifik Barat yang dilaluinya. Angin topan ini berputar terhadap suatu &quot;mata&quot; atau sumbu yang jarak rata-rata ke awan terluarnya sama dengan 85 km. Dari catatan meteorologi, diketahui kecepatan linear angin topan maksimum adalah 315 km/jam. Banyak putaran maksimum yang dilakukan oleh awan terluar angin topan Haiyan dalam waktu 1 jam adalah ... putaran/jam.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2023-q24",
+    "number": 24,
+    "type": "essay",
+    "stemHtml": "<p>Dua batang homogen A dan B dengan panjang = 1 m, massa A adalah mA = 1 kg dan massa B mB = 2 kg terletak sejajar satu sama lain pada bidang horizontal licin. Batang B awalnya diam di y = 0, terbentang dari x = 0 hingga x = 1. A bergerak secara konstan dengan laju v = 1 m/s ke arah sumbu-y positif. Ujung kanan A sampai pada titik (0,0) saat t = 0 dan menumbuk ujung kiri B secara elastik. Nilai impuls yang diberikan A terhadap B pada proses tumbukan adalah ... Ns.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2023-q25",
+    "number": 25,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah benda bergerak dengan kecepatan yang memenuhi persamaan v(t) = −t2 + 8t−15 di mana v dalam m/s dan t dalam hitungan detik. Benda akan berbalik arah dari bergerak ke kanan menjadi ke kiri saat t = ...detik.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2023-q26",
+    "number": 26,
+    "type": "essay",
+    "stemHtml": "<p>Tinjaulah sistem tiga balok A, B dan C yang terhubung pegas tak bermassa dengan konstanta k = 5000 N/m seperti pada gambar. Masing-masing balok memiliki MA= MB= 10 kg dan MC = 2 kg. Balok A kemudian ditarik dengan gaya sebesar F. Bila lantai licin dan permukaan balok B kasar dengan koefisien gesek μs = 0,5 dan μk = 0,2, syarat F dan perpanjangan pegas x agar ketiganya bergerak bersama-sama adalah ... cm (koreksi solusinya, ada yang keliru)</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2023-q27",
+    "number": 27,
+    "type": "essay",
+    "stemHtml": "<p>Tinjau sebuah batang homogen bermassa M dan panjang L yang diletakkan seperti pada gambar. Jika diketahui dinding licin, sedangkan lantai kasar dengan koefisien koefisien statistik μs. Nilai μs minimal agar batang tersebut diam adalah .....</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2023-q28",
+    "number": 28,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah mobil bergerak dengan percepatan tangensial konstan a, = 0,62 m/s2 sepanjang permukaan horizontal berbentuk lingkaran jejari R = 40 m. Koefisien gesek antara roda mobil dan permukaan jalan adalah k = 0, 20. Jarak yang ditempuh mobil tanpa slip jika pada kecepatan awal nol sama dengan ... m.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2023-q29",
+    "number": 29,
+    "type": "essay",
+    "stemHtml": "<p>Seorang perenang loncat indah olimpiade bermassa m = 70 kg mulai turun dari papan setinggi h = 9 meter dari permukaan udara dengan kecepatan awal nol. Kecepatan perenang saat menumbuk udara adalah ... m/s.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2023-q30",
+    "number": 30,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah ember massa M = e−1 kg = 0,582 kg penuh berisi udara dengan massa udara m0 =1 kg. Ember 1 berisi air tersebut mula-mula diam di tanah kemudian ditarik ke atas dengan gaya konstan F0= 25 N. Karena terdapat lubang pada bagian bawah ember, air di dalam ember bocor keluar dengan jumlah air persatuan waktu yang konstan dengan kelajuan nol relatif terhadap ember tersebut . Saat waktu T = 3 detik, ember tersebut kosong dari udara. Kecepatan bara pada waktu T adalah ..... m/s.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2023-q31",
+    "number": 31,
+    "type": "essay",
+    "stemHtml": "<p>Dua gaya bekerja pada sebuah partikel sehingga partikel bergerak dengan kecepatan konstan v⃗= 3î −4ĵ m/s. Jika salah satu gaya F= 2î – 6ĵ N, maka besar komponen sumbu-y dari gaya lainnya adalah ... N.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2023-q32",
+    "number": 32,
+    "type": "essay",
+    "stemHtml": "<p>Papan homogen sepanjang L diletakkan pada bidang miring dengan θ = 60° yang memiliki sisi licin dan kasar dengan koefisien gesek kinetis μ = 0.8. Papan mula-mula melaju pada perbatasan licin-kasar, kemudian berhenti setelah melewati perbatasan. Jika waktu yang dibutuhkan selama bergerak adalah t 2π detik, panjang papan adalah... m.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osk-2023-q33",
+    "number": 33,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah benda bergerak pada suatu lintasan yang memenuhi persamaan x(t) = −t2 + 8t−15 di mana x dalam meter dan t dalam hitungan detik. Benda akan mulai dipercepat ke kiri pada saat t = ...detik.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  }
+]

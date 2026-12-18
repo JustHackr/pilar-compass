@@ -790,6 +790,42 @@ export const GRADE12_PPKN_SKILLS: TkaSkill[] = [
   },
 ];
 
+
+export const GRADE12_EXTRA_ELECTIVE_SKILLS: TkaSkill[] = [
+  {
+    id: "bil_wacana",
+    subjectId: "bahasa_indonesia_lanjut",
+    titleEn: "Textual analysis & discourse",
+    titleId: "Analisis wacana & kebahasaan lanjut",
+    materialEn: "Evaluate discourse structure, loanwords, implicit meaning, and author intent across extended Indonesian texts.",
+    materialId: "Analisis struktur wacana, kata serapan, makna tersirat, dan tujuan penulis pada teks Bahasa Indonesia tingkat lanjut.",
+  },
+  {
+    id: "enl_reading",
+    subjectId: "bahasa_inggris_lanjut",
+    titleEn: "Advanced reading & inference",
+    titleId: "Pemahaman bacaan & inferensi lanjut",
+    materialEn: "Analyze main ideas, tone, rhetorical purpose, and logical inference in academic and argumentative English passages.",
+    materialId: "Analisis gagasan utama, nada penulis, tujuan retoris, dan inferensi logis pada bacaan Bahasa Inggris tingkat lanjut.",
+  },
+  {
+    id: "ant_dasar",
+    subjectId: "antropologi",
+    titleEn: "Cultural & social anthropology",
+    titleId: "Konsep dasar antropologi & kebudayaan",
+    materialEn: "Understand ethnography, cultural relativism, kinship, social change, and branches of anthropology.",
+    materialId: "Pahami prinsip relativisme budaya, etnografi, cabang antropologi, kekerabatan, dan dinamika kebudayaan.",
+  },
+  {
+    id: "inf_dasar",
+    subjectId: "informatika",
+    titleEn: "Computational thinking & IT foundations",
+    titleId: "Berpikir komputasional & dasar informatika",
+    materialEn: "Review algorithms, abstraction, decomposition, software engineering roles, and core programming concepts.",
+    materialId: "Kuasai algoritma, abstraksi, dekomposisi, profesi rekayasa perangkat lunak, dan konsep dasar pemrograman.",
+  },
+];
+
 export const ALL_TKA_SKILLS: TkaSkill[] = [
   ...GRADE12_MATH_SKILLS,
   ...GRADE12_KIMIA_SKILLS,
@@ -807,4 +843,5 @@ export const ALL_TKA_SKILLS: TkaSkill[] = [
   ...GRADE12_GEO_SKILLS,
   ...GRADE12_SEJ_SKILLS,
   ...GRADE12_PPKN_SKILLS,
+  ...GRADE12_EXTRA_ELECTIVE_SKILLS,
 ];

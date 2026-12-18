@@ -1,0 +1,65 @@
+[
+  {
+    "id": "klorofil-fis-osn-2023-eksperimen-q1",
+    "number": 1,
+    "type": "essay",
+    "stemHtml": "<p>Dioda zener 1N4148 1 buah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osn-2023-eksperimen-q2",
+    "number": 2,
+    "type": "essay",
+    "stemHtml": "<p>Termometer digital 1 buah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osn-2023-eksperimen-q3",
+    "number": 3,
+    "type": "essay",
+    "stemHtml": "<p>Kabel penghubung 4 buah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osn-2023-eksperimen-q4",
+    "number": 4,
+    "type": "essay",
+    "stemHtml": "<p>Tempat pendingin (mug thermo cup) 1 buah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osn-2023-eksperimen-q5",
+    "number": 5,
+    "type": "essay",
+    "stemHtml": "<p>Multimeter digital 2 buah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osn-2023-eksperimen-q6",
+    "number": 6,
+    "type": "essay",
+    "stemHtml": "<p>Kotak rangkaian (sumber arus konstan) 1 buah 4 | 13</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osn-2023-eksperimen-q7",
+    "number": 7,
+    "type": "essay",
+    "stemHtml": "<p>Tabung kaca 1 buah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osn-2023-eksperimen-q8",
+    "number": 8,
+    "type": "essay",
+    "stemHtml": "<p>Termos berisi es 1 buah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osn-2023-eksperimen-q9",
+    "number": 9,
+    "type": "essay",
+    "stemHtml": "<p>Penjepit es 1 buah Gambar 2. Bahan dan alat eksperimen. Skema eksperimen karakterisasi T-V dan I-V pada dioda zener ditunjukkan pada Gambar 3. Sumber DC berupa sumber arus konstan berada di dalam kotak rangkaian. Gambar 3. Skema eksperimen. Perhatian : Hati-hati dalam menggunakan multimeter, bacalah aturan penggunaanya. Multimeter digunakan untuk mengukur nilai tegangan dan arus, sedangkan termometer digital digunakan untuk mengukur temperatur. Pasangkan terlebih dahulu baterai pada termometer digital sebelum digunakan. Semua komponen eksperimen yang disediakan di meja peserta disediakan dalam keadaan baik. Apabila dioda zener mati/rusak selama siswa melakukan eksperimen, maka tidak ada penggantian dioda zener yang baru. Untuk pengukuran pada temperatur di bawah temperatur ruang, dioda zener dan termometer dimasukkan ke dalam tabung kaca kemudian ke mug thermo cup yang berisi es. Pecahan es batu akan diberikan oleh panitia pada saat awal tes eksperimen. Untuk menjaga agar es tidak cepat mencair, pastikan mug thermo cup yang berisi es selalu dalam keadaan tertutup. 5 | 13 Kotak rangkaian merupakan sumber arus konstan. Nilai arus konstan dapat ditentukan dengan memutar potensiometer dari posisi minimum ke posisi maksimum. Gambar 4.a menunjukkan penampang muka dari kotak rangkaian sumber arus yang terdiri dari empat banana flug female, saklar dan potensiometer, sedangkan Gambar 4.b menunjukkan skema rangkaian listrik yang berada di dalam kotak rangkaian. Gambar 4. a). Skema penampang muka kotak rangkaian, b). Rangkaian listrik di dalam kotak rangkaian. 6 | 13 TUGAS EKSPERIMEN Bagian A. Karakterisasi komponen dan rangkaian [2,5 poin] 1. Menentukan kaki-kaki dioda Perhatikan komponen dioda yang sudah terhubung dengan kabel dan jack banana male, kemudian tentukan jenis kaki dioda yang sesuai dengan warna jack banana male dan isilah dalam Tabel A.1. Tabel A.1. Menentukan jenis kaki dioda Warna jack banana male Jenis kaki dioda Merah Hitam 2. Mengukur hambatan dioda Pada bagian ini hambatan dioda zener diukur dua kali yaitu pada awal dan akhir eksperimen. Langkah pengukurannya adalah sebagai berikut: a. Atur posisi saklar penunjuk multimeter pada posisi pengukuran hambatan (Ohm) dengan batas atas pada 200k. b. Hubungkan kaki anoda ke probe jack positif multimeter (VΩmA), dan kaki katoda ke probe jack negatif multimeter (COM). c. Tulislah hasil pengukuran nilai hambatannya dalam Tabel A.2 d. Kemudian posisi kaki dioda ditukar, dan baca kembali hasil pengukurannya. Tabel A.2. Mengukur hambatan dioda pada awal eksperimen. Posisi kaki dioda di multimeter Nilai hambatan (Ω)  Anoda di probe positif dan katoda di probe negatif  Katoda di probe positif dan anoda di probe negatif e. Setelah selesai melakukan eksperimen karakterisasi temperatur-tegangan T-V pada Bagian B, ulangi Langkah 2.b dan 2.c di atas, kemudian tulislah hasilnya dalam Tabel A.3. Tabel A.3. Mengukur hambatan dioda setelah eksperimen Bagian B. Posisi kaki dioda di multimeter Nilai hambatan (Ω)  Anoda di probe positif dan katoda di probe negatif  Katoda di probe positif dan anoda di probe negatif 3. Mengukur nilai tegangan terbuka pada rangkaian. Tegangan terbuka (open-circuit voltage/VOC) adalah tegangan yang diukur dalam keadaan rangkaian terbuka. Gunakanlah multimeter sebagai pengukur tegangan. 7 | 13 a. Tentukan cara mengukur tegangan VOC dengan menggambar garis (sebagai konektor) yang menghubungkan multimeter dan kotak rangkaian pada bagan di bawah ini. b. Hubungkan multimeter dan kotak rangkaian sesuai dengan bagan pada Bagian 3.a menggunakan kabel yang tersedia, kemudian tulislah nilai tegangan VOC yang terukur. VOC = .............. volt. 4. Melengkapi bagan eksperimen. Sebelum memulai eksperimen pada Bagian B dan C, terlebih dahulu lengkapilah bagan di bawah ini dengan menggambar kabel penghubung (konektor). Gunakan petunjuk/informasi skema rangkaian pada Gambar 3 dan 4 di atas. 8 | 13 Bagian B. Pengukuran karakteristik temperatur-tegangan T-V [14,5 poin]. 1. Berdasarkan persamaan (6) dan (7), tuliskan persamaan untuk menghitung energi gap Eg dioda zener yang dinyatakan dalam bentuk a dan b! Eg = ......... 2. Pada eksperimen T-V ini dilakukan juga pengukuran pada temperatur di atas temperatur ruang hingga 32 °C. Tuliskan cara yang dapat Anda gunakan untuk “memanaskan” tabung kaca hingga temperatur tersebut. Perhatian: selama pengambilan data, dioda dan probe termometer tetap berada di dalam tabung kaca. 3. Karakterisasi arus tegangan T-V dioda dilakukan pada arus konstan. Untuk melakukan eksperimen pada tahap ini, perhatikan langkah-langkah berikut: a. Siapkan mug thermo cup yang sudah berisi es secukupnya. b. Masukkan dioda zener dan probe termometer ke dalam tabung kaca dan diberi busa pengunci agar tidak lepas. c. Susunlah rangkaian berdasarkan skema bagan yang telah dilengkapi pada Bagian A.4. d. Masukkan tabung kaca yang telah berisi dioda dan probe termometer ke dalam mug thermo cup dan tutup kembali. e. Tunggu beberapa saat hingga temperatur dioda mencapai nilai di bawah 5 °C. f. Saklar di-on-kan. g. Putarlah potensiometer dengan halus hingga mendapatkan nilai arus sebesar 250 μA. h. Setelah temperatur dioda berada di bawah 5 °C, keluarkan tabung kaca dari mug thermo cup kemudian letakkan di atas meja. i. Amati perubahan temperatur dan catatlah tegangan dioda mulai temperatur 8 °C dengan variasi setiap 2 °C hingga diperoleh 13 data ke dalam Tabel B.1. j. Saklar di-off-kan. k. Ulangi Langkah d hingga j di atas untuk nilai arus konstan sebesar 450 μA, 700 μA, dan 1.000 μA. Tabel B.1. Data karakterisasi T-V dioda pada arus konstan. Tegangan (mV) No Temperatur I1 =250 μA I2 = 450 μA I3 = 700 μA I4 =1.000 (°C) μA 1 8 2 10 3 12 4 14 5 16 6 18 7 20 8 22 9 24 10 26 11 28 12 30 13 32 9 | 13 4. Gambarlah kurva linear T-V berdasarkan data pada Tabel B.1 dengan tegangan V sebagai sumbu-x untuk semua nilai arus konstan! 5. Tentukan nilai gradien kurva a dan titik perpotongan dengan sumbu-y b pada Persamaan (7) menggunakan metode regresi linear! Tabel B.2. Nilai komponen persamaan linear kurva T-V. a ± Δa b I1 = 250 μA I2 = 450 μA I3 = 700 μA I4 = 1.000 μA Satuan 6. Hitunglah energi gap Eg dan koefisien temperatur-tegangan κ dioda zener untuk masing- masing nilai arus konstan berdasarkan data pada Tabel B.2! Tabel B.3. Energi gap Eg dan koefisien κ dioda zener. Eg ± ΔEg κ I1 = 250 μA I2 = 450 μA I3 = 700 μA I4 = 1.000 μA Satuan 7. Tuliskan kesimpulan yang diperoleh dalam karakteristik T-V pada arus konstan! 10 | 13 Bagian C. Pengukuran karakteristik arus-tegangan I-V [13,0 poin]. 1. Bagian ini bertujuan untuk melakukan verifikasi apakah dioda zener memenuhi persamaan (1) dengan cara mengukur karakteristik I-V. Dengan menganggap (qV/ ηkBT) ≫1 dan mengambil logaritma pada kedua sisi, persamaan (1) dapat dinyatakan dalam bentuk persamaan linear ln I⁡= αV+ β. Tuliskan persamaan untuk menentukan faktor idealitas η dari persamaan linear tersebut yang dinyatakan dalam α dan β! η=⁡... 2. Karakterisasi arus tegangan I-V dioda dilakukan pada temperatur yang konstan. Untuk melakukan eksperimen pada bagian ini, perhatikan langkah-langkah berikut: a. Susunlah bahan dan alat eksperimen sesuai dengan bagan yang telah dilengkapi pada Bagian A.4. b. Dioda dan probe termometer dimasukkan dalam tabung kaca. Untuk pengukuran pada temperatur ruang TR , tabung kaca dapat diletakkan di luar mug thermo cup. c. Saklar di-on-kan. d. Putarlah potensiometer dengan halus hingga mendapatkan nilai arus 220 μA. e. Catat nilai tegangan yang diamati di multimeter dalam Tabel C.1 f. Putar kembali potensiometer untuk memperoleh nilai arus yang telah ditetapkan. g. Catat kembali nilai tegangan yang diamati di multimeter dalam Tabel C.1. h. Ulangi Langkah f dan g hingga diperoleh variasi arus sebanyak 12 data. i. Untuk pengukuran pada temperatur yang lain (yaitu berkisar pada 5 °C, 12 °C dan 22 °C), masukkan bongkahan es, dan air apabila diperlukan, ke dalam mug thermo cup sehingga tercapai temperatur yang diinginkan. Setelah temperatur mencapai konstan, ulangi Langkah d hingga h di atas. Tabel C.1. Data karakterisasi I-V dioda pada beberapa nilai temperatur. Arus I Tegangan V (mV) No (mA) T1 = TR °C T2 = 5 °C T3 = 12 °C T4 = 22 °C 1 220 2 320 3 420 4 520 5 620 6 720 7 820 8 920 9 1.020 10 1.220 11 1.420 12 1.620 3. Gambarlah kurva linear berdasarkan data dari Tabel C.1 yang telah kalian peroleh, dengan tegangan V sebagai sumbu-x, dan gambarkan pula garis gradiennya! 11 | 13 4. Tentukan nilai gradien kurva α dan titik perpotongan dengan sumbu-y β menggunakan metode regresi linear! Tabel C.2. Nilai komponen persamaan linear kurva I-V. α ± Δα β T1 = °C T2 = °C T3 = °C T4 = °C Satuan 5. Hitunglah nilai faktor idealitas η dioda zener berdasarkan data pada Tabel C.2! Tabel C.3. Nilai faktor idealitas η. η ± Δη T1 = °C T2 = °C T3 = °C T4 = °C Satuan 6. Tuliskan kesimpulan yang diperoleh dalam karakteristik I-V pada temperatur konstan! 12 | 13 Daftar Konstanta Fisika Konstanta Boltzmann ( kB ) = 1,380658 × 10-23 J/K = 8,617385 × 10-5 eV/K Permitivitas ruang hampa ( ε0 ) = 8,854187817 × 1012 C2/N.m2 Permeabilitas ruang hampa ( μ0 ) = 4π x 10-7 N/A2 = 1,256637 × 10-6 N/A2 Konstanta Planck ( h ) = 6,626076 × 10-34 J.s = 4,135669 × 10-15 eV.s Massa elektron ( me ) = 9,109390 × 10-31 kg = 510,9991 keV/c2 Muatan elektron ( e ) = 1,602177× 10-19 C 13 | 13</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  }
+]
