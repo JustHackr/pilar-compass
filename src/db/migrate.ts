@@ -5,6 +5,7 @@ import { Pool } from "pg";
 import { isValidEmail } from "../lib/session";
 import { isDemoSeedEmail } from "../lib/tka/demo";
 import { parseDb } from "../lib/tka/store";
+import { getMigrationDatabaseUrl } from "../lib/db-url";
 
 export function parseAdminEmails(raw = process.env.ADMIN_EMAILS ?? ""): string[] {
   return [...new Set(
@@ -16,9 +17,9 @@ export function parseAdminEmails(raw = process.env.ADMIN_EMAILS ?? ""): string[]
 }
 
 async function run() {
-  const databaseUrl = process.env.DATABASE_URL;
+  const databaseUrl = getMigrationDatabaseUrl();
   if (!databaseUrl) {
-    console.error("ERROR: DATABASE_URL is required to run migrations.");
+    console.error("ERROR: DATABASE_URL_UNPOOLED, DATABASE_URL_DATABASE_URL, or DATABASE_URL is required to run migrations.");
     process.exit(1);
   }
 

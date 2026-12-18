@@ -2,6 +2,7 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { demoDb } from "./demo";
 import { emptyDb, masteryKey, type TkaDb } from "./types";
+import { getRuntimeDatabaseUrl } from "../db-url";
 
 const DEFAULT_FILE = path.join(process.cwd(), "data", "tka-store.json");
 const VERCEL_TMP = "/tmp/pilar-tka-store.json";
@@ -15,7 +16,7 @@ export class StoreUnavailableError extends Error {
 }
 
 export function usesPostgres(): boolean {
-  const url = process.env.DATABASE_URL ?? "";
+  const url = getRuntimeDatabaseUrl() ?? "";
   return url.startsWith("postgres://") || url.startsWith("postgresql://");
 }
 
@@ -80,7 +81,7 @@ async function writeFileStore(db: TkaDb): Promise<void> {
 
 async function withSql<T>(fn: (sql: import("postgres").Sql) => Promise<T>): Promise<T> {
   const postgres = (await import("postgres")).default;
-  const sql = postgres(process.env.DATABASE_URL!, { max: 2, connect_timeout: 10 });
+  const sql = postgres(getRuntimeDatabaseUrl()!, { max: 2, connect_timeout: 10 });
   try {
     return await fn(sql);
   } finally {

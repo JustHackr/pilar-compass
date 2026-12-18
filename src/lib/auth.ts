@@ -5,6 +5,7 @@ import { Pool } from "pg";
 import { SCHOOL } from "@/config/school";
 import { isValidEmail } from "@/lib/session";
 import { sendOtpMail } from "@/lib/otp-mailer";
+import { getRuntimeDatabaseUrl } from "@/lib/db-url";
 
 export function getAdminEmailSet(): Set<string> {
   const raw = process.env.ADMIN_EMAILS ?? "";
@@ -45,7 +46,7 @@ async function sendOtpEmail(email: string, otp: string): Promise<void> {
 
 let cachedPool: Pool | null = null;
 function getPgPool(): Pool | undefined {
-  const url = process.env.DATABASE_URL ?? "";
+  const url = getRuntimeDatabaseUrl() ?? "";
   if (!url.startsWith("postgres://") && !url.startsWith("postgresql://")) {
     return undefined;
   }
