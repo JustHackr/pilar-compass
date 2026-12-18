@@ -12,6 +12,11 @@ import type {
 import { calculateMatch } from "@/lib/scoring";
 import { ocrReportImage } from "@/lib/ocr/runOcr";
 import { useLocale } from "@/lib/i18n/LocaleContext";
+import {
+  filterUniversities,
+  groupUniversitiesByCountry,
+  type UniversityRegionFilter,
+} from "@/lib/universities";
 
 const universities = universitiesData.universities as UniversityOption[];
 
@@ -43,6 +48,22 @@ export function CalculatorView() {
   const [previewUrl, setPreviewUrl] = useState<string | null>(null);
   const fileRef = useRef<HTMLInputElement>(null);
   const resultRef = useRef<HTMLElement>(null);
+  const [uniSearch, setUniSearch] = useState("");
+  const [uniRegionFilter, setUniRegionFilter] =
+    useState<UniversityRegionFilter>("all");
+
+  const universityGroups = useMemo(
+    () =>
+      groupUniversitiesByCountry(
+        filterUniversities(universities, uniSearch, uniRegionFilter),
+      ),
+    [uniSearch, uniRegionFilter],
+  );
+  const universityMatchCount = universityGroups.reduce(
+    (n, g) => n + g.universities.length,
+    0,
+  );
+  const selectedInList = universities.some((u) => u.name === university);
 
   const affordabilityOptions: { value: Affordability; label: string }[] = [
     { value: "can_afford", label: t("calc.afford.can_afford") },
@@ -292,6 +313,75 @@ export function CalculatorView() {
               <option key={u.name} value={u.name} />
             ))}
           </datalist>
+
+          <div className="uni-picker">
+            <div className="uni-picker-filters">
+              <input
+                id="uni-search"
+                type="search"
+                className="field-input"
+                value={uniSearch}
+                onChange={(e) => setUniSearch(e.target.value)}
+                onKeyDown={(e) => {
+                  if (e.key === "Enter") e.preventDefault();
+                }}
+                placeholder={t("calc.uni.search.placeholder")}
+                aria-label={t("calc.uni.search")}
+              />
+              <div
+                className="uni-picker-regions"
+                role="group"
+                aria-label={t("calc.region")}
+              >
+                {(
+                  [
+                    ["all", "calc.uni.filter.all"],
+                    ["indonesia", "calc.region.id"],
+                    ["abroad", "calc.region.abroad"],
+                  ] as const
+                ).map(([value, key]) => (
+                  <button
+                    key={value}
+                    type="button"
+                    className={
+                      uniRegionFilter === value
+                        ? "uni-filter-btn active"
+                        : "uni-filter-btn"
+                    }
+                    aria-pressed={uniRegionFilter === value}
+                    onClick={() => setUniRegionFilter(value)}
+                  >
+                    {t(key)}
+                  </button>
+                ))}
+              </div>
+            </div>
+            <label className="field-label" htmlFor="uni-pick">
+              {t("calc.uni.browse", { count: universityMatchCount })}
+            </label>
+            <select
+              id="uni-pick"
+              className="field-input"
+              value={selectedInList ? university : ""}
+              onChange={(e) => {
+                if (e.target.value) applyUniversity(e.target.value);
+              }}
+            >
+              <option value="">{t("calc.uni.pick")}</option>
+              {universityGroups.map((g) => (
+                <optgroup key={g.country} label={g.country}>
+                  {g.universities.map((u) => (
+                    <option key={u.name} value={u.name}>
+                      {u.name}
+                    </option>
+                  ))}
+                </optgroup>
+              ))}
+            </select>
+            {universityMatchCount === 0 ? (
+              <p className="uni-picker-empty">{t("calc.uni.none")}</p>
+            ) : null}
+          </div>
 
           <label className="field-label" htmlFor="country">
             {t("calc.country")}
