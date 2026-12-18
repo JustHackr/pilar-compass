@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { usePathname } from "next/navigation";
 import { EmailGate } from "@/components/EmailGate";
 import { AppShell } from "@/components/AppShell";
 import { LocaleProvider } from "@/lib/i18n/LocaleContext";
@@ -12,6 +13,7 @@ export function ClientApp({ children }: { children: React.ReactNode }) {
   const [ready, setReady] = useState(false);
   const [email, setEmail] = useState<string | null>(null);
   const [role, setRole] = useState<"admin" | "student">("student");
+  const pathname = usePathname();
 
   useEffect(() => {
     let active = true;
@@ -52,6 +54,21 @@ export function ClientApp({ children }: { children: React.ReactNode }) {
       window.removeEventListener("focus", onFocus);
     };
   }, []);
+
+  // Public pages that must render without signing in (e.g. for Google OAuth branding review).
+  if (pathname === "/privacy") {
+    return (
+      <LocaleProvider>
+        {email ? (
+          <AppShell email={email} isAdmin={role === "admin"} onSignOut={() => setEmail(null)}>
+            {children}
+          </AppShell>
+        ) : (
+          <main className="site-main">{children}</main>
+        )}
+      </LocaleProvider>
+    );
+  }
 
   if (!ready) {
     return <div className="boot-screen" aria-hidden />;

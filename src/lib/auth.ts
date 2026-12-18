@@ -2,11 +2,9 @@ import { betterAuth, APIError } from "better-auth";
 import { nextCookies } from "better-auth/next-js";
 import { emailOTP } from "better-auth/plugins";
 import { Pool } from "pg";
-import { Resend } from "resend";
 import { SCHOOL } from "@/config/school";
 import { isValidEmail } from "@/lib/session";
-
-const DEFAULT_EMAIL_FROM = "Pilar Compass <pilarcompass@radr.nxtdev.xyz>";
+import { sendOtpMail } from "@/lib/otp-mailer";
 
 export function getAdminEmailSet(): Set<string> {
   const raw = process.env.ADMIN_EMAILS ?? "";
@@ -36,42 +34,9 @@ export function assertAllowedSchoolEmail(email: string): string {
 
 async function sendOtpEmail(email: string, otp: string): Promise<void> {
   const normalized = assertAllowedSchoolEmail(email);
-  const apiKey = process.env.RESEND_API_KEY;
-  const from = process.env.AUTH_EMAIL_FROM || DEFAULT_EMAIL_FROM;
-
-  if (!apiKey) {
-    if (process.env.NODE_ENV === "production") {
-      throw new APIError("INTERNAL_SERVER_ERROR", {
-        message: "Email authentication provider is not configured.",
-      });
-    }
-    console.info(`[dev-otp] ${normalized} -> ${otp}`);
-    return;
-  }
-
-  const resend = new Resend(apiKey);
-  const { error } = await resend.emails.send({
-    from,
-    to: [normalized],
-    subject: `Kode masuk ${SCHOOL.productName}: ${otp}`,
-    text: [
-      `Kode verifikasi ${SCHOOL.productName} kamu adalah: ${otp}`,
-      "",
-      "Kode ini berlaku selama 5 menit. Jangan bagikan kode ini kepada siapa pun.",
-      `Jika kamu tidak meminta kode ini, abaikan email ini.`,
-    ].join("\n"),
-    html: `
-      <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; max-width: 480px; margin: 0 auto; padding: 24px; color: #111827;">
-        <p style="font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em; color: #6b7280; margin: 0 0 8px;">${SCHOOL.name}</p>
-        <h1 style="font-size: 20px; margin: 0 0 16px;">Kode masuk ${SCHOOL.productName}</h1>
-        <p style="font-size: 15px; line-height: 1.5; margin: 0 0 20px;">Gunakan kode 6 digit di bawah ini untuk masuk ke akun <strong>${normalized}</strong>:</p>
-        <div style="font-size: 32px; font-weight: 700; letter-spacing: 0.25em; background: #f3f4f6; border-radius: 10px; padding: 16px 20px; text-align: center; margin: 0 0 20px;">${otp}</div>
-        <p style="font-size: 13px; color: #6b7280; margin: 0;">Kode berlaku selama 5 menit. Jangan bagikan kode ini kepada siapa pun.</p>
-      </div>
-    `,
-  });
-
-  if (error) {
+  try {
+    await sendOtpMail(normalized, otp);
+  } catch {
     throw new APIError("INTERNAL_SERVER_ERROR", {
       message: "Failed to send verification code email.",
     });

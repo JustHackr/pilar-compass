@@ -1,6 +1,7 @@
 "use client";
 
 import { FormEvent, useEffect, useRef, useState } from "react";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { SCHOOL } from "@/config/school";
 import { authClient } from "@/lib/auth-client";
@@ -227,6 +228,11 @@ export function EmailGate({ onUnlock }: Props) {
         )}
 
         <p className="fine-print">{t("gate.fine")}</p>
+        <p className="fine-print">
+          <Link href="/privacy" style={{ textDecoration: "underline" }}>
+            {locale === "id" ? "Kebijakan Privasi" : "Privacy Policy"}
+          </Link>
+        </p>
       </div>
     </div>
   );
