@@ -1,0 +1,282 @@
+[
+  {
+    "id": "toki-ksnk2021-q1",
+    "number": 1,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 1</strong></p><p>Pak Dengklek menghadiri acara undian berhadiah. Pak Dengklek akan memenangkan<br />sepeda dengan peluang ½, memenangkan tank dengan peluang ⅓, dan memenangkan<br />kapal dengan peluang ¼. Jika ketiga hadiah tersebut diundi secara terpisah, berapa<br />peluang Pak Dengklek mendapatkan setidaknya 2 kendaraan?<br />a. 7/24<br />b. 11/24<br />c. ⅛<br />d. ⅜<br />e. ¼</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-ksnk2021-q2",
+    "number": 2,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 2</strong></p><p>Sepuluh ekor semut sedang bergerak di kabel yang menghubungkan dua buah tiang listrik<br />dengan kecepatan yang sama. Empat di antaranya masing-masing berjarak 1 cm, 4 cm,<br />9 cm, 16 cm dari tiang listrik sebelah kiri, dan sedang bergerak ke arah kanan. Sementara<br />6 lainnya masing-masing berjarak 2 cm, 3 cm, 5 cm, 7 cm, 11 cm, 13 cm dari tiang listrik<br />sebelah kanan dan sedang bergerak ke arah kiri. Apabila terdapat 2 semut yang<br />bertabrakan, masing-masing akan berbalik arah kemudian bergerak dengan arah yang<br />baru. Berapa banyak tabrakan yang akan terjadi ?<br />a. 0<br />b. 10<br />c. 24<br />d. 25<br />e. tak hingga</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-ksnk2021-q3",
+    "number": 3,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 3</strong></p><p>Andi, Budi, dan Cindi telah memenangkan Kompetisi Sambal Nasional. Ketiganya<br />bersekolah di SD, SMP, atau SMA. Ketiganya meraih medali emas, perak, atau perunggu.<br />Diketahui keempat pernyataan berikut adalah benar.<br />● Jika peraih medali emas adalah Andi, maka peraih medali perak adalah siswa SD.<br />● Siswa SMP mendapatkan medali emas atau Budi meraih medali perak.<br />● Andi adalah siswa SMP dan Cindi adalah siswa SMA.<br />● Cindi unggul terhadap Andi atau Budi.<br />Peraih medali emas, perak, dan perunggu berturut-turut adalah ...<br />a. Siswa SMP, Cindi, Budi<br />b. Andi, Budi, Cindi<br />c. Cindi, Andi, Siswa SMP<br />d. Cindi, Siswa SD, Andi<br />e. Cindi, Andi, Budi</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-ksnk2021-q4",
+    "number": 4,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 4</strong></p><p>Seorang Ibu mempunyai 2 anak kembar bernama Fafa dan Vivi. Ibu tersebut ingin<br />membagikan semua permennya secara adil (sama banyak) kepada semua anaknya. Saat<br />ini, Sang Ibu memiliki 4 permen dengan tingkat kemanisan (yang bisa bernilai negatif)<br />sebagai berikut:</p><p>Berapa hasil kali semua tingkat kemanisan maksimal yang mungkin dirasakan kedua<br />anaknya?<br />a. -1575<br />b. -630<br />c. -576<br />d. -360<br />e. 1575</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-ksnk2021-q5",
+    "number": 5,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 5</strong></p><p>Delapan orang bernama Bobi, Banu, Budi, Beni, Baba, Badu, Bebe, dan Bona masingmasing memberikan pernyataan berikut :<br />● Bobi : pernyataan Beni benar<br />● Banu : pernyataan Bobi atau Bebe salah satunya benar<br />● Budi : pernyataan Banu benar<br />● Beni : pernyataan Bebe salah<br />● Baba : pernyataan Baba benar<br />● Badu : pernyataan Beni salah<br />● Bebe : pernyataan Badu benar<br />● Bona : pernyataan Baba salah<br />Dari 8 pernyataan di atas, ada berapa pernyataan yang benar?<br />a. 3<br />b. 4<br />c. 5<br />d. 6<br />e. tidak bisa disimpulkan</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-ksnk2021-q6",
+    "number": 6,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 6</strong></p><p>Seekor semut berada di bidang dimensi dua. Ketika berada di koordinat (x,y), dia bisa<br />bergerak ke kanan (x+1,y), kiri (x-1,y), atas (x,y+1), atau bawah (x,y-1) dengan aturan<br />tertentu sesuai dengan tabel berikut:</p><p>Tabel tersebut menunjukkan aturan pergerakan semut tersebut. Baris menunjukkan<br />gerakan yang terakhir dilakukan sementara kolom menunjukkan ganjil/genapnya<br />koordinat semut sekarang. Misalnya, jika sekarang berada di koordinat (10,12) yaitu<br />(genap,genap) dan sebelumnya bergerak ke kiri dari (11,12), maka gerakan selanjutnya<br />adalah ke bawah yaitu ke (10,11). Jika semut tersebut ingin bergerak dari koordinat (0,0)<br />ke koordinat (1,-2), arah gerakan awal yang mungkin adalah ...<br />a. kiri<br />b. kanan, atas<br />c. kiri, bawah<br />d. kiri, kanan, atas<br />e. semua gerakan bisa</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-ksnk2021-q7",
+    "number": 7,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 7</strong></p><p>Seekor semut berada di bidang dimensi dua. Ketika berada di koordinat (x,y), dia bisa<br />bergerak ke kanan (x+1,y), kiri (x-1,y), atas (x,y+1), atau bawah (x,y-1) dengan aturan<br />tertentu sesuai dengan tabel berikut :</p><p>Tabel tersebut menunjukkan aturan pergerakan semut tersebut. Baris menunjukkan<br />gerakan yang terakhir dilakukan sementara kolom menunjukkan ganjil/genapnya<br />koordinat semut sekarang. Misalnya, jika sekarang berada di koordinat (10,12) yaitu<br />(genap,genap) dan sebelumnya bergerak ke kiri dari (11,12), maka gerakan selanjutnya<br />adalah ke bawah yaitu ke (10,11). Jika semut tersebut ingin bergerak dari koordinat (0,0)<br />ke koordinat (-1,-100), gerakan awal apa saja yang cocok?<br />a. kiri<br />b. atas, bawah<br />c. kiri, atas, bawah<br />d. kiri, kanan</p><p>e. tidak ada yang cocok</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-ksnk2021-q8",
+    "number": 8,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 8</strong></p><p>Perhatikan pernyataan logika berikut:</p><p>Jika</p><p>serta</p><p>maka berapa banyak cara berbeda untuk menentukan nilai p,q,r sehingga pernyataan<br />tersebut menjadi benar?<br />a. 1<br />b. 3<br />c. 5<br />d. 6<br />e. 8</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-ksnk2021-q9",
+    "number": 9,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 9</strong></p><p>Andi dan Budi sedang bermain Tic Tac Toe, yaitu permainan yang dilakukan di sebuah<br />petak. Andi menuliskan huruf X dan Budi menuliskan huruf O secara bergantian dimulai<br />dari Andi. Pemain yang berhasil membuat 3 huruf dalam 1 garis lurus memenangkan<br />permainan (garis mendatar, vertikal dan diagonal diperbolehkan).<br />Sebagai contoh, jika petak berukuran 3 x 3 dan berakhir seperti pada gambar di bawah<br />ini:</p><p>maka Andi telah memenangkan permainan, karena pada salah satu diagonal terdapat<br />garis lurus berisi 3 buah huruf X.<br />Permainan dikatakan seimbang apabila petak sudah penuh terisi, sementara kedua<br />pemain belum ada yang menjadi pemenang. Apabila ukuran petak adalah 30 x 31 dan<br />diketahui permainan berakhir seimbang, berapa banyak kemungkinan susunan posisi<br />akhir dari petak tersebut (rotasi dan refleksi petak dihitung berbeda)?<br />a. 6</p><p>b. 8<br />c. 229 + 230<br />d. 230 + 231<br />e. 231 + 232</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-ksnk2021-q10",
+    "number": 10,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 10</strong></p><p>Empat anak bernama Andi, Budi, Caca, dan Dudi sedang bermain hompimpa. Andi, Budi,<br />dan Caca mempunyai peluang berturut-turut ½, ⅔, dan ¼ untuk mengeluarkan hitam.<br />Permainan dilakukan terus-menerus sampai ada yang menang. Seorang pemain<br />dikatakan menang apabila mengeluarkan warna yang berbeda dengan semua pemain<br />lainnya. Untuk mendapatkan peluang menang terbesar, Dudi perlu mengeluarkan warna<br />… sehingga peluangnya menjadi …<br />a. Hitam - ⅛<br />b. Hitam - ⅙<br />c. Putih - ⅙<br />d. Hitam - ¼<br />e. Hitam - ⅗</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-ksnk2021-q11",
+    "number": 11,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 11</strong></p><p>Pak Dengklek mempunyai 3 jenis ubin dengan bentuk dan ukuran sebagai berikut :</p><p>Sementara Pak Dengklek ingin menutup lantai dengan bentuk berikut :</p><p>Tentu saja, ubin yang dipasang tidak boleh tumpang tindih dan keseluruhan ubin harus<br />masuk ke dalam lantai. Ubin dapat dirotasi maupun direfleksi. Apabila banyak stok ubin<br />tak terhingga untuk setiap jenisnya, berapa banyak cara menutup lantai tersebut?<br />a. 32<br />b. 64<br />c. 243<br />d. 512<br />e. 1024</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-ksnk2021-q12",
+    "number": 12,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 12</strong></p><p>Pak Dengklek mempunyai 3 jenis ubin dengan bentuk dan ukuran sebagai berikut :</p><p>Sementara Pak Dengklek ingin menutup lantai dengan bentuk berikut :</p><p>Tentu saja, ubin yang dipasang tidak boleh tumpang tindih dan keseluruhan ubin harus<br />masuk ke dalam lantai. Ubin dapat dirotasi maupun direfleksi. Apabila banyak stok ubin<br />tak terhingga untuk setiap jenisnya, berapa banyak cara menutup lantai tersebut?<br />a. 128<br />b. 178<br />c. 233<br />d. 356<br />e. 634</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-ksnk2021-q13",
+    "number": 13,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 13</strong></p><p>Tiga ekor bebek Pak Dengklek bernama Kwik, Kwak, dan Kwek sedang bermain.<br />Pertama-tama, mereka menentukan urutan giliran secara adil dengan peluang yang<br />sama. Pada setiap giliran, seekor bebek dapat memilih bebek yang lain untuk diserang,<br />atau diam. Setiap serangan mempunyai peluang untuk berhasil tergantung kepada<br />penyerangnya. Diketahui semua serangan Kwik berhasil, ½ serangan Kwak berhasil, dan<br />¾ serangan Kwek berhasil. Apabila sebuah serangan berhasil maka bebek yang diserang<br />keluar dari permainan. Namun apabila serangan gagal, maka tidak terjadi apa-apa.<br />Permainan akan dilanjutkan sampai tersisa seekor bebek sebagai pemenang. Apabila<br />diasumsikan semua bebek bermain secara optimal, maka siapakah yang mempunyai<br />peluang menang lebih dari ½?<br />a. Kwik<br />b. Kwak<br />c. Kwek<br />d. Kwik dan Kwek<br />e. Tidak ada</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-ksnk2021-q14",
+    "number": 14,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 14</strong></p><p>Diberikan denah ruangan seperti pada gambar di bawah.</p><p>Mula-mula Pak Dengklek berada pada ruangan S. Setiap saat, dengan peluang yang<br />sama Pak Dengklek berpindah ke ruangan lain yang bersebelahan dengan ruangan saat<br />ini. Jika Pak Dengklek sampai pada ruangan W, Pak Dengklek langsung menang.<br />Sebaliknya, jika sampai pada ruangan L, Pak Dengklek langsung kalah. Selain itu, Pak<br />Dengklek akan tetap berpindah-pindah selama belum menang maupun kalah. Berapa<br />peluang Pak Dengklek untuk menang?<br />a. 0<br />b. ⅓<br />c. ½<br />d. ⅔<br />e. 1</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-ksnk2021-q15",
+    "number": 15,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 15</strong></p><p>Diberikan denah ruangan seperti pada gambar di bawah.</p><p>Mula-mula Pak Dengklek berada pada ruangan S. Setiap saat, dengan peluang yang<br />sama Pak Dengklek berpindah ke ruangan lain yang bersebelahan dengan ruangan saat<br />ini. Jika Pak Dengklek sampai pada ruangan W, Pak Dengklek langsung menang.<br />Sebaliknya, jika sampai pada ruangan L, Pak Dengklek langsung kalah. Selain itu, Pak<br />Dengklek akan tetap berpindah-pindah selama belum menang maupun kalah. Berapa<br />peluang Pak Dengklek untuk menang?<br />a. 7/17<br />b. 8/17<br />c. 9/17<br />d. 10/17</p><p>e. 11/17</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-ksnk2021-q16",
+    "number": 16,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 16</strong></p><p>Beberapa pengunjung mengantre di sebuah toko. Toko menerapkan protokol kesehatan<br />sehingga setiap pengunjung yang mengantre harus berjarak setidaknya 100 cm dari<br />pengunjung lainnya (depan dan belakang). Jika seorang pengunjung bergerak x cm maka<br />dia akan mendapatkan tingkat kelelahan sebesar x. Terdapat 5 pengunjung dengan posisi<br />masing-masing berjarak 200 cm, 293 cm, 314 cm, 447 cm, dan 528 cm dari kasir. Berapa<br />total tingkat kelelahan minimum dari semua pengunjung yang bisa dicapai? [Jawablah<br />dengan angka saja!]</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-ksnk2021-q17",
+    "number": 17,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 17</strong></p><p>Berapa banyak permutasi string KSNK2021 sehingga tidak ada huruf maupun angka yang<br />sama bersebelahan? [Jawablah dengan angka saja!]</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-ksnk2021-q18",
+    "number": 18,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 18</strong></p><p>Tujuh puluh ekor semut sedang bergerak di kabel yang menghubungkan dua buah tiang<br />listrik dengan kecepatan yang sama. 30 ekor semut di antaranya masing-masing berjarak<br />1 cm, 3 cm, 5 cm, ..., 59 cm dari tiang listrik sebelah kiri, dan sedang bergerak ke arah<br />kanan. Sementara 40 lainnya masing-masing berjarak 2 cm, 4 cm, 6 cm, …, 80cm dari<br />tiang listrik sebelah kanan dan sedang bergerak ke arah kiri. Apabila 2 semut bertabrakan,<br />masing-masing akan berbalik arah kemudian bergerak dengan arah yang baru. Berapa<br />banyak tabrakan antar semut yang akan terjadi? [Jawablah dengan angka saja!]</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-ksnk2021-q19",
+    "number": 19,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 19</strong></p><p>Berapa banyak cara memasang 8 ubin berukuran 1 x 3 pada lantai berukuran 5 x 5 jika<br />tidak boleh ada ubin yang saling tumpang tindih dan semua ubin masuk di area lantai?<br />[Jawablah dengan angka saja!]</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-ksnk2021-q20",
+    "number": 20,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 20</strong></p><p>Di atas papan berukuran 3 x 3 petak, ingin diletakkan beberapa buah batu sehingga setiap<br />sub-petak berukuran 2 x 2 terdapat tepat 1 batu di atasnya. Berapa banyak cara yang<br />mungkin? [Jawablah dengan angka saja!]</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-ksnk2021-q21",
+    "number": 21,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 21</strong></p><p>Diberikan 4 buah pewarna, yaitu: merah, biru, kuning, dan hijau serta petak berukuran 2<br />x 4. Dua buah petak dikatakan bersebelahan apabila keduanya saling berbagi sisi. Apabila<br />setiap petak bersebelahan tidak boleh mempunyai warna yang sama, berapa banyak cara<br />mewarnai semua petak tersebut? [Jawablah dengan angka saja!]</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-ksnk2021-q22",
+    "number": 22,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 22</strong></p><p>Diberikan 3 buah pewarna, yaitu: merah, biru, dan kuning serta petak berukuran 2 x 4.<br />Dua buah petak dikatakan bersebelahan apabila keduanya saling berbagi sisi. Selain itu,<br />ujung-ujung petak saling dikaitkan, artinya petak paling kiri dengan petak paling kanan di<br />suatu baris dianggap bersebelahan juga. Berapa banyak cara mewarnai petak tersebut?<br />[Jawablah dengan angka saja!]</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-ksnk2021-q23",
+    "number": 23,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 23</strong></p><p>Berapa hasil dari 42! jika di-modulo dengan 2021? [Jawablah dengan angka saja!]</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-ksnk2021-q24",
+    "number": 24,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 24</strong></p><p>Pak Dengklek memiliki 5 buah apel dengan bobot yang berbeda dan sebuah timbangan<br />2 lengan. Apabila 2 buah apel berbeda diletakkan di timbangan tersebut, dapat diketahui<br />apel mana yang lebih berat. Berapa minimal banyaknya penimbangan yang harus<br />dilakukan agar dapat diketahui secara pasti urutan bobot apel mulai dari yang terberat<br />hingga teringan? [Jawablah dengan angka saja!]</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-ksnk2021-q25",
+    "number": 25,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 25</strong></p><p>Diberikan denah perumahan seperti pada gambar di bawah ini. Lingkaran<br />merepresentasikan sebuah rumah dan garis merepresentasikan kabel telepon yang<br />menghubungkan antar rumah.</p><p>Oleh karena suatu masalah tertentu, Pak Dengklek ingin memotong 3 dari 7 kabel yang<br />ada. Namun, Pak Dengklek harus memastikan bahwa setiap pasang rumah masih tetap<br />terhubung melalui kabel-kabel yang tidak dipotong, baik secara langsung maupun melalui<br />rumah lain. Berapa banyak konfigurasi pemotongan kabel yang bisa Pak Dengklek<br />lakukan? [Jawablah dengan angka saja!]</p><p>Bagian B : Algoritmika (10 soal isian)</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-ksnk2021-q26",
+    "number": 26,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 26</strong></p><p>Perhatikan potongan program berikut!</p><p>Berapa nilai kembalian dari cari(1, 100)?</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-ksnk2021-q27",
+    "number": 27,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 27</strong></p><p>Perhatikan potongan program berikut!</p><p>Berapa nilai kembalian dari cari(1000, 2000)?</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-ksnk2021-q28",
+    "number": 28,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 28</strong></p><p>Perhatikan potongan program berikut!</p><p>Nilai kembalian dari pemanggilan fungsi f(9, 5) adalah ...</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-ksnk2021-q29",
+    "number": 29,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 29</strong></p><p>Perhatikan potongan program berikut!</p><p>Nilai kembalian dari pemanggilan fungsi g(10, 5) adalah ...</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-ksnk2021-q30",
+    "number": 30,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 30</strong></p><p>Perhatikan potongan program berikut!</p><p>Nilai kembalian dari pemanggilan fungsi lap_dua() adalah ...</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-ksnk2021-q31",
+    "number": 31,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 31</strong></p><p>Perhatikan potongan program berikut!</p><p>Nilai kembalian dari pemanggilan fungsi lap_tiga() adalah ...</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-ksnk2021-q32",
+    "number": 32,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 32</strong></p><p>Perhatikan potongan program berikut!</p><p>Berapa nilai dari arr[1] setelah prosedur bantal() dijalankan?</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-ksnk2021-q33",
+    "number": 33,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 33</strong></p><p>Perhatikan potongan program berikut!</p><p>Jika input yang dimasukkan adalah 3 4 5, output yang dihasilkan adalah …</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-ksnk2021-q34",
+    "number": 34,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 34</strong></p><p>Perhatikan potongan program berikut!</p><p>Nilai kembalian dari pemanggilan fungsi kertas(100) adalah ...</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-ksnk2021-q35",
+    "number": 35,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 35</strong></p><p>Perhatikan potongan program berikut!</p><p>Jika output yang dihasilkan adalah 3, input yang harus dimasukkan ke variabel A adalah<br />...</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  }
+]

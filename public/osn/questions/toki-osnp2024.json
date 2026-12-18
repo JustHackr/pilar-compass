@@ -1,0 +1,164 @@
+[
+  {
+    "id": "toki-osnp2024-q1",
+    "number": 1,
+    "type": "pilgan",
+    "stemHtml": "<p><strong>Soal A1</strong></p><p>Manakah dari 5 pilihan string berikut yang bukan merupakan string cantik OSN?</p><p><em>Status kunci jawaban: belum tersedia (unknown) — arsip resmi TOKI.</em></p>",
+    "choices": [
+      "<p>“NSO”</p>",
+      "<p>“SNOS”</p>",
+      "<p>“SONSO”</p>",
+      "<p>“ONSONS”</p>",
+      "<p>“NOSNOSO”</p>"
+    ],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2024-q2",
+    "number": 2,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal A2</strong></p><p>Ada berapa banyak string berbeda dengan panjang 100 huruf yang juga merupakan string cantik OSN?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2024-q3",
+    "number": 3,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal A3</strong></p><p>BENAR atau SALAH: Diberikan string awal berupa “CONTOHSTRINGUNTUKSOALBENARATAUSALAH”,<br />Pak Dengklek dapat membuatkan Anda string cantik OSN berupa “OSNOSN” dari string awal tersebut.</p><p>Soal Pemrograman<br />Tulislah sebuah program dengan bahasa C/C++ sesuai deskripsi dengan format dan batasan sebagai<br />berikut. Perhatikan bahwa untuk setiap kasus uji berlaku batasan waktu selama 2 detik dan batasan<br />memori sebanyak 256 MB.<br />6 studi kasus, 180 menit</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>A<br />String Cantik OSN</p><p>Masukan<br />Masukan diberikan dalam format berikut:<br />S</p><p>Keluaran<br />Keluarkan sebuah baris berisi sebuah bilangan bulat yang menyatakan panjang string cantik OSN<br />terpanjang yang mungkin Anda terima. Jika Pak Dengklek tidak dapat membuatkan Anda sebuah string<br />cantik OSN dari string awal S, keluarkan -1.</p><p>Contoh Masukan dan Keluaran<br />Contoh Masukan<br />OSN<br />NASIONAL<br />INFORMATIKA<br />OSNNSONO</p><p>Contoh Keluaran<br />3<br />4<br />-1<br />5</p><p>Penjelasan Contoh<br />Pada contoh pertama, string awal sudah merupakan string cantik OSN sehingga merupakan string<br />cantik OSN terpanjang yang mungin Anda terima.<br />Pada contoh kedua, Pak Dengklek dapat menghapus huruf ke-2, ke-4, ke-7, dan ke-8 sehingga string<br />akhir setelah penghapusan adalah “NSON” yang merupakan sebuah string cantik OSN.<br />Pada contoh ketiga, Pak Dengklek tidak dapat membuatkan Anda sebuah string cantik OSN karena<br />string tersebut tidak memiliki huruf ‘S’.<br />Pada contoh keempat, Pak Dengklek dapat menghapus huruf ke-2, ke-3, dan ke-8 sehingga string akhir<br />setelah penghapusan adalah “ONSON” yang merupakan sebuah string cantik OSN.</p><p>Batasan<br />Untuk seluruh kasus uji berlaku:<br />•<br />•</p><p>1 ≤ |S| ≤ 100.000, dengan |S| menyatakan panjang dari string S.<br />S hanya terdiri dari huruf-huruf kapital ‘A’ hingga ‘Z’.</p><p>Subsoal 1 (Mudah)<br />Subsoal ini hanya berisi satu buah kasus uji, yaitu sebagai berikut:<br />OLIMPIADESAINSNASIONALTINGKATPROVINSI</p><p>Subsoal 2 (Sulit)<br />Tidak ada batasan tambahan pada subsoal ini.</p><p>6 studi kasus, 180 menit</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>B<br />Berbagi Banyak Candil</p><p>B. Berbagi Banyak Candil<br />Deskripsi<br />Pak Dengklek memiliki sekian ekor bebek. Pak Dengklek memberi tahu Anda bahwa ia memiliki<br />setidaknya satu ekor bebek dan paling banyak B ekor bebek.<br />Pag</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2024-q4",
+    "number": 4,
+    "type": "pilgan",
+    "stemHtml": "<p><strong>Soal B1</strong></p><p>Asumsikan Pak Dengklek membeli 100 butir candil dan banyaknya candil yang akhirnya dimakan oleh<br />Pak Dengklek adalah 10. Dari 5 skenario berikut, manakah yang sebenarnya tidak mungkin?</p><p><em>Status kunci jawaban: belum tersedia (unknown) — arsip resmi TOKI.</em></p>",
+    "choices": [
+      "<p>Pak Dengklek memiliki 9 ekor bebek</p>",
+      "<p>Pak Dengklek memiliki 15 ekor bebek</p>",
+      "<p>Pak Dengklek memiliki 18 ekor bebek</p>",
+      "<p>Pak Dengklek memiliki 30 ekor bebek</p>",
+      "<p>Pak Dengklek memiliki 45 ekor bebek</p>"
+    ],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2024-q5",
+    "number": 5,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal B2</strong></p><p>Asumsikan Pak Dengklek memiliki paling banyak 100 ekor bebek. Jika Pak Dengklek membeli 20 butir<br />candil dan banyaknya candil yang akhirnya dimakan oleh Pak Dengklek adalah 2, maka berapa banyak<br />kemungkinan banyaknya bebek berbeda milik Pak Dengklek yang mungkin?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2024-q6",
+    "number": 6,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal B3</strong></p><p>BENAR atau SALAH: Banyaknya kemungkinan banyaknya bebek berbeda milik Pak Dengklek yang<br />mungkin pasti dijamin kurang dari atau sama dengan banyaknya butir candil yang Pak Dengklek beli.</p><p>6 studi kasus, 180 menit</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>B<br />Berbagi Banyak Candil</p><p>Soal Pemrograman<br />Tulislah sebuah program dengan bahasa C/C++ sesuai deskripsi dengan format dan batasan sebagai<br />berikut. Perhatikan bahwa untuk setiap kasus uji berlaku batasan waktu selama 2 detik dan batasan<br />memori sebanyak 256 MB.</p><p>Masukan<br />Masukan diberikan dalam format berikut:<br />B C D</p><p>Keluaran<br />Keluarkan sebuah baris berisi sebuah bilangan bulat yang menyatakan banyaknya kemungkinan<br />banyaknya bebek berbeda milik Pak Dengklek yang mungkin.</p><p>Contoh Masukan dan Keluaran<br />Contoh Masukan<br />100 13 3<br />9 9 0<br />77 42 42<br />7 42 42</p><p>Contoh Keluaran<br />2<br />3<br />35<br />0</p><p>Penjelasan Contoh<br />Pada contoh pertama, hanya 2 dari 100 kemungkinan banyaknya bebek berbeda milik Pak Dengklek<br />yang mungkin, yakni sebanyak 5 atau 10 ekor bebek.<br />Pada contoh kedua, ada 3 kemungkinan yang mungkin, yakni sebanyak 1, 3, atau 9 ekor bebek.<br />Pada contoh ketiga, ada 35 kemungkinan yang mungkin, yakni sebanyak 43, 44, hingga 77 ekor bebek.<br />Pada contoh keempat, berdasarkan penjelasan contoh ketiga, tidak ada kemungkinan yang mungkin.</p><p>Batasan<br />Untuk seluruh kasus uji berlaku:<br />•<br />•</p><p>1 ≤ B, C ≤ 1012<br />0≤D≤C</p><p>Subsoal 1 (Mudah)<br />Subsoal ini hanya berisi satu buah kasus uji, yaitu sebagai berikut:<br />25 8420 20</p><p>Subsoal 2 (Sulit)<br />Tidak ada batasan tambahan pada subsoal ini.</p><p>6 studi kasus, 180 menit</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>B<br />Berbagi Banyak Candil</p><p>Peringatan<br />Untuk dapat menjawab pertanyaan ini dengan benar, Anda mungkin perlu menggunakan tipe data long<br />long untuk dapat menyimpan data dengan nilai yang besar. Tipe data int saja mungkin tidak cukup!</p><p>6 studi kasus, 180 menit</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>C<br />Tebas Tebang Pohon</p><p>C. Tebas Tebang Pohon<br />Deskripsi<br />Di belakang rumah Pak Dengklek terdapat N buah pohon yang mana pohon ke-i memiliki ketinggian<br />sebesar Ai. Pak Dengklek berencana untuk menebang pohon-pohon tersebut untuk membangun<br />sebuah kandang untuk bebek-bebeknya.<br />Cara menebang Pak Dengklek cukup unik yakn</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2024-q7",
+    "number": 7,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal C1</strong></p><p>Asumsikan terdapat 20 pohon dengan ketinggian sebesar 1, 2, 3, dan seterusnya hingga 20. Apabila<br />Pak Dengklek menebang dengan batas ketinggian maksimum sebesar 7, maka berapa jumlah panjang<br />potongan pohon yang ditebang oleh Pak Dengklek?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2024-q8",
+    "number": 8,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal C2</strong></p><p>BENAR atau SALAH: Untuk setiap kemungkinan pohon-pohon di belakang rumah Pak Dengklek,<br />apabila Pak Dengklek dapat membangun sebuah kandang jika ia menebang dengan batas ketinggian<br />maksimum sebesar Z dengan Z &gt; 0, maka Pak Dengklek juga pasti dapat membangun sebuah kandang<br />jika ia menebang dengan batas ketinggian maksimum sebesar Z – 1.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2024-q9",
+    "number": 9,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal C3</strong></p><p>Asumsikan terdapat 10 pohon dengan ketinggian sebesar 10, 20, 30, dan seterusnya hingga 100.<br />Apabila Pak Dengklek membutuhkan minimal jumlah panjang potongan pohon yang ditebang sebesar<br />111, berapakah batas ketinggian maksimum yang paling tinggi yang dapat dipilih oleh Pak Dengklek?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p>Soal Pemrograman<br />Tulislah sebuah program dengan bahasa C/C++ sesuai deskripsi dengan format dan batasan sebagai<br />berikut. Perhatikan bahwa untuk setiap kasus uji berlaku batasan waktu selama 2 detik dan batasan<br />memori sebanyak 256 MB.</p><p>Masukan<br />Masukan diberikan dalam format berikut:<br />N M<br />A1 A2 … AN</p><p>Keluaran<br />Keluarkan sebuah baris berisi sebuah bilangan bulat yang menyatakan batas ketinggian maksimum<br />yang paling tinggi yang dapat dipilih oleh Pak Dengklek sehingga ia tetap dapat membangun sebuah<br />kandang untuk bebek-bebeknya. Jika Pak Dengklek tidak mungkin dapat membangun sebuah kandang<br />untuk bebek-bebeknya berapa pun batas ketinggian maksimum yang ia pilih, keluarkan -1.</p><p>6 studi kasus, 180 menit</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>C<br />Tebas Tebang Pohon</p><p>Contoh Masukan dan Keluaran<br />Contoh Masukan<br />10 25<br />4 2 9 9 5 3 6 7 2 10<br />5 5<br />2 7 2 9 5<br />5 25<br />2 7 2 9 5<br />5 125<br />2 7 2 9 5</p><p>Contoh Keluaran<br />3<br />5<br />0<br />-1</p><p>Penjelasan Contoh<br />Pada contoh pertama, penebangan pohon Pak Dengklek dapat disimak kembali pada ilustrasi pada<br />deskripsi. Jumlah panjang potongan adalah 1+6+6+2+3+4+7 = 29 sehingga cukup bagi Pak Dengklek<br />untuk membangun kandang.<br />Pada contoh kedua, Pak Dengklek dapat memilih batas ketinggian maksimum sebesar 5, sehingga ia<br />akan menebang pohon ke-2 dan mendapatkan sebuah potongan sepanjang 7 – 5 = 2 serta menebang<br />pohon ke-4 dan mendapatkan sebuah potongan sepanjang 9 – 5 = 4. Jumlah panjang potongan adalah<br />2+4 = 6 sehingga cukup bagi Pak Dengklek untuk membangun kandang.<br />Pada contoh ketiga, perhatikan bahwa Pak Dengklek bisa saja memilih batas ketinggian maksimum<br />sebesar 0, yang artinya Pak Dengklek akan menebang habis seluruh pohon untuk membangun kandang.<br />Pada contoh keempat, bagaimana pun Pak Dengklek menebang pohon-pohon di belakang rumahnya,<br />ia tetap tidak dapat membangun sebuah kandang untuk bebek-bebeknya.</p><p>Batasan<br />Untuk seluruh kasus uji be</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2024-q10",
+    "number": 10,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal D1</strong></p><p>Apabila Pak Dengklek memerintahkan kalkulatornya untuk mengubah nilai 15.015 ke dalam basis 13,<br />maka string apa yang akan ditampilkan oleh kalkulator?<br />Tuliskan jawaban dalam bentuk STRING tanpa tanda petik.</p><p>6 studi kasus, 180 menit</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>D<br />Kalkulator Pengubah Basis</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2024-q11",
+    "number": 11,
+    "type": "pilgan",
+    "stemHtml": "<p><strong>Soal D2</strong></p><p>Asumsikan Pak Dengklek mengubah suatu bilangan ke dalam basis 14 dan kalkulator menampilkan<br />hasil berupa string “123010”. Dari 5 skenario berikut, manakah yang tidak mungkin?</p><p><em>Status kunci jawaban: belum tersedia (unknown) — arsip resmi TOKI.</em></p>",
+    "choices": [
+      "<p>Angka yang diubah ke dalam basis 14 oleh Pak Dengklek adalah 33.526</p>",
+      "<p>Angka yang diubah ke dalam basis 14 oleh Pak Dengklek adalah 44.502</p>",
+      "<p>Angka yang diubah ke dalam basis 14 oleh Pak Dengklek adalah 44.506</p>",
+      "<p>Angka yang diubah ke dalam basis 14 oleh Pak Dengklek adalah 469.238</p>",
+      "<p>Angka yang diubah ke dalam basis 14 oleh Pak Dengklek adalah 622.902</p>"
+    ],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2024-q12",
+    "number": 12,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal D3</strong></p><p>Berapa banyak bilangan berbeda yang jika diubah ke dalam basis 16 maka kalkulator akan<br />menampilkan hasil berupa string “71112016”?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p>Soal Pemrograman<br />Tulislah sebuah program dengan bahasa C/C++ sesuai deskripsi dengan format dan batasan sebagai<br />berikut. Perhatikan bahwa untuk setiap kasus uji berlaku batasan waktu selama 3 detik dan batasan<br />memori sebanyak 256 MB.</p><p>Masukan<br />Masukan diberikan dalam format berikut:<br />B<br />Y</p><p>Keluaran<br />Keluarkan sebuah baris berisi sebuah bilangan bulat yang menyatakan banyaknya X berbeda, sehingga<br />apabila X diubah ke dalam basis B, maka kalkulator akan menampilkan hasil berupa string Y, modulo<br />1.000.000.007.</p><p>Contoh Masukan dan Keluaran<br />Contoh Masukan<br />16<br />114240<br />4<br />114240<br />10<br />0<br />10<br />1001<br />1000000<br />123456789123456789123456789123456789<br />6 studi kasus, 180 menit</p><p>Contoh Keluaran<br />3<br />0<br />1<br />1<br />649774399</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>D<br />Kalkulator Pengubah Basis</p><p>Penjelasan Contoh<br />Pada contoh pertama, terdapat 3 kemungkinan X berbeda, yakni 123.456, 737.856, dan 1.131.072;<br />seperti yang telah dijelaskan pada deskripsi.<br />Pada contoh kedua, tidak ada nilai X yang mungkin karena setiap bilangan yang diubah ke basis 4 pasti<br />hanya memiliki digit 0, 1, 2, atau 3.<br />Pada contoh ketiga, hanya ada 1 kemungkinan X, yakni 0.<br />Pada contoh keempat, hanya ada 1 kemungkinan X, yakni 1001.<br />Pada contoh kelima, sebenarnya terdapat 26.649.774.581 kemungkinan X berbeda, namun perhatikan<br />bahwa jawaban harus dalam modulo 1.000.000.007.</p><p>Batasan<br />Untuk seluruh kasus uji berlaku:<br />•<br />•<br />•</p><p>2 ≤ B ≤ 1.000.000<br />1 ≤ |Y| ≤ 100.000, dengan |Y| menyatakan panjang dari string Y.<br />Y hanya terdiri dari digit-digit ‘0’ hingga ‘9’ dan tidak memiliki leading zeroes.</p><p>Subsoal 1 (Mudah)<br />Pada subsoal ini, untuk seluruh kasus uji berlaku:<br />•<br />•</p><p>B ≤ 16<br />|Y| ≤ 6</p><p>Subsoal 2 (Sulit)<br />Tidak ada batasan tambahan pada subsoal ini.</p><p>6 studi kasus, 180 menit</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>E<br />Gosip Gulali</p><p>E. Gosip Gulali<br />Deskripsi<br />Pak Dengklek memiliki N ekor bebek penggemar gulali, yang dinomori dari 1 hingga N. Untuk liburan<br />akhir tahun ini, Pak Dengklek ingin memberi hadiah kepada mereka berupa gulali. Terdapat M jenis<br />gulali yang dapat dibeli oleh Pa</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2024-q13",
+    "number": 13,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal E1</strong></p><p>Asumsikan bahwa bebek-bebek Pak Dengklek tidak saling bergosip satu sama lain. Misalkan terdapat<br />5 ekor bebek dengan tingkat kemanisan favorit masing-masing adalah 10, 20, 30, 40, dan 50; dan ada</p><p>6 studi kasus, 180 menit</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>E<br />Gosip Gulali</p><p>15 jenis gulali dengan tingkat kemanisan masing-masing sebesar 3, 6, 9, dan seterusnya hingga 45.<br />Berapa total rasa ketidakpuasan terkecil yang dapat diperoleh oleh bebek-bebek Pak Dengklek?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2024-q14",
+    "number": 14,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal E2</strong></p><p>Asumsikan ada 4 ekor bebek bernama Kwak, Kwik, Kwuk dan Kwok. Tingkat kemanisan favorit mereka<br />secara berturut-turut adalah 8, 6, 1, dan 3. Diketahui bahwa pasangan Kwak-Kwok dan Kwuk-Kwok<br />saling bergosip satu sama lain. Jika ada 3 jenis gulali dengan tingkat kemanisan secara berturut-turut<br />sebesar 4, 2, dan 9; berapa total rasa ketidakpuasan terkecil yang dapat diperoleh oleh mereka?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2024-q15",
+    "number": 15,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal E3</strong></p><p>BENAR atau SALAH: Asumsikan untuk seluruh bilangan bulat positif X, selalu terdapat jenis gulali<br />dengan tingkat kemanisan sebesar X pula. Apabila terdapat 3 ekor bebek yang harus mendapatkan<br />gulali dengan jenis yang sama, maka pasti optimal untuk memberi mereka jenis gulali dengan tingkat<br />kemanisan yang sedekat mungkin dengan nilai rata-rata tingkat kemanisan favorit mereka bertiga.</p><p>Soal Pemrograman<br />Tulislah sebuah program dengan bahasa C/C++ sesuai deskripsi dengan format dan batasan sebagai<br />berikut. Perhatikan bahwa untuk setiap kasus uji berlaku batasan waktu selama 3 detik dan batasan<br />memori sebanyak 256 MB.</p><p>Masukan<br />Masukan diberikan dalam format berikut:<br />N M K<br />B1 B2 … BN<br />G1 G2 … GM<br />P1 Q1<br />P2 Q2<br />⋮<br />PK QK</p><p>Keluaran<br />Keluarkan sebuah baris berisi sebuah bilangan bulat yang menyatakan total rasa ketidakpuasan<br />terkecil yang dapat diperoleh oleh bebek-bebek Pak Dengklek.</p><p>6 studi kasus, 180 menit</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>E<br />Gosip Gulali</p><p>Contoh Masukan dan Keluaran<br />Contoh Masukan<br />8 4 6<br />10 20 30 40 50 60 70 80<br />30 40 50 60<br />1 8<br />2 7<br />3 5<br />3 6<br />5 6<br />6 8<br />4 3 0<br />1 2 13 14<br />20 10 20</p><p>Contoh Keluaran<br />150</p><p>24</p><p>Penjelasan Contoh<br />Pada contoh pertama, hubungan-hubungan gosip dapat diilustrasikan sebagai berikut.</p><p>Salah satu cara Pak Dengklek meminimalkan total rasa ketidakpuasan yakni dengan memberi gulali<br />dengan tingkat kemanisan 50 kepada bebek ke-1, ke-3, ke-5, ke-6, dan ke-8; 30 kepada grup bebek ke2 dan ke-7, serta 40 kepada bebek ke-4. Dapat dihitung bahwa total rasa ketidakpuasan adalah 150.<br />Pada contoh kedua, meskipun keempat bebek boleh mendapatkan gulali yang berbeda-beda jenis, Pak<br />Dengklek dapat memberi keempatnya gulali dengan tingkat kemanisan 10 untuk meminimalkan total<br />rasa ketidakpuasan, yaitu sebesar |1 – 10| + |2 – 10| + |13 – 10| + |14 – 10| = 24.</p><p>Batasan<br />Untuk seluruh kasus uji berlaku:<br />•<br />•<br />•<br />•</p><p>1 ≤ N, M ≤ 100.000<br />0 ≤ K ≤ 100.000<br />1 ≤ Bi, Gi ≤ 109<br />1 ≤ Pi &lt; Qi ≤ N dan pasangan-pasangan (Pi, Qi) saling berbeda satu sama lain.</p><p>6 studi kasus, 180 menit</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>E<br />Gosip Gulali</p><p>Subsoal 1 (Mudah)<br />Pada subsoal ini, untuk seluruh kasus uji berlaku:<br />•</p><p>M ≤ 10</p><p>Subsoal 2 (Sulit)<br />Tidak ada batasan tambahan pada su</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2024-q16",
+    "number": 16,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal F1</strong></p><p>Asumsikan papan Pak Dengklek berukuran 3 baris dan 4 kolom dan Pak Dengklek mengisi papan<br />tersebut dengan konﬁgurasi angka-angka seperti berikut ini.<br />4</p><p>6</p><p>1</p><p>10</p><p>3</p><p>5</p><p>8</p><p>9</p><p>12 11</p><p>2</p><p>7</p><p>Berapa jumlah angka-angka pada petak-petak yang akan dikunjungi oleh robot bebek?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2024-q17",
+    "number": 17,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal F2</strong></p><p>Apabila papan Pak Dengklek berukuran 5 baris dan 2 kolom, berapa jumlah terkecil yang mungkin<br />apabila Pak Dengklek mengisi setiap petak pada papan dengan angka 1 hingga 10 secara optimal?<br />Tuliskan jawaban dalam bentuk ANGKA.<br />6 studi kasus, 180 menit</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>F<br />Maju Tak Papan</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2024-q18",
+    "number": 18,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal F3</strong></p><p>Apabila papan Pak Dengklek berukuran 3 baris dan 3 kolom, berapa jumlah terkecil yang mungkin<br />apabila Pak Dengklek mengisi setiap petak pada papan dengan angka 1 hingga 9 secara optimal?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p>Soal Pemrograman<br />Tulislah sebuah program dengan bahasa C/C++ sesuai deskripsi dengan format dan batasan sebagai<br />berikut. Perhatikan bahwa untuk setiap kasus uji berlaku batasan waktu selama 2 detik dan batasan<br />memori sebanyak 256 MB.</p><p>Masukan<br />Masukan diberikan dalam format berikut:<br />N M</p><p>Keluaran<br />Keluarkan sebuah baris berisi sebuah bilangan bulat yang menyatakan jumlah terkecil yang mungkin<br />apabila Pak Dengklek mengisi setiap petak pada papannya dengan angka 1 hingga N × M secara optimal.</p><p>Contoh Masukan dan Keluaran<br />Contoh Masukan<br />2 3<br />1 1</p><p>Contoh Keluaran<br />11<br />1</p><p>Penjelasan Contoh<br />Pada contoh pertama, salah satu konﬁgurasi pengisian yang optimal adalah sebagai berikut.<br />2</p><p>4</p><p>6</p><p>5</p><p>3</p><p>1</p><p>Robot bebek akan berjalan sebagai berikut:<br />•<br />•<br />•<br />•<br />•</p><p>Robot mulai pada petak (1, 1) yang berisi angka 2.<br />Antara petak kanan (1, 2) yang berisi angka 4 dan petak bawah (2, 1) yang berisi angka 5, petak<br />bawah memiliki angka yang lebih besar, sehingga robot akan bergerak ke bawah.<br />Karena robot berada pada baris terakhir, robot secara otomatis akan bergerak ke kanan ke petak<br />(2, 2) yang berisi angka 3.<br />Karena robot berada pada baris terakhir, robot secara otomatis akan bergerak ke kanan ke petak<br />(2, 3) yang berisi angka 1.<br />Karena robot berada pada petak (N, M), maka robot akan bergenti bergerak.</p><p>Jumlah angka-angka pada petak-petak yang dikunjungi oleh robot adalah 2+5+3+1 = 11.<br />Pada contoh kedua, hanya ada 1 kemungkinan konﬁgurasi pengisian yakni satu petak berisi angka 1.<br />6 studi kasus, 180 menit</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>F<br />Maju Tak Papan</p><p>Batasan<br />Untuk seluruh kasus uji berlaku:<br />•</p><p>1 ≤ N, M ≤ 1000</p><p>Subsoal 1 (Mudah)<br />Pada subsoal ini, untuk seluruh kasus uji berlaku:<br />•</p><p>N≤2</p><p>Subsoal 2 (Sulit)<br />Tidak ada batasan tambahan pada subsoal ini.</p><p>6 studi kasus, 180 menit</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  }
+]

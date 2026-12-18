@@ -1,0 +1,372 @@
+[
+  {
+    "id": "toki-osnk2023-q1",
+    "number": 1,
+    "type": "pilgan",
+    "stemHtml": "<p><strong>Soal 1</strong></p><p>Kwik mempunyai tiga variabel boolean P, Q, dan R. Kwik ingin membuat sebuah<br />operasi logika yang mengembalikan nilai TRUE jika dan hanya jika minimal dua<br />variabel dari P, Q, atau R mempunyai nilai TRUE. Operasi logika mana yang<br />memenuhi kriteria Kwik tersebut?</p><p><em>Status kunci jawaban: belum tersedia (unknown) — arsip resmi TOKI.</em></p>",
+    "choices": [
+      "<p>(P or Q or R) and (not P or not Q or not R)</p>",
+      "<p>(not (P or Q)) or (not (Q or R)) or (not (R or P))</p>",
+      "<p>(not (P and Q)) and (not (Q and R)) and (not (R and P))</p>",
+      "<p>(P and Q) or (Q and R) or (R and P)</p>",
+      "<p>(P or Q) and (Q or R) and (R or P)</p>"
+    ],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2023-q2",
+    "number": 2,
+    "type": "pilgan",
+    "stemHtml": "<p><strong>Soal 2</strong></p><p>Pak Dengklek menemukan sebuah kotak mainan di dalam gudang rumahnya.<br />Ternyata, kotak tersebut milik lima bebek Pak Dengklek: Kwak, Kwik, Kwuk, Kwek,<br />dan Kwok. Terdapat lima buah bebek karet berwarna merah, biru, hijau, kuning, dan<br />ungu. Diketahui bahwa setiap bebek karet dimiliki oleh tepat satu bebek. Diketahui<br />juga bahwa setiap bebek pasti memiliki bebek karet dengan warna yang sesuai<br />dengan salah satu warna kesukaannya. Jika diberikan informasi sebagai berikut:<br />• Kwok hanya menyukai warna oranye, hijau dan kuning.<br />• Kwuk menyukai semua warna selain oranye, ungu, kuning, dan biru.<br />• Kwak hanya menyukai warna hijau, oranye, dan biru.<br />• Kwek hanya menyukai warna merah dan ungu.<br />• Kwik menyukai semua warna selain biru, ungu, hijau, dan merah.<br />Siapa pemilik bebek karet berwarna hijau?</p><p><em>Status kunci jawaban: belum tersedia (unknown) — arsip resmi TOKI.</em></p>",
+    "choices": [
+      "<p>Kwok</p>",
+      "<p>Kwuk</p>",
+      "<p>Kwek</p>",
+      "<p>Kwik</p>",
+      "<p>Kwak</p>"
+    ],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2023-q3",
+    "number": 3,
+    "type": "pilgan",
+    "stemHtml": "<p><strong>Soal 3</strong></p><p>Karena merasa bebeknya sudah terlalu banyak, Pak Dengklek ingin mengurangi<br />jumlah bebeknya dengan cara menjual semua bebek yang tidak ‘unggul’. Pak<br />Dengklek menyiapkan 10 soal dari nomor 1 sampai 10 untuk dikerjakan semua<br />bebeknya (benar bernilai 1, salah bernilai 0). Bebek dikatakan ‘unggul’ jika mendapat<br />nilai paling sedikit 8. Kwak adalah bebek yang sangat cerdas dan telah mengetahui<br />jawaban yang benar dalam menjawab soal apapun. Namun, Kwak tidak selalu ingin<br />memberikan jawaban yang benar. Agar Kwak tidak dijual, berapa banyaknya cara<br />Kwak memilih soal yang akan dijawab dengan benar jika Kwak menjawab soal nomor<br />1, 3, dan 5 dengan benar?</p><p><em>Status kunci jawaban: belum tersedia (unknown) — arsip resmi TOKI.</em></p>",
+    "choices": [
+      "<p>29</p>",
+      "<p>21</p>",
+      "<p>8</p>",
+      "<p>3</p>",
+      "<p>1</p>"
+    ],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2023-q4",
+    "number": 4,
+    "type": "pilgan",
+    "stemHtml": "<p><strong>Soal 4</strong></p><p>Kwek mengikuti kegiatan maraton bebek dengan panjang lintasan tak terhingga.<br />Pertama-tama Kwek dapat berlari 100 km sebelum lelah. Setelah istirahat, Kwek akan</p><p>lelah lagi setelah menempuh 3/5 jarak yang telah ditempuh sejak lelah yang<br />sebelumnya, dan begitu seterusnya. Berapakah total jarak lintasan yang ditempuh<br />Kwek?</p><p><em>Status kunci jawaban: belum tersedia (unknown) — arsip resmi TOKI.</em></p>",
+    "choices": [
+      "<p>160 km</p>",
+      "<p>196 km</p>",
+      "<p>222 km</p>",
+      "<p>250 km</p>",
+      "<p>300 km</p>"
+    ],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2023-q5",
+    "number": 5,
+    "type": "pilgan",
+    "stemHtml": "<p><strong>Soal 5</strong></p><p>Pak Dengklek memiliki bebek yang jumlahnya tak terhingga. Dalam 30 hari ke depan,</p><p>Pak Dengklek ingin memandikan bebek-bebeknya. Karena bebek-bebeknya malas<br />mandi, Pak Dengklek menunjuk 5 bebek paling setianya yaitu Kwak, Kwik, Kwuk,<br />Kwek, dan Kwok untuk mandi di hari pertama sekaligus sebagai inspirasi bagi bebekbebek yang lain agar mau mandi. Setiap hari setelah hari pertama, bebek yang mau<br />mandi ada sebanyak bebek yang mandi di hari sebelumnya ditambah 3. Tidak ada bebek<br />yang mandi 2 kali. Setelah 30 hari berlalu, berapa banyak bebek yang sudah mandi?</p><p><em>Status kunci jawaban: belum tersedia (unknown) — arsip resmi TOKI.</em></p>",
+    "choices": [
+      "<p>150</p>",
+      "<p>237</p>",
+      "<p>1455</p>",
+      "<p>1458</p>",
+      "<p>2910</p>"
+    ],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2023-q6",
+    "number": 6,
+    "type": "pilgan",
+    "stemHtml": "<p><strong>Soal 6</strong></p><p>Terdapat 2 kotak tertutup yang masing-masing berisi 40 buah. Sebanyak 7 dari 80<br />buah tersebut dalam keadaan busuk, dan sisanya segar. Diketahui beberapa<br />pernyataan berikut:<br />• setiap kotak berisi setidaknya 36 buah segar<br />• salah satu kotak berisi lebih dari 3 buah busuk<br />• salah satu kotak berisi setidaknya 37 buah segar<br />• tepat satu kotak berisi setidaknya 33 buah segar<br />Manakah pernyataan di atas yang pasti benar.</p><p><em>Status kunci jawaban: belum tersedia (unknown) — arsip resmi TOKI.</em></p>",
+    "choices": [
+      "<p>2 dan 3</p>",
+      "<p>1 dan 2</p>",
+      "<p>1 dan 3</p>",
+      "<p>1, 2, dan 3</p>",
+      "<p>1, 2, 3, dan 4</p>"
+    ],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2023-q7",
+    "number": 7,
+    "type": "pilgan",
+    "stemHtml": "<p><strong>Soal 7</strong></p><p>Sebuah situs undian gratis berniat mengundi sebuah string berisi huruf dengan<br />panjang 3. Mereka membuka slot tak terbatas untuk menebaknya. Tebakan benar<br />akan mendapat hadiah 10 miliar. Pak Dengklek mengajak 17.576 bebeknya untuk ikut<br />menebak dari AAA hingga ZZZ urut secara leksikografis (bebek ke-1 menebak AAA,<br />bebek ke-2 menebak AAB, bebek ke-17.576 menebak ZZZ) agar dipastikan<br />memenangkan hadiah. Maka bebek yang ke 1532 akan menebak string…</p><p><em>Status kunci jawaban: belum tersedia (unknown) — arsip resmi TOKI.</em></p>",
+    "choices": [
+      "<p>CGX</p>",
+      "<p>BFX</p>",
+      "<p>BGX</p>",
+      "<p>CGY</p>",
+      "<p>AFX</p>"
+    ],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2023-q8",
+    "number": 8,
+    "type": "pilgan",
+    "stemHtml": "<p><strong>Soal 8</strong></p><p>Sebuah situs undian gratis berniat mengundi sebuah string berisi huruf dengan<br />panjang 3. Mereka membuka slot tak terbatas untuk menebaknya. Tebakan benar<br />akan mendapat hadiah 10 miliar. Pak Dengklek mengajak 17.576 bebeknya untuk ikut<br />menebak dari AAA hingga ZZZ urut secara leksikografis (bebek ke-1 menebak AAA,<br />bebek ke-2 menebak AAB, bebek ke-17.576 menebak ZZZ) agar dipastikan<br />memenangkan hadiah. Jika string yang keluar adalah “OSN” maka bebek keberapa<br />yang berhasil menebak dengan benar?</p><p><em>Status kunci jawaban: belum tersedia (unknown) — arsip resmi TOKI.</em></p>",
+    "choices": [
+      "<p>3528</p>",
+      "<p>3990</p>",
+      "<p>9945</p>",
+      "<p>9946</p>",
+      "<p>10648</p>"
+    ],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2023-q9",
+    "number": 9,
+    "type": "pilgan",
+    "stemHtml": "<p><strong>Soal 9</strong></p><p>Dalam sebuah program pembelajaran, akan diberikan 50 mata pelajaran yang diberi<br />nomor dari 1 sampai 50. Untuk setiap k, diketahui bahwa kelas untuk mata pelajaran<br />bernomor k hanya diadakan pada semua hari yang bernomor kelipatan k. Jika hari<br />dimulai dari nomor 1, hari dengan nomor berapakah yang merupakan hari ke-11 yang<br />hanya ada tepat satu kelas?</p><p><em>Status kunci jawaban: belum tersedia (unknown) — arsip resmi TOKI.</em></p>",
+    "choices": [
+      "<p>89</p>",
+      "<p>91</p>",
+      "<p>97</p>",
+      "<p>29</p>",
+      "<p>23</p>"
+    ],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2023-q10",
+    "number": 10,
+    "type": "pilgan",
+    "stemHtml": "<p><strong>Soal 10</strong></p><p>Andi menuliskan dua buah bilangan bulat positif yang berbeda di papan. Kemudian,<br />pada setiap langkah, ia menghapus bilangan yang lebih kecil dan menggantinya<br />dengan bilangan yang lebih besar, sedangkan bilangan yang lebih besar ia ganti<br />nilainya dengan dua kali nilai bilangan besar dikurangi nilai yang bilangan yang kecil<br />sebelum diganti (sebagai contoh, apabila di papan tertulis bilangan 1 dan 3, maka ia<br />akan mengganti 1 dengan 3 dan 3 dengan 5). Setelah beberapa kali langkah, ia<br />mendapatkan nilai 101 dan 104. Bilangan berapa saja yang pada mulanya Andi<br />tuliskan di papan?</p><p><em>Status kunci jawaban: belum tersedia (unknown) — arsip resmi TOKI.</em></p>",
+    "choices": [
+      "<p>1 dan 4</p>",
+      "<p>2 dan 5</p>",
+      "<p>3 dan 6</p>",
+      "<p>2 dan 6</p>",
+      "<p>3 dan 7</p>"
+    ],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2023-q11",
+    "number": 11,
+    "type": "pilgan",
+    "stemHtml": "<p><strong>Soal 11</strong></p><p>Terdapat 2001 bola berwarna merah, 2023 bola berwarna biru, dan 2045 berwarna<br />bola kuning. Kwak hanya suka warna merah dan biru; Kwek hanya suka warna biru<br />dan kuning; Kwok hanya suka warna merah dan kuning. Ada berapa banyak cara<br />pembagian bola-bola sedemikian sehingga Kwak, Kwek, dan Kwok masing-masing<br />mendapat tepat 2023 bola? Kwak, Kwek, dan Kwok hanya ingin menerima bola<br />dengan warna yang mereka sukai.</p><p><em>Status kunci jawaban: belum tersedia (unknown) — arsip resmi TOKI.</em></p>",
+    "choices": [
+      "<p>0</p>",
+      "<p>1</p>",
+      "<p>2002</p>",
+      "<p>2022</p>",
+      "<p>2023</p>"
+    ],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2023-q12",
+    "number": 12,
+    "type": "pilgan",
+    "stemHtml": "<p><strong>Soal 12</strong></p><p>Diketahui terdapat 9 rute bus yang berbeda dengan rincian:<br />• Sebanyak 3 rute bus melayani perjalanan pulang pergi antara kota A dan kota B<br />• Sebanyak 4 rute bus melayani perjalanan pulang pergi antara kota B dan kota C<br />• Sebanyak 2 rute bus melayani perjalanan pulang pergi antara kota A dan kota C<br />Pak Dengklek ingin pergi dari kota A menuju kota C kemudian pulang kembali ke A<br />dengan melalui kota B atau tidak. Untuk menghemat biaya, saat perjalanan pergi ia<br />tidak akan melalui kota yang sama lebih dari satu kali, begitu pun untuk perjalanan<br />pulang. Jika saat pulang kembali dari kota C ke kota A, ia tidak mau menggunakan<br />rute bus yang pernah dinaiki sebelumnya, maka berapa banyak cara pemilihan ruterute bus?</p><p><em>Status kunci jawaban: belum tersedia (unknown) — arsip resmi TOKI.</em></p>",
+    "choices": [
+      "<p>2</p>",
+      "<p>24</p>",
+      "<p>122</p>",
+      "<p>144</p>",
+      "<p>182</p>"
+    ],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2023-q13",
+    "number": 13,
+    "type": "pilgan",
+    "stemHtml": "<p><strong>Soal 13</strong></p><p>Di bidang datar, terdapat n garis lurus. Garis-garis ini dapat berpotongan dengan<br />garis lain, dan membagi bidang menjadi beberapa daerah. Secara informal, dua<br />buah titik berada di daerah yang sama jika dua titik tersebut dapat dihubungkan<br />tanpa melewati salah satu garis lurus yang diberikan.</p><p>Gambar di atas adalah contoh maksimum banyaknya daerah yang dapat dibentuk<br />dengan 3 garis lurus, yakni sebanyak 7 daerah. Berapa maksimum banyaknya daerah<br />yang dapat dibentuk dengan 100 garis lurus?</p><p><em>Status kunci jawaban: belum tersedia (unknown) — arsip resmi TOKI.</em></p>",
+    "choices": [
+      "<p>101</p>",
+      "<p>5050</p>",
+      "<p>5051</p>",
+      "<p>10100</p>",
+      "<p>10101</p>"
+    ],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2023-q14",
+    "number": 14,
+    "type": "pilgan",
+    "stemHtml": "<p><strong>Soal 14</strong></p><p>Bebek-bebek Pak Dengklek tinggal pada salah satu dari tujuh buah kandang yang<br />dinomori 0 sampai 6. Terdapat beberapa jalan setapak yang menghubungi sepasang<br />kandang. Untuk pergi dari satu kandang ke kandang lainnya, Pak Dengklek harus</p><p>menelusuri jalan setapak tersebut. Berikut adalah peta kandang-kandang dan jalan<br />setapak yang menghubungkan mereka:</p><p>Pak Dengklek sekarang berada di kandang bernomor 0, dan ia ingin menyiram<br />tanaman yang berada di tiap jalan setapak. Maka, Pak Dengklek ingin menelusuri<br />semua jalan setapak setidaknya sekali. Pak Dengklek dapat menelusuri sebuah jalan<br />setapak dalam satu menit. Berapa waktu minimum (dalam menit) yang dibutuhkan Pak<br />Dengklek untuk menelusuri semua jalan setapak setidaknya sekali?</p><p><em>Status kunci jawaban: belum tersedia (unknown) — arsip resmi TOKI.</em></p>",
+    "choices": [
+      "<p>12</p>",
+      "<p>13</p>",
+      "<p>14</p>",
+      "<p>15</p>",
+      "<p>16</p>"
+    ],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2023-q15",
+    "number": 15,
+    "type": "pilgan",
+    "stemHtml": "<p><strong>Soal 15</strong></p><p>Basuki sedang berada di lantai 7 akan menuju lantai 1 menggunakan lift. Lift bisa<br />bergerak baik ke arah bawah maupun ke arah atas. Jarak antar lantai adalah 3 m.<br />Ketika lift melewati lantai yang terdapat orang menunggu, maka lift akan mengambil<br />orang tersebut. Kemudian lift akan bergerak ke atas atau ke bawah mengikuti aturan<br />di bawah ini:<br />• Orang dengan tujuan terdekat dari posisi lift sekarang akan diprioritaskan.<br />• Jika ada lebih dari satu orang dengan jarak tujuan terdekat yang sama tetapi<br />arahnya berbeda, maka lift akan bergerak sesuai gerakan terakhir (sebagai<br />contoh, jika lift sebelumnya bergerak ke bawah, maka lift akan tetap bergerak<br />ke bawah).<br />Diketahui beberapa orang selain Basuki yang sedang menunggu lift.<br />• Orang di lantai 6 menginginkan ke lantai 7<br />• Orang di lantai 5 menginginkan ke lantai 1</p><p>• Orang di lantai 4 menginginkan ke lantai 7<br />• Orang di lantai 3 menginginkan ke lantai 4<br />• Orang di lantai 2 menginginkan ke lantai 4<br />Mula-mula lift kosong dan berada di lantai 7, berapa jarak (dalam meter) yang<br />ditempuh Basuki hingga sampai tujuan?</p><p><em>Status kunci jawaban: belum tersedia (unknown) — arsip resmi TOKI.</em></p>",
+    "choices": [
+      "<p>60</p>",
+      "<p>48</p>",
+      "<p>36</p>",
+      "<p>21</p>",
+      "<p>18</p>"
+    ],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2023-q16",
+    "number": 16,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 16</strong></p><p>Kwak ingin mewarnai bilangan bulat dari 1 sampai 2023 dengan warna merah atau<br />biru. Untuk sembarang dua bilangan bulat X dan Y di antara 1 sampai 2023, jika selisih<br />X dan Y tepat 4 atau 7, maka setidaknya satu dari X atau Y berwarna merah. Kwak<br />menginginkan agar banyaknya bilangan bulat yang berwarna merah seminimal<br />mungkin. Berapa banyaknya bilangan yang berwarna merah?<br />Jawaban: ……………. {tuliskan jawaban dalam bentuk ANGKA saja}</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2023-q17",
+    "number": 17,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 17</strong></p><p>Diketahui sebuah segitiga lancip dengan panjang ketiga sisinya masing-masing 22,<br />25, dan X. Segitiga lancip didefinisikan sebagai sebuah segitiga yang setiap sudutnya<br />bernilai lebih dari 0 derajat dan kurang dari 90 derajat. Jika X merupakan bilangan<br />bulat, tentukan jumlah dari nilai X minimum dan nilai X maksimum yang mungkin!<br />Jawaban: ……………. {tuliskan jawaban dalam bentuk ANGKA saja}</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2023-q18",
+    "number": 18,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 18</strong></p><p>Kwak sedang melakukan sebuah permainan dengan Kwik. Sebelum permainan<br />dimulai, Kwak memberikan Kwik selembar kertas yang berisi sebuah bilangan favorit<br />Kwak.<br />Kwak : Aku sedang memikirkan dua bilangan yang berbeda. Apakah kamu bisa<br />menebak?<br />Kwik : Hmm, apakah ada petunjuk?<br />Kwak : Kedua bilangan lebih dari 0 dan kurang dari 14.<br />Kwik : Apakah ada petunjuk lagi?<br />Kwak : Hmm… selisih dari perkalian dua bilangan ini dengan bilangan favoritku yang<br />tertulis di kertas habis dibagi 16.<br />Kwik : Ah, saya sangat yakin kalau saya sudah menemukan dua bilangan tersebut.<br />Dari percakapan di atas, jika Kwak dan Kwik tidak berbohong dan berpikir secara logis,<br />berapakah jumlah dari dua bilangan yang dipikirkan Kwak?<br />Jawaban: ……………. {tuliskan jawaban dalam bentuk ANGKA saja}</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2023-q19",
+    "number": 19,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 19</strong></p><p>Pak Dengklek mempunyai 5 bebek. Pak Dengklek ingin memberikan 2 mainan kepada<br />masing-masing bebeknya. Pak Dengklek berada di mesin capit yang tertutup. Setiap<br />kali bermain, Pak Dengklek harus membayar Rp 10.000 dan dijamin mendapat 1<br />mainan secara acak. Mesin capit menyediakan 16 boneka, 4 bola, 7 mobil-mobilan,<br />dan 2 puzzle. Agar bebek-bebeknya tidak iri, Pak Dengklek ingin memastikan semua<br />bebeknya mendapatkan kombinasi jenis mainan yang sama. Berapa uang minimal<br />yang perlu dipersiapkan agar dijamin mendapat mainan yang diinginkan?</p><p>Jika jumlah kandang tidak terbatas, ada berapa banyak cara yang bisa dilakukan oleh<br />Pak Dengklek untuk menyusun kandang-kandang tersebut ?<br />Jawaban: ……………. {tuliskan jawaban dalam bentuk ANGKA saja tanpa tanda<br />baca dan tanpa simbol rupiah}</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2023-q20",
+    "number": 20,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 20</strong></p><p>Sebuah situs undian gratis berniat mengundi sebuah string berisi huruf dengan<br />panjang 3. Mereka membuka slot tak terbatas untuk menebaknya. Tebakan benar<br />akan mendapat hadiah 10 miliar. Pak Dengklek mengajak 17.576 bebeknya untuk ikut<br />menebak dari AAA hingga ZZZ urut secara leksikografis (bebek ke-1 menebak AAA,<br />bebek ke-2 menebak AAB, bebek ke-17.576 menebak ZZZ) agar dipastikan<br />memenangkan hadiah. Suatu tebakan akan mendapat hadiah sampingan sebesar 1<br />juta, jika antara tebakan dengan string “OSN” hanya beda 1 huruf atau ada 2 huruf<br />yang tertukar. Berapa total uang yang didapatkan Pak Dengklek dari tebakan bebekbebeknya?<br />Jawaban: ……………. {tuliskan jawaban dalam bentuk ANGKA saja tanpa tanda<br />baca dan tanpa simbol rupiah}</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2023-q21",
+    "number": 21,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 21</strong></p><p>Terdapat 60 petak yang dinomori dari 1 sampai 60. Petak-petak tersebut tersusun<br />secara melingkar sehingga untuk setiap i (1 ≤ i ≤ 59), petak i terletak di sebelah kiri<br />petak i + 1 dan petak 60 terletak di sebelah kiri petak 1. Tiga bebek Pak Dengklek yang<br />bernama Kwak, Kwik, dan Kwek akan bermain pada petak-petak tersebut. Awalnya,<br />mereka bertiga berada di petak 1. Dalam setiap detik, hal-hal berikut akan terjadi<br />secara bersamaan:<br />• Kwak melompat ke petak yang berada sejauh tepat 7 petak di kanannya.<br />• Kwik melompat ke petak yang berada sejauh tepat 43 petak di kanannya.<br />• Kwek melompat ke petak yang berada sejauh tepat 23 petak di kanannya.<br />Permainan dianggap selesai ketika ketiga bebek berada pada petak yang sama di saat<br />yang sama setelah mulai bergerak. Petak nomor berapakah ketiga bebek akan berada<br />saat permainan selesai?<br />Jawaban: ……………. {tuliskan jawaban dalam bentuk ANGKA saja}</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2023-q22",
+    "number": 22,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 22</strong></p><p>Pemerintah Kabupaten Algoria berniat untuk menghubungkan keenam kecamatannya<br />dengan jaringan Internet super cepat untuk meningkatkan perekonomian rakyatnya.<br />Jaringan tersebut akan dibangun dengan membuat kabel yang menghubungkan antar<br />kecamatan, sedemikian rupa sehingga antar setiap pasang kecamatan harus ada jalur<br />melalui kabel-kabel yang menghubungkan keduanya (baik secara langsung maupun<br />melalui kecamatan-kecamatan lain). Lebih lanjut, setiap kabel yang menghubungkan<br />dua buah kecamatan harus dibangun melalui jalan yang menghubungkan dua buah<br />kecamatan tersebut. Terdapat 9 jalan yang menghubungkan 6 kecamatan tersebut,<br />sebagaimana terlihat pada gambar di bawah ini.</p><p>Keenam kecamatan ditandai dengan nomor 0 sampai 5, sedangkan angka pada setiap<br />sisi jalan menunjukkan biaya yang diperlukan untuk memasang kabel pada sisi jalan<br />tersebut. Pak Dengklek yang ditugaskan untuk merencanakan pembangunan jaringan<br />Internet tersebut, telah menghitung bahwa biaya terkecil untuk menghubungkan<br />semua kecamatan adalah 12, sebagaimana ditunjukkan pada gambar di bawah ini.</p><p>Namun, ketika Pak Dengklek ingin mengusulkan rencana pembangunan jalan<br />sebagaimana terlihat pada gambar di atas, oleh atasannya rencana tersebut ditolak.<br />Lebih lanjut, sang atasan meminta pak Dengklek mencari berapakah biaya terkecil<br />kedua setelah nilai biaya terkecil (12) yang diusulkan Pak Dengklek tadi?<br />Jawaban: ……………. {tuliskan jawaban dalam bentuk ANGKA saja}</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2023-q23",
+    "number": 23,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 23</strong></p><p>Misal K adalah nilai terbesar sedemikian sehingga (2023!)2023! habis dibagi 42K. Berapa<br />banyaknya digit 0 berurutan di akhir K?<br />Jawaban: ……………. {tuliskan jawaban dalam bentuk ANGKA saja}</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2023-q24",
+    "number": 24,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 24</strong></p><p>Pada suatu hari terjadi percakapan antara Kwak dan Kwik menggunakan bahasa<br />bebek:<br />• “Wak wiik woak” kata Kwak, yang artinya “hari ini belajar Matematika”.<br />• “Wak wan waik week wiik waok” kata Kwik, yang artinya “kemarin juga belajar<br />Matematika dan Informatika”.<br />• “Waik nwek wiik waok” kata Kwak meralat pernyataan Kwik, yang artinya<br />“kemarin hanya belajar Informatika”.</p><p>•</p><p>Kwok kemudian bertanya “Wak nwek wiik wook?” yang artinya “besok hanya<br />belajar Matematika?”.<br />Jika Kwik akan menjawab bahwa “besok juga belajar Informatika”, apa yang akan<br />diucapkan oleh Kwik?<br />Jawaban: ……………. {tuliskan jawaban dalam bentuk HURUF KECIL saja<br />dengan setiap kata dipisahkan satu spasi saja}</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2023-q25",
+    "number": 25,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 25</strong></p><p>Pak Dengklek memiliki 13 buah benda pusaka yang dilabeli A, B, C, D, E, F, G, H, I,<br />J, K, L, dan M dalam sebuah tanah yang masing-masing memiliki hubungan sebagai<br />berikut:</p><p>Dari gambar di atas diketahui bahwa benda pusaka B, C, dan D memiliki kekuatan<br />yang diturunkan dari benda pusaka A, benda pusaka E, F, dan G memiliki kekuatan<br />yang diturunkan dari benda pusaka B, dst. Kemudian Pak Dengklek mendefinisikan<br />sebuah fungsi kiri(X), tengah(X) dan kanan(X) suatu benda pusaka X yang<br />didefinisikan sebagai benda pusaka yang posisinya sebagai turunan benda pusaka X<br />sebelah kiri, tengah, dan kanan. Sebagai contoh kiri(B)=E, tengah(B)=F, kanan(B)=G,<br />tentunya benda pusaka yang tidak memiliki turunan, nilai fungsi kiri, tengah, dan<br />kananya akan bernilai kosong. Selanjutnya Pak Dengklek mendefinisikan sebuah cara<br />untuk mencari benda pusaka yang dia miliki yaitu dengan cara membuat fungsi cari<br />sebagai berikut:</p><p>Setiap kali menemukan benda pusaka, Pak Dengklek akan meletakkannya dalam<br />sebuah boks kosong pada posisi paling atas. Jika Pak Dengklek memulai pencarian<br />dengan benda pusaka A yaitu cari(A) sampai semua benda pusaka ditemukan,<br />tuliskan urutan benda pusaka dalam boks mulai dari posisi paling atas sampai posisi<br />paling bawah.<br />Jawaban: ……………. {tuliskan jawaban dalam bentuk HURUF KAPITAL saja<br />tanpa spasi }</p><p>Bagian B : Algoritmika</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2023-q26",
+    "number": 26,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 26</strong></p><p>Perhatikan program di bawah ini<br />int main() {<br />int a, b, c, d, x;<br />cin &gt;&gt;a&gt;&gt;b&gt;&gt;c&gt;&gt;d;<br />a = a + a;<br />b = a + b;<br />c = a + b + c;<br />d = a + b + c + d;<br />x = a + b + c + d;<br />cout &lt;&lt; x;<br />return 0;<br />}</p><p>Jika program tersebut dijalankan dengan masukan 1 2 3 5 berapakah nilai x yang<br />akan dicetak?<br />Jawaban: ……………. {tuliskan jawaban dalam bentuk ANGKA saja}</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2023-q27",
+    "number": 27,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 27</strong></p><p>Perhatikan potongan program berikut!<br />if (a &gt; b){<br />if (a &gt; c) {<br />if (d &gt; a){<br />x = d * d;<br />} else {<br />x = a * a;<br />}<br />} else {<br />if (d &gt; c) {<br />x = d * d;<br />} else {<br />x = c * c;<br />}<br />}<br />} else {<br />if (b &gt; c) {<br />if (d &gt; b) {<br />x = d * d;<br />} else {<br />x = b * b;<br />}<br />} else {<br />if (d &gt; c){<br />x = d * d;<br />} else {<br />x = c * c;<br />}<br />}<br />}</p><p>Jika nilai a=12, b=23, c=45, dan d=78, berapakah nilai dari x setelah potongan<br />program tersebut dijalankan?<br />Jawaban: ……………. {tuliskan jawaban dalam bentuk ANGKA saja}</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2023-q28",
+    "number": 28,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 28</strong></p><p>Perhatikan potongan program berikut:<br />for (int i = 0; i &lt; m; i++){<br />if (i % 2 == 0)<br />for (int j = 0; j &lt; i; j++)<br />cout &lt;&lt; ”*”;<br />else<br />for (int j = 0; j &lt; n; j++)<br />cout &lt;&lt; ”*”;<br />}</p><p>Berapa banyak karakter bintang (*) akan tercetak jika diberikan nilai m = 30 dan n =<br />10?<br />Jawaban: ……………. {tuliskan jawaban dalam bentuk ANGKA saja}</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2023-q29",
+    "number": 29,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 29</strong></p><p>Perhatikan potongan program berikut!<br />int x = 0;<br />int y = 0;<br />while(x * 7 &lt; 986 &amp;&amp; y * 4 &lt;= 876 &amp;&amp; x - y &gt; -67) {<br />x += 2;<br />y += 3;<br />}</p><p>Berapa nilai akhir dari y setelah potongan program di atas dijalankan?<br />Jawaban: ……………. {tuliskan jawaban dalam bentuk ANGKA saja}</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2023-q30",
+    "number": 30,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 30</strong></p><p>Perhatikan potongan program berikut!<br />int a[10] = {7, 4, 5, 0, 2, 3, 8, 1, 9, 6};<br />int sebelum = 0;<br />for(int i = 0; i &lt; 10; i++) {<br />sebelum += a[i];<br />}<br />a[a[a[a[a[a[a[7]]]]]]] = a[a[a[a[a[a[a[6]]]]]]];<br />int setelah = 0;<br />for(int i = 0; i &lt; 10; i++) {<br />setelah += a[i];<br />}<br />int ans = setelah - sebelum;</p><p>Berapa nilai ans setelah potongan program di atas dijalankan?<br />Jawaban: ……………. {tuliskan jawaban dalam bentuk ANGKA saja}</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2023-q31",
+    "number": 31,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 31</strong></p><p>Perhatikan potongan program berikut!<br />int a = 0, b=0, c=0, d=0;<br />int ans = 0;<br />void kebersamaan(int x) {<br />ans += a;<br />a = b;<br />b = c;<br />c = d;<br />d = x;<br />}</p><p>int main() {<br />a += 4;<br />b += 3;<br />c += 7;<br />d += 2;<br />kebersamaan(5);<br />kebersamaan(2);<br />a += 2;<br />c += 3;<br />kebersamaan(3);<br />d += 4;<br />c += 4;<br />kebersamaan(0);<br />a += 5;<br />b += 6;<br />kebersamaan(1);<br />c += 9;<br />a += 7;<br />c += 2;<br />}</p><p>Berapa nilai akhir ans setelah potongan program di atas dijalankan?<br />Jawaban: ……………. {tuliskan jawaban dalam bentuk ANGKA saja}</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2023-q32",
+    "number": 32,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 32</strong></p><p>Perhatikan fungsi-fungsi berikut!<br />int a, b, c, d;<br />int kiri() {<br />d--;<br />return c - a / b;<br />}<br />int kanan() {<br />d--;<br />return a + b - c;<br />}<br />void atas() {<br />c = c / 3;<br />a -= 5;<br />}<br />int bawah(int x, int y, int z) {<br />a = x;<br />b = y;<br />c = z;<br />d = 0;<br />while (kiri() &gt; kanan()) {<br />d = a + b + c + d;<br />atas();<br />b = b + 3;<br />}<br />d += b * c;<br />d += x / y;<br />return d - 2 * a;<br />}</p><p>Berapa nilai yang dikembalikan dari pemanggilan bawah(42, 17, 265)?<br />Jawaban: ……………. {tuliskan jawaban dalam bentuk ANGKA saja}</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2023-q33",
+    "number": 33,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 33</strong></p><p>Perhatikan fungsi berikut!<br />int bersih(int x, int y) {<br />return x + y;<br />}<br />int hijau(int x, int y) {<br />return x - y;<br />}<br />int berhiber(int x, int y) {<br />if(y == 0) {<br />return 0;<br />} else {<br />return bersih(x, y) + hijau(x, y) + berhiber(x - 1, y 1);<br />}<br />}</p><p>Berapa nilai yang dikembalikan dari pemanggilan berhiber(20, 15)?<br />Jawaban: ……………. {tuliskan jawaban dalam bentuk ANGKA saja}</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2023-q34",
+    "number": 34,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 34</strong></p><p>Diketahui dua buah fungsi merah() dan putih() sebagai berikut:<br />int info(int x) {<br />if(x == 0) {<br />return 1;<br />} else {<br />return info(x - 1) + format(x - 1);<br />}<br />}<br />int format(int x) {<br />if(x == 0) {<br />return 1;<br />} else {<br />return info(x - 1) + matika(x - 1);<br />}<br />}<br />int matika(int x) {<br />if(x == 0) {<br />return 1;<br />} else {<br />return format(x - 1) + matika(x - 1);<br />}<br />}</p><p>Berapa nilai yang dikembalikan dari pemanggilan info(9)?<br />Jawaban: ……………. {tuliskan jawaban dalam bentuk ANGKA saja}</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2023-q35",
+    "number": 35,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 35</strong></p><p>Didefinisikan fungsi-fungsi sebagai berikut:<br />int hijau(int x, int y) {<br />if (x &lt; y) {<br />x = x + y;<br />y = x - y;<br />x = x - y;<br />}<br />if (y == 0) {<br />return x;<br />}<br />return hijau(x - y, y);<br />}<br />int merah(int q, int w, int e, int r) {<br />if (q &lt; w) {<br />return 0;<br />}<br />return hijau(q, e) + merah(q - r, w, e, r);<br />}<br />int biru(int n) {<br />int ans = 0;<br />ans += merah(n, 1, n, 1);<br />ans -= merah(2 * n, 2, n, 2);<br />return ans * 3;<br />}</p><p>Berapa nilai yang dikembalikan dari pemanggilan biru(69)!<br />Jawaban: ……………. {tuliskan jawaban dalam bentuk ANGKA saja}<br />-- Akhir dari Soal --</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  }
+]

@@ -239,6 +239,10 @@ export function AdminDashboard() {
                   {cls.roster.length === 0 ? (
                     <p className="admin-empty">{t("admin.class.empty")}</p>
                   ) : (
+                    <>
+                    <p className="admin-table-scroll-hint" aria-hidden="true">
+                      {locale === "id" ? "Geser ke samping untuk melihat seluruh kolom →" : "Scroll sideways to view all columns →"}
+                    </p>
                     <div className="admin-table-wrap">
                       <table className="admin-table">
                         <caption>{t("admin.class.roster")}</caption>
@@ -284,6 +288,7 @@ export function AdminDashboard() {
                         </tbody>
                       </table>
                     </div>
+                    </>
                   )}
                 </details>
               ))}

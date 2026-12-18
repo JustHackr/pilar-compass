@@ -68,6 +68,7 @@ export type ActivityEvent = {
 
 export type TkaPublicMe = {
   email: string;
+  role?: "admin" | "student";
   profile: TkaProfile | null;
   today: {
     lessonsCompleted: number;

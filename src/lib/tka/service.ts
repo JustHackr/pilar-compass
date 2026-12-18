@@ -1,15 +1,22 @@
 import { randomUUID } from "node:crypto";
-import { questionById, questionsForSubject } from "@/data/tka/bank";
+import { questionById, questionsForSubject, skillById } from "@/data/tka/bank";
 import { tryoutById } from "@/data/tka/tryouts";
 import { paperById } from "@/data/osn/bank";
 import { loadOsnQuestions } from "@/lib/osn/loadQuestions";
 import { scoreOsnPaper } from "@/lib/osn/scoring";
 import { isPilihanId } from "@/data/tka/catalog";
 import type { OsnQuestion } from "@/data/osn/types";
-import { isAdminEmail, matchSpiClass } from "@/data/spi-classes";
+import { matchSpiClass } from "@/data/spi-classes";
 import { isDemoSeedEmail, isHiddenLeaderboardName } from "./demo";
 import { isTkaTrack, normalizeKelas, type TkaTrack } from "./grade";
-import { gradeItem, monthlyActivityScore, type LessonCheck } from "./scoring";
+import {
+  gradeItem,
+  monthlyActivityScore,
+  xpForOutcome,
+  XP_LESSON_BONUS,
+  type ItemOutcome,
+  type LessonCheck,
+} from "./scoring";
 import { applyQualifyingActivity } from "./streak";
 import { mutateStore, readStore } from "./store";
 import {
@@ -22,6 +29,10 @@ import {
 import { pushEvent } from "./admin";
 import { normalizeAvatarDataUrl } from "./avatar";
 import { wibDateStr } from "./wib";
+
+export const MAX_DISPLAY_NAME_LENGTH = 60;
+const VALID_OUTCOMES = new Set<ItemOutcome>(["first_try", "redemption", "revealed"]);
+const MAX_ITEMS_PER_LESSON = 15;
 
 export function emailKey(email: string): string {
   return email.toLowerCase().trim();
@@ -64,20 +75,22 @@ export async function getProfile(email: string): Promise<TkaProfile | null> {
   return db.profiles[emailKey(email)] ?? null;
 }
 
-export async function publicMe(email: string) {
+export async function publicMe(email: string, role: "admin" | "student" = "student"): Promise<TkaPublicMe> {
+  const key = emailKey(email);
   const db = await readStore();
-  const profile = db.profiles[email] ?? null;
+  const profile = db.profiles[key] ?? null;
   const today = wibDateStr();
-  const todayRow = db.daily.find((d) => d.email === email && d.date === today);
+  const todayRow = db.daily.find((d) => d.email === key && d.date === today);
   const monthPrefix = today.slice(0, 7);
   const monthXp = db.daily
-    .filter((d) => d.email === email && d.date.startsWith(monthPrefix))
+    .filter((d) => d.email === key && d.date.startsWith(monthPrefix))
     .reduce((s, d) => s + d.xpEarned, 0);
   const monthScore = db.daily
-    .filter((d) => d.email === email && d.date.startsWith(monthPrefix))
+    .filter((d) => d.email === key && d.date.startsWith(monthPrefix))
     .reduce((s, d) => s + monthlyActivityScore(d), 0);
   return {
-    email,
+    email: key,
+    role,
     profile,
     today: {
       lessonsCompleted: todayRow?.lessonsCompleted ?? 0,
@@ -87,69 +100,38 @@ export async function publicMe(email: string) {
     },
     monthXp,
     monthScore,
-    mastery: Object.values(db.mastery).filter((m) => m.email === email),
+    mastery: Object.values(db.mastery).filter((m) => m.email === key),
   };
 }
 
+/**
+ * Security (S2 & S3): restoreStudentSnapshot ONLY restores validated onboarding profile fields
+ * when the server has no onboarded profile for the user yet.
+ * Client-supplied XP, streaks, daily counts, and skill mastery are NEVER accepted.
+ */
 export async function restoreStudentSnapshot(
   email: string,
   snapshot: TkaPublicMe,
-): Promise<void> {
+): Promise<{ ok: boolean; error?: string }> {
   const key = emailKey(email);
-  if (emailKey(snapshot.email) !== key) return;
+  if (emailKey(snapshot.email) !== key) return { ok: false, error: "email" };
   const profile = snapshot.profile;
-  if (!profile?.onboardingCompletedAt) return;
+  if (!profile?.onboardingCompletedAt) return { ok: false, error: "onboarding" };
 
-  await mutateStore((db) => {
-    const current = db.profiles[key];
-    const laterDate = (a: string | null | undefined, b: string | null | undefined) =>
-      (a ?? "") >= (b ?? "") ? (a ?? null) : (b ?? null);
-    db.profiles[key] = {
-      ...profile,
-      email: key,
-      streakCount: Math.max(current?.streakCount ?? 0, profile.streakCount),
-      streakLastDate: laterDate(current?.streakLastDate, profile.streakLastDate),
-      onboardingCompletedAt:
-        current?.onboardingCompletedAt ?? profile.onboardingCompletedAt,
-    };
-    for (const m of snapshot.mastery) {
-      if (emailKey(m.email) !== key) continue;
-      const id = masteryKey(key, m.skillId);
-      const prev = db.mastery[id];
-      if (
-        !prev ||
-        prev.updatedAt <= m.updatedAt ||
-        (m.status === "mastered" && prev.status !== "mastered")
-      ) {
-        db.mastery[id] = { ...m, email: key };
-      }
-    }
-    const today = wibDateStr();
-    const cachedToday = snapshot.today;
-    if (
-      cachedToday.lessonsCompleted ||
-      cachedToday.tryoutsSubmitted ||
-      cachedToday.xpEarned ||
-      cachedToday.streakCounted
-    ) {
-      const row = db.daily.find((d) => d.email === key && d.date === today);
-      if (!row) {
-        db.daily.push({
-          email: key,
-          date: today,
-          lessonsCompleted: cachedToday.lessonsCompleted,
-          tryoutsSubmitted: cachedToday.tryoutsSubmitted,
-          xpEarned: cachedToday.xpEarned,
-          streakCounted: cachedToday.streakCounted,
-        });
-      } else {
-        row.lessonsCompleted = Math.max(row.lessonsCompleted, cachedToday.lessonsCompleted);
-        row.tryoutsSubmitted = Math.max(row.tryoutsSubmitted, cachedToday.tryoutsSubmitted);
-        row.xpEarned = Math.max(row.xpEarned, cachedToday.xpEarned);
-        row.streakCounted = row.streakCounted || cachedToday.streakCounted;
-      }
-    }
+  const existing = await getProfile(key);
+  if (existing?.onboardingCompletedAt) {
+    return { ok: true };
+  }
+
+  const saved = await saveOnboarding(key, {
+    displayName: typeof profile.displayName === "string" ? profile.displayName : "",
+    age: Number(profile.age),
+    tkaTrack: typeof profile.tkaTrack === "string" ? profile.tkaTrack : "",
+    kelas: typeof profile.kelas === "string" ? profile.kelas : "",
+    pilihanIds: Array.isArray(profile.pilihanIds) ? profile.pilihanIds : [],
+    ...(profile.avatarDataUrl !== undefined ? { avatarDataUrl: profile.avatarDataUrl ?? null } : {}),
   });
+  return saved.ok ? { ok: true } : { ok: false, error: saved.error };
 }
 
 export async function saveOnboarding(
@@ -163,8 +145,11 @@ export async function saveOnboarding(
     avatarDataUrl?: string | null;
   },
 ): Promise<{ ok: true; profile: TkaProfile } | { ok: false; error: string }> {
+  const key = emailKey(email);
   const name = input.displayName.trim();
-  if (name.length < 2) return { ok: false, error: "name" };
+  if (name.length < 2 || name.length > MAX_DISPLAY_NAME_LENGTH) {
+    return { ok: false, error: "name" };
+  }
   if (!Number.isInteger(input.age) || input.age < 8 || input.age > 22) {
     return { ok: false, error: "age" };
   }
@@ -186,9 +171,9 @@ export async function saveOnboarding(
   }
 
   const profile = await mutateStore((db) => {
-    const existing = db.profiles[email];
+    const existing = db.profiles[key];
     const next: TkaProfile = {
-      email,
+      email: key,
       displayName: name,
       age: input.age,
       tkaTrack: input.tkaTrack as TkaTrack,
@@ -196,13 +181,13 @@ export async function saveOnboarding(
       pilihanIds: input.tkaTrack === "12" ? pilihan : [],
       avatarDataUrl:
         avatarDataUrl !== undefined ? avatarDataUrl : (existing?.avatarDataUrl ?? null),
-      onboardingCompletedAt: new Date().toISOString(),
+      onboardingCompletedAt: existing?.onboardingCompletedAt ?? new Date().toISOString(),
       streakCount: existing?.streakCount ?? 0,
       streakLastDate: existing?.streakLastDate ?? null,
     };
-    db.profiles[email] = next;
+    db.profiles[key] = next;
     pushEvent(db, {
-      email,
+      email: key,
       type: "onboarding",
       detail: `${name} · ${kelas} · track ${next.tkaTrack}`,
       meta: { kelas, track: next.tkaTrack, age: input.age },
@@ -212,8 +197,8 @@ export async function saveOnboarding(
   return { ok: true, profile };
 }
 
-export async function ensureAdminProfile(email: string): Promise<void> {
-  if (!isAdminEmail(email)) return;
+export async function ensureAdminProfile(email: string, isAdmin: boolean): Promise<void> {
+  if (!isAdmin) return;
   const key = emailKey(email);
   const existing = await getProfile(key);
   if (existing?.onboardingCompletedAt) return;
@@ -234,26 +219,48 @@ export async function ensureAdminProfile(email: string): Promise<void> {
   });
 }
 
+/**
+ * Security (S2): XP and mastery are computed strictly server-side from validated question IDs
+ * belonging to the requested skill's question pool. Client-supplied XP and snapshots are ignored.
+ */
 export async function completeLesson(input: {
   email: string;
   skillId: string;
-  xp: number;
-  outcomes: Record<string, import("./scoring").ItemOutcome>;
+  xp?: number;
+  outcomes: Record<string, ItemOutcome>;
   snapshot?: TkaPublicMe | null;
 }) {
   const email = emailKey(input.email);
+  const skill = skillById(input.skillId);
+  if (!skill) return { ok: false as const, error: "skill" };
+
+  const validQuestionIds = new Set(
+    questionsForSubject(skill.subjectId, skill.track ?? "12").map((q) => q.id),
+  );
+
+  const sanitizedOutcomes: Record<string, ItemOutcome> = {};
+  for (const [qid, outcome] of Object.entries(input.outcomes ?? {})) {
+    if (!validQuestionIds.has(qid)) continue;
+    if (!VALID_OUTCOMES.has(outcome)) continue;
+    sanitizedOutcomes[qid] = outcome;
+    if (Object.keys(sanitizedOutcomes).length >= MAX_ITEMS_PER_LESSON) break;
+  }
+
+  const outcomeValues = Object.values(sanitizedOutcomes);
+  if (outcomeValues.length === 0) {
+    return { ok: false as const, error: "outcomes" };
+  }
+
+  const serverXp =
+    outcomeValues.reduce((sum, outcome) => sum + xpForOutcome(outcome), 0) +
+    XP_LESSON_BONUS;
+  const firstTries = outcomeValues.filter((o) => o === "first_try").length;
+  const status = firstTries / outcomeValues.length >= 0.8 ? "mastered" : "learning";
+
   const today = wibDateStr();
   return mutateStore((db) => {
-    let profile = db.profiles[email];
-    const snap = input.snapshot;
-    if (!profile?.onboardingCompletedAt && snap?.profile?.onboardingCompletedAt) {
-      if (emailKey(snap.email) === email) {
-        profile = { ...snap.profile, email };
-        db.profiles[email] = profile;
-      }
-    }
+    const profile = db.profiles[email];
     if (!profile?.onboardingCompletedAt) return { ok: false as const, error: "onboarding" };
-    const xp = Math.max(0, Math.min(500, Math.floor(input.xp)));
     const streak = applyQualifyingActivity(
       { streakCount: profile.streakCount, streakLastDate: profile.streakLastDate },
       today,
@@ -262,33 +269,30 @@ export async function completeLesson(input: {
     profile.streakLastDate = streak.streakLastDate;
     bumpDaily(db.daily, email, today, {
       lessonsCompleted: 1,
-      xpEarned: xp,
+      xpEarned: serverXp,
       streakCounted: true,
     });
     db.lessons.push({
       id: randomUUID(),
       email,
-      skillId: input.skillId,
+      skillId: skill.id,
       finishedAt: new Date().toISOString(),
-      xp,
-      outcomes: input.outcomes,
+      xp: serverXp,
+      outcomes: sanitizedOutcomes,
     });
-    const firstTries = Object.values(input.outcomes).filter((o) => o === "first_try").length;
-    const total = Object.keys(input.outcomes).length;
-    const status = total > 0 && firstTries / total >= 0.8 ? "mastered" : "learning";
-    db.mastery[masteryKey(email, input.skillId)] = {
+    db.mastery[masteryKey(email, skill.id)] = {
       email,
-      skillId: input.skillId,
+      skillId: skill.id,
       status,
       updatedAt: new Date().toISOString(),
     };
     pushEvent(db, {
       email,
       type: "lesson_complete",
-      detail: `${input.skillId} · ${xp} XP · ${status}`,
-      meta: { skillId: input.skillId, xp, status },
+      detail: `${skill.id} · ${serverXp} XP · ${status}`,
+      meta: { skillId: skill.id, xp: serverXp, status },
     });
-    return { ok: true as const, streakCount: profile.streakCount, xp };
+    return { ok: true as const, streakCount: profile.streakCount, xp: serverXp, status };
   });
 }
 
@@ -298,6 +302,7 @@ export async function submitTryout(input: {
   durationSeconds: number;
   answers: Record<string, LessonCheck>;
 }) {
+  const email = emailKey(input.email);
   const pack = tryoutById(input.packId);
   if (!pack || pack.comingSoon) return { ok: false as const, error: "pack" };
   const questions = pack.questionIds
@@ -319,7 +324,7 @@ export async function submitTryout(input: {
   const today = wibDateStr();
 
   return mutateStore((db) => {
-    const profile = db.profiles[input.email];
+    const profile = db.profiles[email];
     if (!profile?.onboardingCompletedAt) return { ok: false as const, error: "onboarding" };
     const streak = applyQualifyingActivity(
       { streakCount: profile.streakCount, streakLastDate: profile.streakLastDate },
@@ -327,13 +332,13 @@ export async function submitTryout(input: {
     );
     profile.streakCount = streak.streakCount;
     profile.streakLastDate = streak.streakLastDate;
-    bumpDaily(db.daily, input.email, today, {
+    bumpDaily(db.daily, email, today, {
       tryoutsSubmitted: 1,
       streakCounted: true,
     });
     const attempt = {
       id: randomUUID(),
-      email: input.email,
+      email,
       packId: input.packId,
       submittedAt: new Date().toISOString(),
       scorePercent,
@@ -343,7 +348,7 @@ export async function submitTryout(input: {
     };
     db.tryouts.push(attempt);
     pushEvent(db, {
-      email: input.email,
+      email,
       type: "tryout_submit",
       detail: `${input.packId} · ${scorePercent}% (${correct}/${total})`,
       meta: { packId: input.packId, scorePercent, correct, total },
@@ -359,6 +364,7 @@ export async function submitOsnPaper(input: {
   answers: Record<string, number>;
   questions?: OsnQuestion[];
 }) {
+  const email = emailKey(input.email);
   const paper = paperById(input.paperId);
   if (!paper) return { ok: false as const, error: "paper" };
   const questions = input.questions?.length ? input.questions : loadOsnQuestions(paper.id);
@@ -367,7 +373,7 @@ export async function submitOsnPaper(input: {
   const today = wibDateStr();
 
   return mutateStore((db) => {
-    const profile = db.profiles[input.email];
+    const profile = db.profiles[email];
     if (!profile?.onboardingCompletedAt) return { ok: false as const, error: "onboarding" };
     const streak = applyQualifyingActivity(
       { streakCount: profile.streakCount, streakLastDate: profile.streakLastDate },
@@ -375,13 +381,13 @@ export async function submitOsnPaper(input: {
     );
     profile.streakCount = streak.streakCount;
     profile.streakLastDate = streak.streakLastDate;
-    bumpDaily(db.daily, input.email, today, {
+    bumpDaily(db.daily, email, today, {
       tryoutsSubmitted: 1,
       streakCounted: true,
     });
     const attempt = {
       id: randomUUID(),
-      email: input.email,
+      email,
       packId: `osn:${paper.id}`,
       submittedAt: new Date().toISOString(),
       scorePercent: scored.scorePercent,
@@ -391,7 +397,7 @@ export async function submitOsnPaper(input: {
     };
     db.tryouts.push(attempt);
     pushEvent(db, {
-      email: input.email,
+      email,
       type: "osn_paper",
       detail: `${paper.title.slice(0, 160)} · ${scored.scorePercent}% (${scored.correct}/${scored.total})`,
       meta: { paperId: paper.id, scorePercent: scored.scorePercent, correct: scored.correct, total: scored.total },

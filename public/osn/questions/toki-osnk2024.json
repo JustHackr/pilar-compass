@@ -1,0 +1,438 @@
+[
+  {
+    "id": "toki-osnk2024-q1",
+    "number": 1,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 1</strong></p><p>Mencari OSN<br />Pak Dengklek bermain sebuah puzzle klasik di mana ia harus menemukan 3 petak garis lurus berurutan<br />yang memuat tulisan “OSN”. Ketiga petak ini bisa berurutan secara horizontal, vertikal, maupun<br />diagonal; serta boleh dibaca ke 8 arah: atas, bawah, kiri, kanan, kanan-atas, kanan-bawah, kiri-atas,<br />maupun kiri-bawah.</p><p>1</p><p>2</p><p>3</p><p>4</p><p>5</p><p>6</p><p>7</p><p>8</p><p>9</p><p>10 11 12 13 14 15 16 17 18 19 20</p><p>O N O O N O N O N O O O N O O O N O O O<br />O N N O N N O N O N N O N O O N O O O O<br />O N O N O O N N O N O N N O O N O O N O<br />O N O S O O O S O O N N S N O O S O N O<br />O N O N O O O N N N O O N N N O O N N O<br />N N O O N N N O N O N N N O N O O O N N<br />N O N S N N O S O O N O S O N N S N N N<br />O N N O O O N O O N O O N N N O O O N O<br />O N O N N N O O N O N O O N O O N O N N<br />O N O O O N O N O N N O N O N N O N O N<br />Diketahui bahwa hanya terdapat satu lokasi tulisan “OSN” pada puzzle tersebut. Pak Dengklek<br />meminta bantuan kepadamu: di kolom ke berapakah petak huruf ‘O’ yang memuat tulisan “OSN”<br />tersebut?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>Bagian A<br />Berpikir Komputasional</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q2",
+    "number": 2,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 2</strong></p><p>Mengurutkan Rutinitas<br />Pak Dengklek ingin membuat sebuah rutinitas malam. Ada 9 kegiatan yang perlu ia rancang, namun ia<br />menemukan bahwa terkadang sebuah kegiatan harus dilakukan sebelum sebuah kegiatan lainnya.<br />Berikut merupakan ilustrasi dari persyaratan 9 kegiatan Pak Dengklek. Jika ada panah dari kegiatan A<br />menuju kegiatan B, artinya kegiatan B hanya bisa dilakukan jika kegiatan A sudah pernah dilakukan<br />sebelumnya.</p><p>Andaikan Pak Dengklek ingin kegiatan minum teh dilakukan seawal mungkin, maka pada urutan ke<br />berapakah paling awal kegiatan “Minum teh” yang bisa ia rancang?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>Bagian A<br />Berpikir Komputasional</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q3",
+    "number": 3,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 3</strong></p><p>Berebut Pizza<br />Kwak dan Kwik suka sekali pizza. Pak Dengklek memesan 4 loyang pizza untuk mereka berdua: pizza<br />tuna, pizza keju, pizza jagung, dan pizza sayur. Banyak potongan pizza masing-masing loyang pun<br />berbeda-beda sebagai berikut.</p><p>Kwak sebenarnya tidak mau makan pizza keju, sedangkan Kwik sebenarnya tidak mau makan pizza<br />tuna. Mereka tahu hal ini satu sama lain dan mereka ingin berebutan memakan sebanyak mungkin<br />potongan pizza yang mereka sukai. Perhatikan bahwa mereka hanya fokus kepada banyaknya potongan<br />dan tidak peduli dengan luas atau besarnya potongan tersebut.<br />Jika dimulai dari Kwak, Kwak dan Kwik berganti-gantian mengambil satu potong pizza mana pun yang<br />mereka sukai (atau jika tidak ada lagi pizza yang ia sukai yang tersisa, maka ia akan berhenti makan —<br />namun temannya tetap bisa makan jika memungkinkan), maka berapa potong pizza paling banyak<br />yang Kwak bisa makan?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>Bagian A<br />Berpikir Komputasional</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q4",
+    "number": 4,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 4</strong></p><p>Bebek dan Lampu<br />Terdapat 8 buah lampu yang berjejer dari kiri ke kanan dan dilabeli dengan huruf A, B, C, D, E, F, G, dan<br />H. Pada awalnya, setiap lampu dalam kondisi mati.<br />Terdapat 10 bebek Pak Dengklek yang ingin bermain dengan lampu-lampu tersebut. Diketahui, bahwa<br />masing-masing dari mereka memiliki lampu favorit masing-masing yang ditandai dengan centang pada<br />tabel di bawah.<br />Bebek<br />1<br />2<br />3<br />4<br />5<br />6<br />7<br />8<br />9<br />10</p><p>A<br />✓</p><p>B<br />✓</p><p>C<br />✓<br />✓</p><p>✓<br />✓</p><p>✓</p><p>E</p><p>✓<br />✓<br />✓</p><p>✓<br />✓<br />✓</p><p>✓<br />✓<br />✓<br />✓</p><p>✓</p><p>F<br />✓</p><p>✓<br />✓</p><p>✓</p><p>✓<br />✓</p><p>D<br />✓</p><p>G<br />✓</p><p>✓<br />✓<br />✓<br />✓</p><p>✓<br />✓<br />✓<br />✓</p><p>H<br />✓<br />✓<br />✓</p><p>✓<br />✓<br />✓<br />✓</p><p>✓<br />✓</p><p>✓</p><p>Pak Dengklek memilih 9 dari 10 bebeknya. Untuk setiap bebek yang terpilih, satu per satu, ia akan<br />mengganti seluruh status lampu-lampu favoritnya: jika sebelumnya mati, maka akan berubah menjadi<br />menyala; jika sebelumnya menyala, maka akan berubah menjadi mati.<br />Jika ternyata kondisi akhirnya adalah hanya lampu A dan G yang menyala, bebek nomor berapakah yang<br />tidak dipilih oleh Pak Dengklek?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>Bagian A<br />Berpikir Komputasional</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q5",
+    "number": 5,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 5</strong></p><p>Parade Bebek<br />Sebagai walikota, Pak Dengklek ingin mengadakan parade bebek di kotanya. Kota tersebut memiliki<br />denah jalan sebagai berikut. Lingkaran menunjukkan persimpangan jalan dan garis menunjukkan jalan.</p><p>Sebuah parade akan dimulai dari suatu persimpangan jalan tertentu dan berakhir di suatu<br />persimpangan jalan tertentu melalui serangkaian jalan-jalan yang terhubung. Agar seluruh lapisan<br />masyarakat dapat menikmati parade bebek, Pak Dengklek ingin menjamin bahwa seluruh jalan pernah<br />dilewati oleh parade bebek. Namun, karena masalah anggaran, setiap jalan hanya dapat dilewati<br />maksimal satu kali. Perhatikan bahwa setiap persimpangan jalan tetap dapat dikunjungi lebih dari satu<br />kali.<br />Untuk mengatasi masalah tersebut, Pak Dengklek memiliki ide untuk mengadakan parade bebek<br />selama beberapa hari. Dalam satu hari, akan ada satu parade bebek yang diadakan oleh Pak Dengklek,<br />dan Pak Dengklek dapat menentukan bagaimana parade bebek tersebut akan berjalan. Ingat bahwa<br />apabila suatu jalan sudah dilewati oleh parade bebek pada suatu hari, maka jalan tersebut juga tidak<br />boleh dilewati oleh parade bebek pada hari-hari lainnya.<br />Berapakah minimal hari yang diperlukan oleh Pak Dengklek agar seluruh jalan dijamin pernah dilewati<br />oleh parade bebek?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>Bagian A<br />Berpikir Komputasional</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q6",
+    "number": 6,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 6</strong></p><p>Menggambar Denah<br />Pak Dengklek mengajari bebek-bebeknya untuk menggambar denah desa masa kecilnya. Pak Dengklek<br />mengatakan bahwa di desa tersebut hanya terdapat 6 buah rumah yang dihubungkan oleh 8 ruas jalan<br />sebagai berikut:<br />•<br />•<br />•<br />•<br />•<br />•</p><p>Rumah 1 terhubung ruas jalan dengan rumah 2, 3, dan 4.<br />Rumah 2 terhubung ruas jalan dengan rumah 1, 3, dan 5.<br />Rumah 3 terhubung ruas jalan dengan rumah 1, 2, dan 6.<br />Rumah 4 terhubung ruas jalan dengan rumah 1 dan 6.<br />Rumah 5 terhubung ruas jalan dengan rumah 2 dan 6.<br />Rumah 6 terhubung ruas jalan dengan rumah 3, 4, dan 5.</p><p>Bebek-bebek Pak Dengklek menggambar denahnya dengan lingkaran yang menunjukkan rumah dan<br />garis yang menunjukkan ruas jalan. Namun karena mereka usil, mereka tidak menuliskan nomor rumah<br />masing-masing.</p><p>BENAR atau SALAH: Jika nomor-nomor rumahnya dilabeli secara tepat, maka denah tersebut bisa<br />jadi sudah sesuai dengan denah yang diinginkan oleh Pak Dengklek.<br />Tuliskan jawaban dalam bentuk BENAR/SALAH dengan huruf kapital.</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>Bagian A<br />Berpikir Komputasional</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q7",
+    "number": 7,
+    "type": "pilgan",
+    "stemHtml": "<p><strong>Soal 7</strong></p><p>Mesin Pengurutan Kelereng [Bebras 2021-AU-04c]<br />Pak Dengklek sedang memilih-milih kelereng. Tiap kelereng memiliki 4 sifat, namun hanya kelereng<br />dengan kombinasi sifat tertentu saja yang akan dipilih. Tabel di bawah ini menunjukkan kelerengkelereng Pak Dengklek.<br />Ukuran<br />Kecil<br />Kecil<br />Kecil<br />Kecil<br />Kecil<br />Kecil<br />Kecil<br />Kecil<br />Besar<br />Besar<br />Besar<br />Besar<br />Besar<br />Besar<br />Besar<br />Besar</p><p>Warna<br />Merah<br />Merah<br />Merah<br />Merah<br />Kuning<br />Kuning<br />Kuning<br />Kuning<br />Merah<br />Merah<br />Merah<br />Merah<br />Kuning<br />Kuning<br />Kuning<br />Kuning</p><p>Bahan<br />Batu<br />Batu<br />Logam<br />Logam<br />Batu<br />Batu<br />Logam<br />Logam<br />Batu<br />Batu<br />Logam<br />Logam<br />Batu<br />Batu<br />Logam<br />Logam</p><p>Desain<br />Berkilau<br />Mosaik<br />Berkilau<br />Mosaik<br />Berkilau<br />Mosaik<br />Berkilau<br />Mosaik<br />Berkilau<br />Mosaik<br />Berkilau<br />Mosaik<br />Berkilau<br />Mosaik<br />Berkilau<br />Mosaik</p><p>Terpilih/Tidak<br />Tidak Terpilih<br />Tidak Terpilih<br />Terpilih<br />Tidak Terpilih<br />Terpilih<br />Terpilih<br />Terpilih<br />Terpilih<br />Tidak Terpilih<br />Tidak Terpilih<br />Tidak Terpilih<br />Tidak Terpilih<br />Tidak Terpilih<br />Terpilih<br />Tidak Terpilih<br />Tidak Terpilih</p><p>Agar lain kali Pak Dengklek tidak lupa saat hendak memilih kelereng-kelereng yang terpilih, Pak<br />Dengklek membuat sebuah diagram. Dari 5 pilihan berikut, manakah yang dapat digunakan Pak<br />Dengklek untuk memilih kelereng?</p><p><em>Status kunci jawaban: belum tersedia (unknown) — arsip resmi TOKI.</em></p>",
+    "choices": [
+      "<p>Jenjang SMA/Sederajat Bidang Informatika Bagian A Berpikir Komputasional</p>",
+      "<p></p>",
+      "<p></p>",
+      "<p>Jenjang SMA/Sederajat Bidang Informatika Bagian A Berpikir Komputasional</p>",
+      "<p>Jenjang SMA/Sederajat Bidang Informatika Bagian A Berpikir Komputasional</p>"
+    ],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q8",
+    "number": 8,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 8</strong></p><p>Komite Audit [Bebras 2021-CZ-05]<br />Pak Dengklek sedang melatih 11 calon pemain sepak bola. Pada latihan kali ini, Pak Dengklek ingin agar<br />tiap calon pemain dapat menilai calon-calon pemain lain secara objektif. Pak Dengklek akan menunjuk<br />beberapa calon-calon pemain tersebut menjadi komite audit.<br />Diketahui bahwa antar calon pemain mungkin mempunyai hubungan pertemanan yang kuat dengan<br />calon pemain lain (misalnya karena sudah berteman sejak lama). Dua calon pemain yang mempunyai<br />hubungan kuat dihubungkan oleh sebuah garis seperti terlihat pada diagram berikut.</p><p>Jika anggota komite audit terdiri dari calon-calon pemain yang tidak mempunyai hubungan dengan<br />anggota komite audit lainnya. Berapa paling banyak jumlah anggota komite audit yang mungkin?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>Bagian A<br />Berpikir Komputasional</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q9",
+    "number": 9,
+    "type": "pilgan",
+    "stemHtml": "<p><strong>Soal 9</strong></p><p>Mengambil Daun [Bebras 2021-KR-06]<br />Pak Dengklek dan Pak Ganesh bergiliran memainkan permainan “mengambil daun”. Daun-daun<br />ditumpuk pada dua piring: A dan B. Pada piring A terdapat 2 lembar daun dan pada piring B terdapat 3<br />lembar daun.</p><p>Saat gilirannya, pemain harus mengambil 1 atau lebih daun dari salah satu piring. Pemenang<br />permainan ini adalah pemain yang mengambil daun terakhir dari 5 lembar daun yang ada.<br />Dari 5 skenario kondisi awal permainan berikut, manakah yang menjamin kemenangan Pak Dengklek?</p><p><em>Status kunci jawaban: belum tersedia (unknown) — arsip resmi TOKI.</em></p>",
+    "choices": [
+      "<p></p>",
+      "<p></p>",
+      "<p></p>",
+      "<p></p>",
+      "<p>Pak Dengklek memulai permainan dengan mengambil 1 daun dari piring A Pak Dengklek memulai permainan dengan mengambil 2 daun dari piring A Pak Dengklek memulai permainan dengan mengambil 2 daun dari piring B Pak Ganesh memulai permainan dengan mengambil 1 daun dari piring A Pak Ganesh memulai permainan dengan mengambil 1 daun dari piring B Jenjang SMA/Sederajat Bidang Informatika Bagian A Berpikir Komputasional</p>"
+    ],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q10",
+    "number": 10,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 10</strong></p><p>Perjalanan Bebek [Bebras 2022-FI-03]<br />Terdapat halaman berukuran 9x9 petak yang tiap petaknya dinyatakan dengan warna putih jika petak<br />tersebut kosong, atau warna gelap jika petak tersebut basah; sebagai berikut.<br />A</p><p>B</p><p>C</p><p>D</p><p>E</p><p>F</p><p>G</p><p>H</p><p>I</p><p>1<br />2<br />3<br />4<br />5<br />6<br />7<br />8<br />9<br />Pak Dengklek akan meletakkan bebeknya di salah satu petak kosong dan memintanya untuk<br />menghadap ke salah satu dari empat kemungkinan arah. Lalu, Pak Dengklek akan meminta bebeknya<br />untuk melakukan 5 perintah berikut:<br />1. Bergerak maju sebanyak 2 petak<br />2. Berputar 90 derajat ke kiri (di petak yang sama)<br />3. Bergerak maju sebanyak 4 petak<br />4. Berputar 90 derajat ke kanan (di petak yang sama)<br />5. Bergerak maju sebanyak 2 petak<br />Jika Pak Dengklek ingin bebeknya tidak keluar dari halaman maupun tidak menginjak petak basah saat<br />melakukan seluruh perintahnya, berapa banyak petak berbeda yang mungkin sebagai tempat awal<br />peletakan bebek?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>Bagian B<br />Pemecahan Masalah</p><p>Bagian B. Pemecahan Masalah</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q11",
+    "number": 11,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 11</strong></p><p>-13. Pertandingan Sepak Bola<br />Dalam sebuah pertandingan sepak bola, terdapat beberapa tim yang saling bertanding satu sama lain.<br />Tim-tim tersebut diberi indeks berupa huruf alfabet (A hingga Z), dan setiap pasang tim akan saling<br />bertanding tepat satu kali. Dalam setiap pertandingan, tim yang menang (tim yang mencetak gol lebih<br />banyak) akan mendapatkan 3 poin. Jika ternyata pertandingan berakhir seri (kedua tim mencetak<br />banyak gol yang sama), maka kedua tim mendapatkan 1 poin.<br />Anda akan diberikan hasil beberapa pertandingan. Tugas Anda adalah menentukan tim mana yang<br />memimpin klasemen (tim dengan jumlah poin tertinggi). Jika terdapat lebih dari satu tim yang memiliki<br />poin tertinggi di klasemen, pilih tim dengan indeks terkecil secara alfabetik.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q12",
+    "number": 12,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 11</strong></p><p>Misalkan terdapat 4 tim yang sedang bertanding: C, E, R, dan I; dan diketahui hasil<br />pertandingannya adalah sebagai berikut:<br />Pertandingan Ke1<br />2<br />3<br />4<br />5<br />6</p><p>Tim Pertama<br />C<br />E<br />I<br />I<br />R<br />R</p><p>Tim Kedua<br />E<br />R<br />E<br />C<br />C<br />I</p><p>Gol yang Dicetak<br />3–2<br />1–2<br />0–0<br />3–0<br />0–1<br />2–1</p><p>Tim manakah yang memimpin klasemen?<br />Tuliskan jawaban dalam bentuk HURUF KAPITAL.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q13",
+    "number": 13,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 12</strong></p><p>Misalkan terdapat 5 tim yang sedang bertanding: C, E, R, I, dan A; dan diketahui hasil beberapa<br />pertandingannya adalah sebagai berikut:<br />Pertandingan Ke1<br />2<br />3<br />4<br />5<br />6<br />7<br />8<br />9<br />10</p><p>Tim Pertama<br />C<br />E<br />I<br />I<br />R<br />R<br />A<br />R<br />I<br />A</p><p>Tim Kedua<br />E<br />R<br />E<br />C<br />C<br />I<br />C<br />A<br />A<br />E</p><p>Gol yang Dicetak<br />3–2<br />1–2<br />0–0<br />3–0<br />0–1<br />2–1<br />…<br />…<br />…<br />…</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>Bagian B<br />Pemecahan Masalah</p><p>Perhatikan bahwa belum ada hasil pertandingan dari tim A melawan 4 tim lainnya. Jika tim A ingin<br />berpeluang menjadi pemimpin klasemen setelah pertandingan ke-10, maka berapa paling sedikit dari<br />4 pertandingan tersebut yang harus dimenangkan oleh tim A?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q14",
+    "number": 14,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 13</strong></p><p>Misalkan terdapat 26 tim yang sedang bertanding: A, B, C, dan seterusnya hingga Z. Diketahui<br />bahwa di seluruh pertandingan:<br />•<br />•</p><p>Jika indeks kedua tim sama-sama vokal atau sama-sama konsonan, maka tim dengan indeks<br />terkecil secara alfabetik selalu menang.<br />Jika indeks salah satu tim adalah vokal dan indeks tim lainnya adalah konsonan, maka<br />pertandingan berakhir dengan seri.</p><p>Tim manakah yang memimpin klasemen?<br />Tuliskan jawaban dalam bentuk HURUF KAPITAL.</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>Bagian B<br />Pemecahan Masalah</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q15",
+    "number": 15,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 14</strong></p><p>-16. Pertemanan Ayam<br />Pak Blangkon memiliki 15 ekor ayam di pekarangan rumahnya: A, B, C, D, E, F, G, H, I, J, K, L, M, N, dan<br />O. Diketahui bahwa ada beberapa pertemanan antara dua ekor ayam, yang dideﬁnisikan sebagai P(X,Y)<br />yang artinya ayam X dan ayam Y berteman. Jika ayam X dan ayam Y berteman, serta ayam Y dan ayam<br />Z juga berteman, maka secara otomatis ayam X dan ayam Z juga berteman sehingga ayam X, ayam Y,<br />dan ayam Z akan berada pada lingkaran pertemanan yang sama.<br />Pada suatu sore, Pak Blangkon ingin mengajak ayam-ayamnya bermain ke rumah Pak Dengklek. Namun<br />karena keterbatasan tempat, Pak Blangkon tidak bisa mengajak semua ayamnya. Oleh karena itu Pak<br />Blangkon akan mengajak beberapa ayamnya dengan ketentuan berikut:<br />•<br />•</p><p>Minimal satu ekor ayam Pak Blangkon akan diajak.<br />Ayam-ayam yang diajak berasal dari lingkaran pertemanan yang berbeda (agar tidak ada rasa iri<br />antar ayam-ayamnya).</p><p>Diketahui bahwa informasi pertemanan antar ayam adalah sebagai berikut:<br />P(A,B)<br />P(D,J)<br />P(D,I)</p><p>P(C,M)<br />P(O,N)<br />P(B,N)</p><p>P(E,G)<br />P(B,O)<br />P(L,D)</p><p>P(A,M)<br />P(K,L)<br />P(H,F)</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q16",
+    "number": 16,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 14</strong></p><p>Ada berapa banyak lingkaran pertemanan ayam-ayam Pak Blangkon?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q17",
+    "number": 17,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 15</strong></p><p>Jika untuk setiap lingkaran pertemanan harus ada perwakilan ayam yang diajak bermain, ada<br />berapa banyak cara yang bisa dilakukan Pak Blangkon dalam memilih ayam-ayamnya?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q18",
+    "number": 18,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 16</strong></p><p>Jika untuk setiap lingkaran pertemanan tidak harus ada perwakilan ayam yang diajak bermain,<br />ada berapa banyak cara yang bisa dilakukan Pak Blangkon dalam memilih ayam-ayamnya?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>Bagian B<br />Pemecahan Masalah</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q19",
+    "number": 19,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 17</strong></p><p>-19. Mencicipi Biskuit<br />Pak Dengklek sedang belajar membuat biskuit. Ia membuat beberapa tipe biskuit berbeda yang<br />masing-masing tipe diletakkan pada toples-toples yang berbeda. Karena bahan-bahan yang diperlukan<br />untuk membuat masing-masing tipe biskuit berbeda, bisa jadi tiap toples berisi banyak butir biskuit<br />yang berbeda pula.<br />Pak Dengklek kemudian mengundang bebek-bebeknya untuk mencicipi biskuit-biskuit buatannya.<br />Satu per satu, para bebek bebas mengambil satu butir biskuit mana pun yang mereka ingin cicipi.<br />Agar Pak Dengklek mendapatkan ulasan yang cukup konkret, ia ingin semua tipe biskuit pernah dicicipi<br />oleh sekian ekor bebek. Pak Dengklek ingin mencari tahu minimal bebek yang perlu diundang untuk<br />mencicipi biskuit-biskuitnya.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q20",
+    "number": 20,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 17</strong></p><p>Asumsikan Pak Dengklek sudah membuat 7 tipe biskuit berbeda, yang masing-masing terdiri<br />dari 5 butir biskuit.<br />Jika Pak Dengklek ingin semua tipe biskuit pernah dicicipi oleh setidaknya 1 ekor bebek, berapa minimal<br />bebek yang perlu diundang oleh Pak Dengklek?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q21",
+    "number": 21,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 18</strong></p><p>Asumsikan Pak Dengklek sudah membuat 100 tipe biskuit berbeda. Biskuit tipe 1 terdiri dari<br />10 butir, biskuit tipe 2 terdiri dari 20 butir, biskuit tipe 3 terdiri dari 30 butir, dan seterusnya hingga biskuit<br />tipe 100 terdiri dari 1000 butir.<br />Jika Pak Dengklek ingin semua tipe biskuit pernah dicicipi oleh setidaknya 5 ekor bebek, berapa minimal<br />bebek yang perlu diundang oleh Pak Dengklek?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q22",
+    "number": 22,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 19</strong></p><p>Asumsikan Pak Dengklek sudah membuat 3 tipe biskuit berbeda. Biskuit tipe 1 terdiri dari A<br />butir, biskuit tipe 2 terdiri dari B butir, dan biskuit tipe 3 terdiri dari C butir. Diketahui bahwa total biskuit<br />yang dibuat Pak Dengklek adalah 25 (dengan kata lain, A + B + C = 25).<br />Jika diketahui pula bahwa Pak Dengklek perlu mengundang minimal 20 ekor bebek agar semua tipe<br />biskuit pernah dicicipi oleh setidaknya 1 ekor bebek, maka berapa banyak triplet &lt;A,B,C&gt; berbeda yang<br />mungkin?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>Bagian B<br />Pemecahan Masalah</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q23",
+    "number": 23,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 20</strong></p><p>-22. Menggelindingkan Meja<br />Terdapat dua buah meja berbentuk poligon beraturan: satu meja berwarna hitam, serta satu meja<br />berwarna putih dengan suatu tanda panah di atasnya. Setiap sisi meja, baik meja hitam maupun meja<br />putih, memiliki panjang yang sama, panjang sisi meja hitam dan sisi meja putih pun sama.<br />Pada awalnya, meja hitam terletak di tengah-tengah ruangan dan tidak dapat digerakkan, sedangkan<br />meja putih terletak tepat di sebelah Utara (UT) meja hitam sedemikian sehingga kedua sisi meja saling<br />berhimpitan dan tanda panah di atas meja putih juga menunjukkan ke arah UT.<br />Anda kemudian memiliki ide usil yakni menggelindingkan meja putih searah jarum jam mengelilingi<br />meja hitam, dan menjamin bahwa kedua meja selalu bersentuhan, selama beberapa putaran.<br />Sebagai contoh, berikut ini ilustrasi jika Anda menggelindingkan meja putih yang berbentuk segi-4<br />mengelilingi meja hitam yang berbentuk segi-5 sebanyak 1 putaran. Perhatikan bahwa setelah 1<br />putaran tersebut, tanda panah pada meja putih sekarang menunjukkan ke arah Timur (TM).</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q24",
+    "number": 24,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 20</strong></p><p>Jika Anda menggelindingkan meja putih yang berbentuk segi-8 mengelilingi meja hitam yang<br />berbentuk segi-11 sebanyak 1 putaran, ke mana arah yang ditunjuk oleh tanda panah pada meja putih<br />pada akhirnya?<br />Tuliskan jawaban dalam bentuk DUA HURUF KAPITAL yang menyatakan singkatan mata angin<br />seperti pada ilustrasi.</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>Bagian B<br />Pemecahan Masalah</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q25",
+    "number": 25,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 21</strong></p><p>Jika Anda menggelindingkan meja putih yang berbentuk segi-8 mengelilingi meja hitam yang<br />berbentuk segi-13 sebanyak 17 putaran, ke mana arah yang ditunjuk oleh tanda panah pada meja putih<br />pada akhirnya?<br />Tuliskan jawaban dalam bentuk DUA HURUF KAPITAL yang menyatakan singkatan mata angin<br />seperti pada ilustrasi.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q26",
+    "number": 26,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 22</strong></p><p>Jika Anda menggelindingkan meja putih yang berbentuk segi-123 mengelilingi meja hitam yang<br />berbentuk segi-456 sebanyak X putaran, berapakah bilangan positif terkecil X sehingga arah yang<br />ditunjuk oleh tanda panah pada meja putih pada akhirnya menghadap tepat ke Utara (UT) kembali?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>Bagian B<br />Pemecahan Masalah</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q27",
+    "number": 27,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 23</strong></p><p>-25. Permainan Kursi di Kelas [Bebras 2022-IN-07]<br />Terdapat 31 kursi di dalam sebuah kelas. Kursi-kursi tersebut ditempatkan dengan bentuk lingkaran dan<br />diberi angka dari 1 hingga 31 seperti gambar berikut.</p><p>Para siswa awalnya berada di luar kelas lalu bermain permainan berikut:<br />1. Siswa masuk ke dalam kelas satu per satu.<br />2. Siswa duduk di kursi yang angkanya sesuai dengan tanggal lahirnya.<br />3. Jika kursi yang dituju telah terisi, ia akan berjalan sepanjang lingkaran searah jarum jam, hingga<br />ia menemukan sebuah kursi kosong yang akhirnya ia duduki.<br />Sebagai contoh, Gita dan Sita adalah kembar yang lahir pada 20 April, Arun lahir pada 21 Januari, dan<br />Zubin lahir pada 22 September.<br />•<br />•</p><p>Jika mereka datang dengan urutan: Gita, Sita, Zubin, dan Arun; maka Gita duduk pada kursi 20,<br />Sita pada kursi 21, Zubin pada kursi 22, dan Arun pada kursi 23.<br />Jika mereka datang dengan urutan: Sita, Arun, Zubin, dan Gita; maka Sita duduk pada kursi 20,<br />Arun pada kursi 21, Zubin pada kursi 22, dan Gita pada kursi 23.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q28",
+    "number": 28,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 23</strong></p><p>Diketahui bahwa terdapat 6 siswa yang akan bermain permainan tersebut:<br />Nama<br />Andi<br />Benny<br />Chacha<br />David<br />Ela<br />Fatima</p><p>Ulang Tahun<br />11 Mei<br />12 Februari<br />14 September<br />11 Agustus<br />13 April<br />12 Juli</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>Bagian B<br />Pemecahan Masalah</p><p>Jika mereka masuk ke dalam kelas dengan urutan: Andi, Benny, Chacha, David, Ela, dan Fatima; maka<br />di kursi ke berapakah Ela duduk?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q29",
+    "number": 29,
+    "type": "pilgan",
+    "stemHtml": "<p><strong>Soal 24</strong></p><p>Diketahui bahwa terdapat 6 siswa yang sudah selesai bermain permainan tersebut:<br />Nama<br />Andi<br />Benny<br />Chacha<br />David<br />Ela<br />Fatima</p><p>Ulang Tahun<br />11 Mei<br />12 Februari<br />14 September<br />11 Agustus<br />13 April<br />12 Juli</p><p>Duduk di<br />Kursi 13<br />Kursi 12<br />Kursi 14<br />Kursi 11<br />Kursi 15<br />Kursi 16</p><p>Dari 5 pernyataan berikut, manakah yang tidak akan pernah mungkin benar?</p><p><em>Status kunci jawaban: belum tersedia (unknown) — arsip resmi TOKI.</em></p>",
+    "choices": [
+      "<p>Chacha adalah orang yang pertama kali masuk ke dalam kelas</p>",
+      "<p>Fatima adalah orang yang terakhir kali masuk ke dalam kelas</p>",
+      "<p>Andi masuk ke dalam kelas sebelum Fatima</p>",
+      "<p>Ela masuk ke dalam kelas sebelum Benny</p>",
+      "<p>Benny masuk ke dalam kelas sebelum David</p>"
+    ],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q30",
+    "number": 30,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 25</strong></p><p>Diketahui bahwa terdapat 6 siswa yang sudah selesai bermain permainan tersebut:<br />Nama<br />Andi<br />Benny<br />Chacha<br />David<br />Ela<br />Fatima</p><p>Ulang Tahun<br />11 Mei<br />12 Februari<br />14 September<br />11 Agustus<br />13 April<br />12 Juli</p><p>Duduk di<br />Kursi 13<br />Kursi 12<br />Kursi 14<br />Kursi 11<br />Kursi 15<br />Kursi 16</p><p>Berapa banyakkah urutan masuk siswa ke dalam kelas yang mungkin?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>Bagian C<br />Algoritmika</p><p>Bagian C. Algoritmika</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q31",
+    "number": 31,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 26</strong></p><p>-28. Cek dan Ricek<br />Perhatikan potongan kode program berikut.<br />bool cek(string S) {<br />int n = S.length();<br />for (int i = 0; i &lt; n-1; i++) {<br />if (S[i] &gt; S[i+1]) return false;<br />}<br />return true;<br />}</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q32",
+    "number": 32,
+    "type": "pilgan",
+    "stemHtml": "<p><strong>Soal 26</strong></p><p>Dari 5 pilihan pemanggilan berikut, manakah yang hasil kembaliannya adalah TRUE?</p><p><em>Status kunci jawaban: belum tersedia (unknown) — arsip resmi TOKI.</em></p>",
+    "choices": [
+      "<p></p>",
+      "<p></p>",
+      "<p></p>",
+      "<p></p>",
+      "<p>cek(“BEGINI”) cek(“BEGITU”) cek(“BERAPA”) cek(“BERUPA”) cek(“BETAPA”)</p>"
+    ],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q33",
+    "number": 33,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 27</strong></p><p>Jika S adalah sebuah string dengan panjang 3 dan hanya terdiri dari huruf kapital ‘A’ hingga ‘Z’,<br />maka berapa banyak kemungkinan S sedemikian sehingga pemanggilan cek(S) mengembalikan TRUE?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q34",
+    "number": 34,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 28</strong></p><p>Andaikan kita memiliki potongan kode program yang lain.<br />bool ricek(string S) {<br />int n = S.length();<br />for (int i = 0; i &lt; n-1; i++) {<br />if (S[i] &lt;= S[i+1]) return true;<br />}<br />return false;<br />}<br />BENAR atau SALAH: Untuk string S apa pun, dijamin bahwa cek(S) = ricek(S).<br />Tuliskan jawaban dalam bentuk BENAR/SALAH dengan huruf kapital.</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>Bagian C<br />Algoritmika</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q35",
+    "number": 35,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 29</strong></p><p>-31. Start dan Finish?<br />Perhatikan potongan kode program berikut.<br />int go(int N) {<br />int s = 0;<br />int f = 1;<br />for (int i = 2; i &lt;= N; i++) {<br />if (N % i == 0) {<br />if (i - f &gt; s) {<br />s = i - f;<br />}<br />f = i;<br />}<br />}<br />return s;<br />}</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q36",
+    "number": 36,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 29</strong></p><p>Berapakah kembalian dari pemanggilan go(30)?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q37",
+    "number": 37,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 30</strong></p><p>Jika Anda menuliskan 100 bilangan kembalian hasil pemanggilan go(1), go(2), dan seterusnya<br />hingga go(100), apa bilangan paling besar yang Anda tulis?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q38",
+    "number": 38,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 31</strong></p><p>BENAR atau SALAH: Jika N adalah bilangan bulat positif lebih dari 1, maka kembalian dari<br />pemanggilan go(N) pasti lebih dari atau sama dengan setengah dari N.<br />Tuliskan jawaban dalam bentuk BENAR/SALAH dengan huruf kapital.</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>Bagian C<br />Algoritmika</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q39",
+    "number": 39,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 32</strong></p><p>-34. Ke Kiri dan Kanan<br />Perhatikan potongan kode program berikut.<br />bool dua_mata(vector&lt;int&gt; A, int kiri, int kanan) {<br />if (kiri == kanan) {<br />return (A[kiri] == 0);<br />} else {<br />int mid = (kiri + kanan) / 2;<br />if (A[mid] &lt; 0) {<br />return dua_mata(A,kiri,mid-1);<br />} else if (A[mid] &gt; 0) {<br />return dua_mata(A,mid+1,kanan);<br />} else {<br />return false;<br />}<br />}<br />}</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q40",
+    "number": 40,
+    "type": "pilgan",
+    "stemHtml": "<p><strong>Soal 32</strong></p><p>Dari 5 pilihan pemanggilan berikut, manakah yang hasil kembaliannya adalah TRUE?</p><p><em>Status kunci jawaban: belum tersedia (unknown) — arsip resmi TOKI.</em></p>",
+    "choices": [
+      "<p></p>",
+      "<p></p>",
+      "<p></p>",
+      "<p></p>",
+      "<p>dua_mata({0,1,2,3,4,5,6}, 0, 6) dua_mata({-2,-1,0,1,2,3,4}, 0, 6) dua_mata({4,3,2,1,0,-1,-2}, 0, 6) dua_mata({-6,-5,-4,-3,-2,-1,0}, 0, 6) dua_mata({-1,0,1,0,-1,0,1}, 0, 6)</p>"
+    ],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q41",
+    "number": 41,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 33</strong></p><p>Misalkan N menyatakan panjang dari vektor A. Anda melakukan eksperimen di komputer tua<br />Anda bahwa pemanggilan dua_mata(A,0,N-1) dengan N = 1000 selambat-lambatnya membutuhkan<br />waktu 20 detik. Untuk N = 2000, ternyata selambat-lambatnya membutuhkan waktu 22 detik. Kira-kira,<br />selambat-lambatnya, berapa detikkah waktu yang dibutuhkan untuk N = 8000?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q42",
+    "number": 42,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 34</strong></p><p>Jika A adalah sebuah vektor dengan panjang 7 dan hanya terdiri dari angka -1, 0, atau 1; maka<br />berapa banyak vektor A berbeda sedemikian sehingga pemanggilan dua_mata(A,0,6) mengembalikan<br />TRUE?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>Bagian C<br />Algoritmika</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q43",
+    "number": 43,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 35</strong></p><p>-37. Panas Dingin<br />Perhatikan potongan kode program berikut.<br />int panas(int X) {<br />if (X == 0) return 0;<br />else return (X % 10) + panas(X / 10);<br />}<br />int dingin(int X, int Y) {<br />int air = 0;<br />while (panas(air) != X) air = air + Y;<br />return air;<br />}</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q44",
+    "number": 44,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 35</strong></p><p>Berapakah kembalian dari pemanggilan dingin(10,7)?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q45",
+    "number": 45,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 36</strong></p><p>Berapakah kembalian dari pemanggilan dingin(2,35)?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q46",
+    "number": 46,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 37</strong></p><p>Berapa banyak pasang &lt;X,Y&gt; berbeda sehingga kembalian dari pemanggilan dingin(X,Y)<br />adalah 77?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>Bagian C<br />Algoritmika</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q47",
+    "number": 47,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 38</strong></p><p>-40. Fungsi Pendek<br />Perhatikan potongan kode program berikut.<br />int pndk(int N, int K) {<br />if (N==1) return 1; else return (pndk(N-1,K)+K-1)%N+1;<br />}</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q48",
+    "number": 48,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 38</strong></p><p>Berapakah kembalian dari pemanggilan pndk(7,7)?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q49",
+    "number": 49,
+    "type": "pilgan",
+    "stemHtml": "<p><strong>Soal 39</strong></p><p>Diketahui bahwa kembalian dari pemanggilan pndk(20,3) adalah 20. Dari 5 pilihan<br />pemanggilan berikut, manakah yang hasil kembaliannya paling besar?</p><p><em>Status kunci jawaban: belum tersedia (unknown) — arsip resmi TOKI.</em></p>",
+    "choices": [
+      "<p></p>",
+      "<p></p>",
+      "<p></p>",
+      "<p></p>",
+      "<p>pndk(30,3) pndk(40,3) pndk(50,3) pndk(60,3) pndk(70,3)</p>"
+    ],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnk2024-q50",
+    "number": 50,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 40</strong></p><p>Jika N adalah sebuah bilangan bulat antara 1 hingga 5000 (inklusif), maka dari seluruh 5000<br />kemungkinan pemanggilan fungsi pndk(N,2), nilai N mana yang kembaliannya paling besar? Jika<br />terdapat lebih dari satu kemungkinan nilai N, pilihlah bilangan paling kecil di antara kemungkinankemungkinan tersebut!<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  }
+]

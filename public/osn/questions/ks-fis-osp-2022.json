@@ -1,0 +1,51 @@
+[
+  {
+    "id": "klorofil-fis-osp-2022-q1",
+    "number": 1,
+    "type": "essay",
+    "stemHtml": "<p>Tinjau suatu sistem balok bermassa sangat besar M yang dikelilingi oleh partikel-partikel kecil (gas) dengan asumsi keduanya hanya dapat bergerak dalam satu dimensi saja, misalkan sumbu x. Balok bergerak ke arah x positif dengan kecepatan sebesar v dan partikel-partikel gas bergerak seragam ke arah x negatif dengan kecepatan sebesar u. Jika balok memiliki luas penampang A dan partikel memiliki rapat massa ρ. a. Tentukan laju massa gas per waktu, dm dt, yang menumbuk balok dengan asumsi massa balok jauh lebih besar dari pada massa partikel gas! b. Tuliskan laju perubahan kecepatan balok terhadap massa gas yang menumbuk, dm dv, sebagai fungsi dari u, v, dan besaran-besaran lain yang diketahui! c. Tinjau kasus dimana u≫v! Bagaimanakah bentuk gaya hambat yang diterima oleh balok akibat tumbukan dengan gas? d. Tinjau kasus dimana u≪v! Bagaimanakah bentuk gaya hambat yang diterima oleh balok akibat tumbukan dengan gas?</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2022-q2",
+    "number": 2,
+    "type": "essay",
+    "stemHtml": "<p>Dalam perjalanannya yang ke-enam mengelilingi Matahari setelah tahun 1456, pada tahun 1910 komet X teramati kembali sedang melintas di dekat Matahari pada jarak 9.0 × 1010 m. Jika kita asumsikan 1 tahun = 365 hari, dan massa Matahari M= 2.0 × 1030 kg, tentukan: a. Nilai eksentrisitas komet X, b. Seberapa jauh perjalanan komet dari Matahari pada titik terluar orbitnya, dan c. Rasio laju komet pada orbit maksimum terhadap kelajuan pada orbit minimumnya.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2022-q3",
+    "number": 3,
+    "type": "essay",
+    "stemHtml": "<p>Pada sebuah bidang miring dengan sudut elevasi α, sebuah bola dilemparkan dengan kecepatan v0 ke atas bidang miring dengan sudut β terhadap bidang miring tersebut. Bola tersebut akan bertumbukan naik dengan bidang miring, sampai pada suatu puncak, dan kembali kembali ke bawah. Anggap semua tumbukan elastis sempurna dan percepatan gravitasi g. Tentukan: a. waktu Tk ketika bola menumbuk bidang miring untuk ke-k kalinya! b. berapa kali bola akan bertumbukan dengan bidang miring sebelum mencapai puncak?</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2022-q4",
+    "number": 4,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah balon karet berbentuk bola dengan jari-jari R diisi gas dengan rapat massa gas ρ. Massa balon karet tersebut jika tidak berisi gas sama dengan m. Kedua ujung sebuah tali tak bermassa masing-masing diikat pada beban seberat M serta pada balon tersebut. Ketika balon yang diberi beban M tersebut diterbangkan, ternyata balon tersebut tertahan pada suatu langit-langit miring dengan sudut kemiringan α terhadap horizontal. Asumsikan balon tersebut tetap berbentuk bola berjari-jari R saat tertahan di langit-langit tersebut dan balon tersebut tidak mengalami selip di langit-langit. Asumsikan pula volume beban M jauh lebih kecil dari volume balon. Kerapatan udara sama dengan ρ0. Percepatan gravitasi g ke bawah. Tentukan: a. batasan massa M agar balon tersebut dapat diam tertahan di langit-langit! b. nilai eksplisit batasan M jika diketahui jari-jari balon R= 50 cm, kerapatan udara ρ0 = 1.29 gram/ liter, balon diisi gas helium dengan kerapatan ρ= 0.8 gram/liter, massa kulit balon m= 100 gram, dan sinα= 0.6.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2022-q5",
+    "number": 5,
+    "type": "essay",
+    "stemHtml": "<p>Dua buah balok masing-masing bermassa m dan M terhubung dengan tali melalui sebuah katrol. Balok m berada pada permukaan bidang miring licin dengan sudut kemiringan α= 30°. Katrol berada pada ketinggian H dari puncak bidang miring sehingga tali membentuk sudut θ terhadap permukaan bidang miring (lihat gambar). Posisi balok m dan M terhadap puncak bidang miring masing-masing adalah x dan y sehingga panjang tali adalah L= H+ y+ L1. Abaikan ukuran dari balok dan katrol. Percepatan gravitasi adalah g. a. Tentukan x dan y dinyatakan dalam H, α, θ, dan L! b. Jika pada awalnya balok m berada dalam keadaan diam pada posisi sedemikian rupa sehingga tali membentuk sudut θ0 terhadap permukaan bidang miring, tentukan laju gerak masing-masing balok ketika tali membentuk sudut θ terhadap permukaan bidang miring! Nyatakan jawaban kalian dalam M, m, g, H, α, θ, dan θ0. c. Tentukan percepatan balok m ketika tali membentuk sudut θ terhadap permukaan bidang miring! Nyatakan jawaban kalian dalam M, m, g, H, α, θ, dan θ0.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2022-q6",
+    "number": 6,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah sistem katrol disusun seperti gambar di bawah. Masing-masing katrol berbentuk silinder pejal dengan massa m dan 2m, serta memiliki permukaan yang sangat kasar. Terdapat benda dengan massa 4m yang selalu berorientasi mendatar. Sistem katrol ini dihubungkan ke dua pegas dengan konstanta masing-masing sebesar k dan 2k. Sistem mula-mula berada dalam keadaan setimbang dan semua pegas dalam keadaan rileks. Kemudian benda 4m diberikan impuls ke bawah sehingga seketika memiliki kelajuan v0. Tali pengikat selalu tegang dengan tegangan tali yang bisa bernilai positif maupun negatif, dan benda 4m tidak pernah menyentuh lantai. Abaikan gravitasi pada soal ini, namun anggap segmen tali selalu berorientasi vertikal (selain yang menyentuh busur katrol). a. Tentukan periode osilasi sistem untuk semua mode normal yang ada! Sekarang anggap pegas 2k sangat keras. b. Tentukan perpindahan 4m sebagai fungsi waktu! Ambil positif ke arah bawah. c. Jika jarak awal benda 4m ke tanah adalah H, penentuan nilai maksimum v0 agar benda 4m tidak menyentuh tanah! d. Jika v0 melebihi batas maksimum, tentukan waktu untuk melakukan satu gerakan bolak-balik!</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2022-q7",
+    "number": 7,
+    "type": "essay",
+    "stemHtml": "<p>Apa yang terjadi apabila suatu benda yang elastis menumbuk benda yang tidak elastis? Elastisitas suatu tumbukan biasanya dideskripsikan dengan koefisien restitusi: e= −v2 ′ −v1 ′ , v2 −v1 yang merupakan karakteristik dari interaksi kedua benda yang bertumbukan tersebut. Namun, seringkali koefisien restitusi ditentukan untuk masing-masing benda - misalnya, superball jauh lebih elastis dari bola plastisin. Pada soal ini, kita akan mempelajari bagaimana mencari koefisien restitusi “efektif” tumbukan dari koefisien restitusi masing-masing benda. a. Koefisien restitusi suatu benda biasanya diukur dengan menumbukannya pada benda lain yang jauh lebih pejal dan berat, misalnya dengan lantai. Dengan mengacu pada gambar di atas, asumsi benda bermassa m1 dengan kecepatan v1 dan koefisien pegas k1 menumbuk suatu lantai yang diam dengan koefisien pegas ke yang jauh lebih tinggi dari k1 sehingga tidak terdeformasi sama sekali. Tumbukan ini memiliki koefisien restitusi e1, yang membuat energi mekanik benda m1 berubah dari Ei, menjadi Ef. Carilah faktor η1 = Ef/Ei dan nyatakan dalam e1 dan variabel-variabel massa m1 lainnya (jika ada)! b. Untuk kasus tumbukan soal (a), grafik gaya normal (atau gaya pegas) F terhadap deformasi pegas x untuk massa m1 adalah seperti pada gambar di bawah. Jalur (1) ketika pegas ditekan sampai berhenti maksimum xP dan jalur (2) ketika pegas merenggang kembali. Tentukan estimasi nilai η1 pada grafik tersebut! Catatan: Anda boleh menganggap Ei sebagai energi yang disimpan oleh pegas dan Ef sebagai energi yang dilepaskan dari pegas. c. Suatu benda dengan koefisien restitusi e1 dan konstanta pegas k1 bertumbukan dengan suatu benda lain dengan koefisien restitusi e2 dan konstanta pegas k2. Berapa koefisien restitusi &quot;efektif&quot; ef dari tumbukan tersebut? Petunjuk: Tinjau masing-masing pegas dan cari pengurangan energi mekanik pegasnya. Untuk memudahkan, tinjau dari kerangka pusat massa.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  }
+]

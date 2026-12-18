@@ -1,0 +1,652 @@
+[
+  {
+    "id": "klorofil-kim-osk-2024-q1",
+    "number": 1,
+    "type": "pilgan",
+    "stemHtml": "<p>Seorang mahasiswa diminta untuk membuat 1 L larutan yang mengandung tiga komponen, yaitu glukosa (C6H12O6), asam sitrat (C6H8O7) dan NaCl. Larutan ini harus memenuhi kriteria berikut: (i) mengandung NaCl dengan konsentrasi 585 mg/L; (ii) jumlah mol glukosa dua kali lipat jumlah mol asam sitrat; dan (iii) memiliki tekanan osmosis 7,518 atm. Dengan menganggap asam sitrat sebagai senyawa non elektrolit, massa glukosa dan massa asam sitrat yang diperlukan untuk membuat 1 L larutan ini berturut-turut adalah ... (diketahui massa molar asam sitrat = 192 g/mol dan glukosa = 180 g/mol)</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>34,560 g dan 17,664 g</p>",
+      "<p>15,425 g dan 40,023 g</p>",
+      "<p>17,664 g dan 34,560 g</p>",
+      "<p>40,023 g dan 15,425 g</p>",
+      "<p>34,560 g dan 40,023 g</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q2",
+    "number": 2,
+    "type": "pilgan",
+    "stemHtml": "<p>Larutan NaCl 15% (w/w) memiliki titik beku ‒10,88 oC. Tekanan uap murni air pada 20 oC adalah 18 mmHg. Tekanan uap larutan NaCl 15% (w/w) pada 20 oC adalah ... mmHg. Asumsi larutan NaCl terdisosiasi sempurna (Diketahui Kf air = 1,86 oC/m; massa molar NaCl = 58,5 g/mol).</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>19,28</p>",
+      "<p>10,45</p>",
+      "<p>17,28</p>",
+      "<p>16,29</p>",
+      "<p>17,45</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q3",
+    "number": 3,
+    "type": "pilgan",
+    "stemHtml": "<p>Pembakaran sempurna 3,240 g senyawa non-elektrolit X yang mengandung karbon, hidrogen, dan oksigen menghasilkan 8,150 g CO2 dan 2,500 g air. Senyawa X sebanyak 16,128 g dilarutkan ke dalam 281 g air dan menghasilkan larutan yang memiliki titik beku ‒0,763 oC. Rumus molekul senyawa X adalah ... (diketahui Kf air = 1,86 oC/m)</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>C7H8O3</p>",
+      "<p>C6H6O4</p>",
+      "<p>C9H16O</p>",
+      "<p>C4H12O5</p>",
+      "<p>C8H12O2</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q4",
+    "number": 4,
+    "type": "pilgan",
+    "stemHtml": "<p>Pada 70 oC, larutan jenuh mengandung 32,0 g CuSO4 tiap 100 g larutan. Larutan jenuh sebanyak 335 g didinginkan hingga 0 oC dan diperoleh kristal CuSO4.5H2O. Jika konsentrasi larutan jenuh pada 0 oC adalah 12,5 g CuSO4/100 g larutan, maka massa CuSO4.5H2O yang diperoleh adalah ... (Massa molar Cu = 63,5 g/mol; S = 32 g/mol ; O = 16 g/mol ; H = 1 g/mol).</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>116 g</p>",
+      "<p>130 g</p>",
+      "<p>90 g</p>",
+      "<p>145 g</p>",
+      "<p>108 g</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q5",
+    "number": 5,
+    "type": "pilgan",
+    "stemHtml": "<p>Di antara campuran berikut yang paling mendekati sifat larutan ideal adalah ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>CH3COOH dan H2O</p>",
+      "<p>NH3 dan CH3NH2</p>",
+      "<p>CH3OH dan NH3</p>",
+      "<p>C6H6 dan C6H5CH3</p>",
+      "<p>C6H5OH dan C6H6</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q6",
+    "number": 6,
+    "type": "pilgan",
+    "stemHtml": "<p>Asam kromat merupakan oksidator yang dapat digunakan dalam beberapa reaksi organik. Selain itu, asam kromat juga merupakan salah satu produk samping yang dihasilkan pada proses pelapisan logam. Di dalam air, asam kromat mengalami reaksi kesetimbangan dua tahap, yang masing-masing memiliki nilai Ka1 = 5 dan Ka2 = 1,5 x 10‒6. Bila suatu larutan asam kromat memiliki pH 6,12 maka perbandingan konsentrasi ion kromat dan ion hidrogen kromat adalah ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>1: 2</p>",
+      "<p>2: 3</p>",
+      "<p>3 : 2</p>",
+      "<p>1 : 1</p>",
+      "<p>2: 1</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q7",
+    "number": 7,
+    "type": "pilgan",
+    "stemHtml": "<p>Larutan asam lemah monoprotik X sebanyak 50,00 mL dititrasi oleh larutan NaOH 0,1000 M. Jumlah larutan NaOH yang digunakan untuk mencapai titik ekivalen titrasi sebanyak 39,30 mL. Pada kurva titrasi, setengah titik ekivalen diamati pada pH 4,85. Konsentrasi awal dan nilai Ka untuk asam monoprotik tersebut adalah ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>0,568 M dan 1,40 x 10‒5</p>",
+      "<p>0,127 M dan 1,40 x 10‒5</p>",
+      "<p>0,286 M dan 1,40 x 10‒4</p>",
+      "<p>0,786 M dan 1,40 x 10‒5</p>",
+      "<p>0,131 M dan 1,40 x 10‒4 Senyawa kalsium hipoklorit (Ca(OCl)2) larut baik dalam air, yang digunakan sebagai desinfektan pada kolam renang. Adanya ion hipoklorit maupun asam hipoklorit dalam air kolam tersebut dapat membunuh bakteri. Kelarutan Ca(OCl)2 serta kesetimbangan asam hipoklorit dan ion hipoklorit dalam air sebagai berikut: Ca(OCl)2(s) + 2H2O(l) → 2HClO(aq) + Ca(OH)2(s) HClO(aq) + H2O(l) ⇌ ClO‒(aq) + H3O+(aq) Ka = 3,0 x 10‒8</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q8",
+    "number": 8,
+    "type": "pilgan",
+    "stemHtml": "<p>Kadar ion hipoklorit yang tinggi dapat terdekomposisi oleh cahaya matahari. Oleh karena itu, pH air kolam renang yang direkomendasikan yaitu 7,8. Persentase masing- masing spesi yang terdapat dalam air kolam renang pada kondisi pH tersebut adalah ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>HClO = 65,44% dan ClO- = 34,56%</p>",
+      "<p>HClO = 33,33% dan ClO- = 66,67%</p>",
+      "<p>HClO = 66,67% dan ClO- = 33,33%</p>",
+      "<p>HClO = 34,56% dan ClO- = 65,44%</p>",
+      "<p>HClO = 24,37 % dan ClO- = 75,63%</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q9",
+    "number": 9,
+    "type": "pilgan",
+    "stemHtml": "<p>Di laboratorium tersedia dua larutan asam monoprotik dengan pH yang berbeda, yaitu 4,12 larutan A dan 5,76 larutan B. Sejumlah larutan A ditambahkan ke dalam 528 mL larutan B, sehingga pH larutan menjadi 5,34. Jumlah larutan A yang digunakan sebanyak ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>21 mL</p>",
+      "<p>28 mL</p>",
+      "<p>32 mL</p>",
+      "<p>40 mL</p>",
+      "<p>41 mL</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q10",
+    "number": 10,
+    "type": "pilgan",
+    "stemHtml": "<p>Seorang mahasiswa memerlukan larutan bufer karbonat pH 10,00 untuk mempelajari efek hujan asam pada batuan kapur. Bufer tersebut disiapkan dari campuran padatan Na2CO3 dan NaHCO3, yang dilarutkan dalam air. Jumlah padatan Na2CO3 yang ditambahkan ke dalam 1,5 L larutan NaHCO3 0,20 M untuk menghasilkan larutan bufer tersebut adalah ... (Diketahui H2CO3, Ka1 = 4,3 x 10‒7 dan Ka2 = 5,6 x 10‒11)</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>17,88 g</p>",
+      "<p>26,82 g</p>",
+      "<p>56,55 g</p>",
+      "<p>84,82 g</p>",
+      "<p>89,71 g</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q11",
+    "number": 11,
+    "type": "pilgan",
+    "stemHtml": "<p>Berikut ini merupakan monomer biopolimer, kecuali ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>Asam amino</p>",
+      "<p>Glukosa</p>",
+      "<p>Asam palmitat</p>",
+      "<p>Nukleotida</p>",
+      "<p>Isoprena</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q12",
+    "number": 12,
+    "type": "pilgan",
+    "stemHtml": "<p>Senyawa yang tidak akan memberikan sinyal singlet pada spektrum 1H NMR adalah ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>Etana</p>",
+      "<p>Dietileter</p>",
+      "<p>Dimetil eter</p>",
+      "<p>Aseton</p>",
+      "<p>Etil asetat</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q13",
+    "number": 13,
+    "type": "pilgan",
+    "stemHtml": "<p>Inti-inti berikut dapat memberikan sinyal pada NMR, kecuali ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>1H</p>",
+      "<p>12C</p>",
+      "<p>13C</p>",
+      "<p>19F</p>",
+      "<p>31P</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q14",
+    "number": 14,
+    "type": "pilgan",
+    "stemHtml": "<p>Ketika molekul menyerap energi di daerah UV atau visibel, transisi yang terjadi adalah transisi ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>Vibrasional</p>",
+      "<p>Rotasi</p>",
+      "<p>Elektronik</p>",
+      "<p>Translasi</p>",
+      "<p>Hamburan</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q15",
+    "number": 15,
+    "type": "pilgan",
+    "stemHtml": "<p>Berikut merupakan spektrum IR untuk produk reaksi esterifikasi antara asam asetat dan etanol. Berdasarkan spektrum tersebut, di antara pernyattan berikut yang benar adalah... i. Reaksi esterifikasi berhasil ii. Reaksi esterifikasi tidak berhasil iii. Puncak lebar pada 3000 cm‒1 berkorelasi dengan gugus ‒OH</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>i saja</p>",
+      "<p>ii saja</p>",
+      "<p>iii saja</p>",
+      "<p>i dan iii</p>",
+      "<p>ii dan iii</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q16",
+    "number": 16,
+    "type": "pilgan",
+    "stemHtml": "<p>Ion perak membentuk kompleks Ag(CN)2 dengan nilai Kf = 9,8 x 1021. Jumlah HCN yang dibutuhkan untuk melarutkan 1,00 L endapan AgCl(s) adalah ..... (Ksp AgCl = 1,8 x 10‒10; Ka HCN = 6,2 x 10‒10)</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>0,020 mol</p>",
+      "<p>0,079 mol</p>",
+      "<p>0,260 mol</p>",
+      "<p>1,520 mol</p>",
+      "<p>1,700 mol</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q17",
+    "number": 17,
+    "type": "pilgan",
+    "stemHtml": "<p>Diketahui Ksp BaCrO4 = 1,2 x 10‒10. Volume Na2CrO4 1,5 x 10‒5 M minimum yang harus ditambahkan kedalam larutan 1,00 L Ba(NO3)2 1,5 x 10‒5 M untuk mulai mengendapkan BaCrO4 adalah.......</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>0,53 L</p>",
+      "<p>0,73 L</p>",
+      "<p>1,0 L</p>",
+      "<p>1,2 L</p>",
+      "<p>Larutan Na2CrO4 yang ditambahkan tidak dapat mengendapkan BaCrO4 Metode Winkler dapat digunakan untuk mengukur kadar oksigen terlarut (DO) dalam air. Dalam pH basa, Mn2+ dapat teroksidasi menjadi Mn3+ membentuk endapan berwarna coklat Mn(OH)3 dengan reaksi sebagai berikut : Mn(OH)2(s) + O2(g) + H2O(l) → Mn(OH)3(s) (belum setara) 25,0 mL sampel air sungai diukur kadar oksigen terlarutnya dengan menambahkan Mn2+ berlebih dan menghasilkan endapan berwarna coklat. Endapan direaksikan kembali dengan KI berlebih sehingga teroksidasi menjadi I2 sesuai reaksi KI(aq) + Mn(OH)3(aq) → I2(aq) + Mn(OH)2(s) + KOH(aq) (belum setara). I2 yang dilepaskan dititrasi dengan Na2S2O3 0,001 M dengan reaksi : 2Na2S2O3 (aq) + I2 (aq) → Na2S4O6 (aq) + 2NaI(aq).</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q18",
+    "number": 18,
+    "type": "pilgan",
+    "stemHtml": "<p>Untuk mencapai titik akhir dibutukan 25,0 mL Na2S2O3. Kadar oksigen terlarut dalam sampel air sungai adalah .......</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>0,20 mg/L</p>",
+      "<p>0,80 mg/L</p>",
+      "<p>2,00 mg/L</p>",
+      "<p>4,00 mg/L</p>",
+      "<p>8,00 mg/L</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q19",
+    "number": 19,
+    "type": "pilgan",
+    "stemHtml": "<p>Sulfur yang diperoleh dari hidrolisis 1,00 g sampel rambut dioksidasi menjadi sulfat. Untuk mengendapkan seluruh sulfat dalam larutan dibutuhkan 50 mL BaCl2(aq). Endapan BaSO4(s) disaring, dikeringkan kemudian ditimbang dan diperoleh berat BaSO4 sebanyak 260 mg. Persentase sulfur dalam sampel rambut tersebut adalah .....</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>1,25 %</p>",
+      "<p>3,65%</p>",
+      "<p>4,58 %</p>",
+      "<p>6,77%</p>",
+      "<p>7,50% Perhatikan reaksi di bawah ini yang bersifat eksoterm. 4NH3(g) + 7O2(g) ⇌ 4NO2(g) + 6H2O(g)</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q20",
+    "number": 20,
+    "type": "pilgan",
+    "stemHtml": "<p>Perubahan yang akan meningkatkan jumlah NO2 dalam campuran adalah ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>Meningkatkan temperatur</p>",
+      "<p>Menambahkan gas Ne</p>",
+      "<p>Menambahkan H2O</p>",
+      "<p>Menurunkan volume wadah reaksi</p>",
+      "<p>Menambahkan gas HCl</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q21",
+    "number": 21,
+    "type": "pilgan",
+    "stemHtml": "<p>Larutan jenuh yang akan memiliki konsentrasi Ag+ paling tinggi adalah ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>AgCl (Ksp = 1,8 x 10‒10)</p>",
+      "<p>Ag2CO3 (Ksp = 8,1 x 10‒12)</p>",
+      "<p>Ag3PO4 (Ksp = 1,8 x 10‒18)</p>",
+      "<p>Ag2S (Ksp = 6,0 x 10‒51)</p>",
+      "<p>Ag2CrO4 (Ksp = 1,1 x 10‒12)</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q22",
+    "number": 22,
+    "type": "pilgan",
+    "stemHtml": "<p>Perhatikan 3 reaksi kesetimbangan di bawah ini I. CaCO3(s) ⇌ CaO(s) + CO2(g) K1 II. NH4HS(s) ⇌ NH3(g) + H2S(g) K2 III. NH2COONH4(s) ⇌ 2NH3(g) + CO2(g) K3 Jika pada ketiga reaksi tersebut memiliki tekanan total yang sama sebesar 1 atm pada sat kesetimbangan tercapai, urutan yang benar dari nilai K dari ketiga reaksi tersebut adalah ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>K1 = K2 = K3</p>",
+      "<p>K1 &lt; K2 &lt; K3</p>",
+      "<p>K3 &gt; K1 &gt; K2</p>",
+      "<p>K1 &gt; K2 &gt; K3</p>",
+      "<p>K1 &lt; K3 &lt; K2</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q23",
+    "number": 23,
+    "type": "pilgan",
+    "stemHtml": "<p>Dua buah padatan dalam satu wadah terdekomposisi sesuai dengan reaksi kesetimbangan berikut 1. X(s) ⇌ A(g) + 2B(g); Kp1= 9 x 10‒3 2. Y(s) ⇌ 2B(g) + C(g); Kp2= 4,5 x 10‒3 Tekanan total dari campuran gas dalam wadah tersebut pada saat kesetimbangan adalah ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>0,45 bar</p>",
+      "<p>0,60 bar</p>",
+      "<p>1,20 bar</p>",
+      "<p>4,50 bar</p>",
+      "<p>6,00 bar</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q24",
+    "number": 24,
+    "type": "pilgan",
+    "stemHtml": "<p>Posisi kesetimbangan dari reaksi di bawah ini berada di sebelah kanan. N2H5+ + NH3 ⇌ NH4+ + N2H4 NH3 + HBr ⇌ NH4+ + Br– N2H4 + HBr ⇌ N2H5+ + Br– Berdasarkan informasi tersebut urutan kekuatan asam, urutan yang benar adalah ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>N2H5+ &gt; N2H4 &gt; NH4+</p>",
+      "<p>NH3 &gt; N2H4 &gt; Br–</p>",
+      "<p>N2H5+ &gt; HBr &gt; NH4</p>",
+      "<p>HBr &gt; N2H5+ &gt; NH4+</p>",
+      "<p>N2H5+ &gt; NH4 &gt; HBr</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q25",
+    "number": 25,
+    "type": "pilgan",
+    "stemHtml": "<p>Produk dari tahapan reaksi berikut adalah ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>I</p>",
+      "<p>II</p>",
+      "<p>III</p>",
+      "<p>IV</p>",
+      "<p>V</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q26",
+    "number": 26,
+    "type": "pilgan",
+    "stemHtml": "<p>Produk A yang dihasilkan dari tahapan reaksi berikut adalah ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>I</p>",
+      "<p>II</p>",
+      "<p>III</p>",
+      "<p>IV</p>",
+      "<p>V</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q27",
+    "number": 27,
+    "type": "pilgan",
+    "stemHtml": "<p>Senyawa dengan rumus molekul C5H10O menunjukkan adanya sinyal proton pada spektrum 1H NMR berikut: doublet, δ 1,10 ppm; singlet, δ 2,10 ppm; septet, δ 2,50 ppm. Pada spektrum IR senyawa ini menunjukkan adanya puncak serapan kuat di sekitar 1720 cm‒1. Di antara struktur senyawa di bawah ini yang bersesuaian dengan informasi di atas adalah ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>I</p>",
+      "<p>II</p>",
+      "<p>III</p>",
+      "<p>IV</p>",
+      "<p>V</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q28",
+    "number": 28,
+    "type": "pilgan",
+    "stemHtml": "<p>Produk dari tahapan reaksi berikut adalah ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>I</p>",
+      "<p>II</p>",
+      "<p>III</p>",
+      "<p>IV</p>",
+      "<p>V</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q29",
+    "number": 29,
+    "type": "pilgan",
+    "stemHtml": "<p>Konfigurasi absolut yang tepat untuk senyawa 3-bromo-2-vinilsikloheksanol berikut adalah ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>1S,2R,3S</p>",
+      "<p>1R,2R,3S</p>",
+      "<p>1S,2S,3R</p>",
+      "<p>1R,2S,3S</p>",
+      "<p>1R,2S,3R</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q30",
+    "number": 30,
+    "type": "pilgan",
+    "stemHtml": "<p>Di antara senyawa ion berikut yang memiliki entalpi kisi paling besar adalah ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>MgO</p>",
+      "<p>MgS</p>",
+      "<p>NaF</p>",
+      "<p>NaCl</p>",
+      "<p>NaBr</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q31",
+    "number": 31,
+    "type": "pilgan",
+    "stemHtml": "<p>Di antara urutan kestabilan termal senyawa hidrida unsur golongan 14 berikut mulai dari terendah hingga tertinggi yang paling tepat adalah ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>CH4 &lt; PbH4 &lt; GeH4 &lt; SnH4 &lt; SiH4</p>",
+      "<p>PbH4 &lt; SnH4 &lt; CH4 &lt;GeH4 &lt; SiH4</p>",
+      "<p>PbH4 &lt; SnH4 &lt; GeH4 &lt; SiH4 &lt; CH4</p>",
+      "<p>CH4 &lt; SiH4 &lt; GeH4 &lt; SnH4 &lt; PbH4</p>",
+      "<p>GeH4 &lt; PbH4 &lt; SiH4 &lt; SnH4 &lt; CH4</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q32",
+    "number": 32,
+    "type": "pilgan",
+    "stemHtml": "<p>Di antara unsur golongan 13 berikut yang memiliki bilangan oksidasi +1 yang lebih stabil daripada bilangan oksidasi +3 adalah adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>B</p>",
+      "<p>Al</p>",
+      "<p>Ga</p>",
+      "<p>In</p>",
+      "<p>Tl</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q33",
+    "number": 33,
+    "type": "pilgan",
+    "stemHtml": "<p>Struktur Lewis yang paling stabil untuk senyawa dinitrogen monoksida adalah ... (Keterangan: pasangan elektron bebas tidak digambarkan, semua atom memenuhi aturan oktet Lewis)</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>Struktur 1</p>",
+      "<p>Struktur 2</p>",
+      "<p>Struktur 3</p>",
+      "<p>Struktur 4</p>",
+      "<p>Struktur 5</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q34",
+    "number": 34,
+    "type": "pilgan",
+    "stemHtml": "<p>Asam glutamat merupakan asam amino yang terdapat dalam bahan penyedap rasa (MSG). Struktur asam glutamat bergantung pada pH larutan. Asam glutamat memiliki pKa1 = 2,2; pKa2 = 4,3; dan pKa3 = 9,7. Struktur asam glutamat berikut ditemukan pada pH ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>pH &lt; 4,3</p>",
+      "<p>pH &gt; 9,7</p>",
+      "<p>4,3 &lt; pH &lt; 9,7</p>",
+      "<p>2,2 &lt; pH &lt; 4,3</p>",
+      "<p>Tidak dapat ditentukan</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q35",
+    "number": 35,
+    "type": "pilgan",
+    "stemHtml": "<p>Gambar di bawah ini menunjukkan ketiga orbital p pada suatu atom. Jika sumbu ikatan adalah sumbu-z, maka orbital berwarna biru dapat tumpang tindih (overlap) dengan orbital ... untuk membentuk ikatan ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>orbital dxz, ikatan π</p>",
+      "<p>orbital dz2, ikatan σ</p>",
+      "<p>orbital pz, ikatan σ</p>",
+      "<p>orbital py, ikatan π</p>",
+      "<p>orbital pz, ikatan π</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q36",
+    "number": 36,
+    "type": "pilgan",
+    "stemHtml": "<p>Urutan senyawa-senyawa berikut berdasarkan kenaikan titik didih adalah ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>C3H8 &lt; CH3COCH3 &lt; H2O &lt; C3H7OH</p>",
+      "<p>CH3COCH3 &lt; C3H8 &lt; H2O &lt; C3H7OH</p>",
+      "<p>CH3COCH3 &lt; C3H8 &lt; C3H7OH &lt; H2O</p>",
+      "<p>C3H8 &lt; CH3COCH3 &lt; C3H7OH &lt; H2O</p>",
+      "<p>C3H8 &lt; C3H7OH &lt; CH3COCH3 &lt; H2O Kristal logam X disusun oleh sel satuan seperti pada gambar.</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q37",
+    "number": 37,
+    "type": "pilgan",
+    "stemHtml": "<p>Jumlah atom X dalam sel satuan tersebut adalah ... dan bilangan koordinasi setiap atom X adalah ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>8, 4</p>",
+      "<p>8, 8</p>",
+      "<p>18, 4</p>",
+      "<p>18, 8</p>",
+      "<p>14, 4</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q38",
+    "number": 38,
+    "type": "pilgan",
+    "stemHtml": "<p>Berikut data kinetika reaksi A(aq) + 2B(aq) → C(aq) [A] (mol L‒1) [B] (mol L-1) r0 (mol L‒1 s‒1) 1,46 x 10‒4 2,28 x 10‒5 5,53 x 10‒11 1,66 x 10‒4 1,02 x 10‒5 2,82 x 10‒11 1,83 x 10‒4 3,11 x 10‒5 9,44 x 10‒11 Tetapan laju reaksi tersebut adalah ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>728,62 M‒2 s‒1</p>",
+      "<p>113,78 M‒2 s‒1</p>",
+      "<p>0,1064 M-1 s-1</p>",
+      "<p>0,0166 M-1 s-1</p>",
+      "<p>0,0026 M-1 s-1</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q39",
+    "number": 39,
+    "type": "pilgan",
+    "stemHtml": "<p>Reaksi A(g) → B(g) + C(g) memiliki tetapan laju reaksi sebesar 2,26 x 10‒4 s‒1 pada 320 °C. Tekanan total wadah setelah reaksi berlangsung selama 30 menit adalah 1,2 atm. Derajat disosiasi A saat reaksi berlangsung 30 menit adalah ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>0,33</p>",
+      "<p>0,30</p>",
+      "<p>0,26</p>",
+      "<p>0,20</p>",
+      "<p>0,17</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q40",
+    "number": 40,
+    "type": "pilgan",
+    "stemHtml": "<p>Reaksi A(g) → B(g) memiliki energi pengaktifan sebesar 50,2 kJ/mol. Suhu yang diperlukan agar reaksi berlangsung empat kali lebih cepat dari suhu 25 °C adalah...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>50,1 °C</p>",
+      "<p>46,9 °C</p>",
+      "<p>30,3 °C</p>",
+      "<p>29,4 °C</p>",
+      "<p>26,5 °C Berikut adalah diagram energi reaksi 2A → B + C.</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q41",
+    "number": 41,
+    "type": "pilgan",
+    "stemHtml": "<p>Berdasarkan informasi di atas, pernyataan yang tidak benar mengenai reaksi berikut adalah ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>Tahap penentu laju adalah tahap pertama</p>",
+      "<p>Reaksi tersebut menyerap kalor dari lingkungan</p>",
+      "<p>Hukum laju reaksi tersebut adalah r = k[A]2</p>",
+      "<p>Reaksi berlangsung dalam 2 tahap</p>",
+      "<p>Tahap kedua reaksi tersebut bersifat eksotermik. Diberikan data energi ikat sebagai berikut: Ikatan Energi (kJ) C–H 413 C–C 346 C=C 602 C≡C 839 N–H 391 C–N 288</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q42",
+    "number": 42,
+    "type": "pilgan",
+    "stemHtml": "<p>Jumlah kalor yang menyertai disosiasi molekul etilamina menjadi etilena dan amonia pada fasa gas adalah ... kJ/mol.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>‒366</p>",
+      "<p>‒183</p>",
+      "<p>54</p>",
+      "<p>108</p>",
+      "<p>310</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q43",
+    "number": 43,
+    "type": "pilgan",
+    "stemHtml": "<p>Pernyataan berikut yang tepat mengenai energi ikat adalah ... 1) Energi ikat hanya dapat digunakan pada penentuan panas reaksi untuk reaksi-reaksi dalam fasa gas 2) Energi yang dibutuhkan untuk memutuskan tiga ikatan N-H pada molekul NH3 secara berturut-turut adalah sama karena tiga ikatan N-H tersebut ekivalen 3) Ikatan N-H pada beberapa molekul berbeda seperti NH3 dan CH3NH2 memiliki nilai energi ikat yang sedikit berbeda.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>Hanya 1</p>",
+      "<p>1 dan 2</p>",
+      "<p>1 dan 3</p>",
+      "<p>2 dan 3</p>",
+      "<p>1, 2 dan 3</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q44",
+    "number": 44,
+    "type": "pilgan",
+    "stemHtml": "<p>Tabel berikut menunjukkan tiga senyawa yang berpotensi sebagai bahan bakar alternatif. Urutan senyawa berdasarkan nilai energi pembakaran per satuan volume adalah ... Nama Senyawa Rumus Densitas ΔHC Molekul (g/mL) (kJ/mol) Etanol C2H5-OH 0,789 ‒1367 Nitroetana C2H5-NO2 1,052 ‒1368 Metilhidrazina CH3-NH-NH2 0,874 ‒1307</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>Etanol &lt; nitroetana &lt; metilhidrazina</p>",
+      "<p>Nitroetana &lt; etanol &lt; metilhidrazina</p>",
+      "<p>Nitroetana &lt; metil hidrazina &lt; etanol</p>",
+      "<p>Metilhidrazina &lt; etanol &lt; nitroetana</p>",
+      "<p>Metil hidrazina &lt; nitroetana &lt; etanol</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q45",
+    "number": 45,
+    "type": "pilgan",
+    "stemHtml": "<p>Diberikan data entalpi sebagai berikut: Entalpi kisi MgCl2(s) = +2524 kJ/mol Entalpi pelarutan MgCl2(s) = ‒150 kJ/mol Entalpi hidrasi ion Cl‒(g) = ‒384 kJ/mol Entalpi hidrasi ion Mg2+ adalah ... kJ/mol.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>–2290</p>",
+      "<p>–1990</p>",
+      "<p>–1906</p>",
+      "<p>–1756</p>",
+      "<p>–1606</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q46",
+    "number": 46,
+    "type": "pilgan",
+    "stemHtml": "<p>Sebanyak 2,76 g suatu senyawa CxHyOz dibakar sempurna dalam bom kalorimeter yang memiliki kapasitas panas sebesar 4217 J/oC. Bom kalorimeter direndam dalam 5 L air yang mula-mula memiliki temperatur 23 oC, dan kemudian naik menjadi 25,4 oC karena proses pembakaran. Diketahui kalor jenis air sebesar 4,2 J g‒1 oC‒1 dan kalor pembakaran CxHyOz adalah –3026 kJ/mol. Senyawa CxHyOz yang mungkin adalah ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>C4H8O4</p>",
+      "<p>C6H12O6</p>",
+      "<p>C6H8O6</p>",
+      "<p>C7H6O2</p>",
+      "<p>C7H6O3</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q47",
+    "number": 47,
+    "type": "pilgan",
+    "stemHtml": "<p>Notasi sel standar (elektroda Pt) untuk reaksi berikut: 2Mn3+(aq) + 2I–(aq) → 2Mn2+(aq) + I2(s)</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>Pt(s) | Mn3+(aq), Mn2+(aq) || I–(aq) |I2(s) | Pt(s)</p>",
+      "<p>Pt(s) | I–(aq) |I2(s) || Mn3+(aq), Mn2+(aq) | Pt(s)</p>",
+      "<p>Mn3+(aq) | Pt(s), Mn2+(aq) || I–(aq) | I2(s)|Pt(s)</p>",
+      "<p>Pt(s) | Mn3+(aq), I–(aq) || Mn2+(aq) | I2(s)|Pt(s)</p>",
+      "<p>Mn2+(aq) | Pt(s), Mn3+(aq) || I–(aq) | I2(s)|Pt(s)</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q48",
+    "number": 48,
+    "type": "pilgan",
+    "stemHtml": "<p>Potensial sel standar untuk reaksi berikut, jika Eo Cu2+|Cu = +0,34 V dan Eo Cd2+|Cd = –0,40 V, adalah ... Cu2+(aq) + Cd (s) → Cu (s) + Cd2+(aq)</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>+0,76 V</p>",
+      "<p>+0,74 V</p>",
+      "<p>+0,20 V</p>",
+      "<p>+0,06 V</p>",
+      "<p>–0,06 V</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q49",
+    "number": 49,
+    "type": "pilgan",
+    "stemHtml": "<p>Besarnya pOH dari reaksi berikut jika tekanan O2 adalah 1 atm, suhu 25 oC, konsentrasi Al3+adalah 1,00 M, dan potensial sel terbaca 2,781 V, adalah ... 3O2(g) + 6H2O + 4Al(s) → 4Al3+(aq) + 12OH–(aq) Diketahui: O2(g) + 2H2O + 4e– → 4OH–(aq) Eo = +0,401 V Al3+(aq) → Al(s) + 3e– Eo = –1,66 V</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>12,18</p>",
+      "<p>7,00</p>",
+      "<p>1,01</p>",
+      "<p>2,45</p>",
+      "<p>Tidak dapat ditentukan dari data tersebut</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2024-q50",
+    "number": 50,
+    "type": "pilgan",
+    "stemHtml": "<p>Arus listrik sebesar 1,26 A dilewatkan pada suatu sel elektrolisis yang mengandung larutan asam sulfat selama 7,44 jam. Volume gas H2 yang dihasilkan pada keadaan STP adalah ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>22,4 L</p>",
+      "<p>11,2 L</p>",
+      "<p>3,91 L</p>",
+      "<p>1,95 L</p>",
+      "<p>0,39 L</p>"
+    ]
+  }
+]

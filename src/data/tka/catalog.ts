@@ -54,7 +54,7 @@ export const PILIHAN_SUBJECTS: TkaSubject[] = [
   { id: "sosiologi", group: "pilihan", labelEn: "Sociology", labelId: "Sosiologi", playable: true },
   { id: "geografi", group: "pilihan", labelEn: "Geography", labelId: "Geografi", playable: true },
   { id: "sejarah", group: "pilihan", labelEn: "History", labelId: "Sejarah", playable: true },
-  { id: "antropologi", group: "pilihan", labelEn: "Anthropology", labelId: "Antropologi", playable: false },
+  { id: "antropologi", group: "pilihan", labelEn: "Anthropology", labelId: "Antropologi", playable: true },
   {
     id: "ppkn",
     group: "pilihan",
@@ -67,14 +67,14 @@ export const PILIHAN_SUBJECTS: TkaSubject[] = [
     group: "pilihan",
     labelEn: "Advanced Indonesian",
     labelId: "Bahasa Indonesia Tingkat Lanjut",
-    playable: false,
+    playable: true,
   },
   {
     id: "bahasa_inggris_lanjut",
     group: "pilihan",
     labelEn: "Advanced English",
     labelId: "Bahasa Inggris Tingkat Lanjut",
-    playable: false,
+    playable: true,
   },
   { id: "bahasa_arab", group: "pilihan", labelEn: "Arabic", labelId: "Bahasa Arab", playable: false },
   { id: "bahasa_mandarin", group: "pilihan", labelEn: "Mandarin", labelId: "Bahasa Mandarin", playable: false },
@@ -82,7 +82,7 @@ export const PILIHAN_SUBJECTS: TkaSubject[] = [
   { id: "bahasa_korea", group: "pilihan", labelEn: "Korean", labelId: "Bahasa Korea", playable: false },
   { id: "bahasa_jerman", group: "pilihan", labelEn: "German", labelId: "Bahasa Jerman", playable: false },
   { id: "bahasa_prancis", group: "pilihan", labelEn: "French", labelId: "Bahasa Prancis", playable: false },
-  { id: "informatika", group: "pilihan", labelEn: "Informatics", labelId: "Informatika", playable: false },
+  { id: "informatika", group: "pilihan", labelEn: "Informatics", labelId: "Informatika", playable: true },
 ];
 
 export const GRADE12_WAJIB: TkaSubject[] = [

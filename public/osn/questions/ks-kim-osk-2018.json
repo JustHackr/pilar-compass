@@ -1,0 +1,415 @@
+[
+  {
+    "id": "klorofil-kim-osk-2018-q1",
+    "number": 1,
+    "type": "pilgan",
+    "stemHtml": "<p>Di antara unsur berikut yang memiliki ion dengan muatan +2 dengan konfigurasi elektron 1s2 2s2 2p6 3s2 3p6 3d10 adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>K</p>",
+      "<p>Si</p>",
+      "<p>Zn</p>",
+      "<p>Ca</p>",
+      "<p>Ge</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2018-q2",
+    "number": 2,
+    "type": "pilgan",
+    "stemHtml": "<p>Rumus molekul suatu garam adalah XCl2. Ion X dalam garam ini mempunyai 27 elektron, maka logam X adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>Ni</p>",
+      "<p>Co</p>",
+      "<p>Fe</p>",
+      "<p>Cu</p>",
+      "<p>Zn</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2018-q3",
+    "number": 3,
+    "type": "pilgan",
+    "stemHtml": "<p>Larutan natrium sulfat dapat bereaksi dengan larutan barium klorida sesuai persamaan reaksi yang setara berikut: Na2SO4(aq) + BaCl2(aq)  2NaCl(aq) + BaSO4(s) Seorang siswa mencampurkan larutan yang mengandung 10,0 g Na2SO4 dicampurkan dengan larutan yang mengandung 10,0 g BaCl2, dan diperoleh 12,0 g BaSO4. Persen hasil (rendemen) dari reaksi ini adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>60,0%</p>",
+      "<p>73,1%</p>",
+      "<p>82,4 %</p>",
+      "<p>93,3%</p>",
+      "<p>&gt;100%, karena endapan barium sulfat yang diperoleh masih basah.</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2018-q4",
+    "number": 4,
+    "type": "pilgan",
+    "stemHtml": "<p>Di antara larutan dalam air berikut ini yang mempunyai titik didih paling tinggi adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>1,0 m asam asetat, CH3COOH</p>",
+      "<p>1,0 m asam klorida, HCl</p>",
+      "<p>1,0 m asam sulfat, H2SO4</p>",
+      "<p>1,0 m asam fosfat, H3PO4</p>",
+      "<p>1,0 m glukosa, C6H12O6</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2018-q5",
+    "number": 5,
+    "type": "pilgan",
+    "stemHtml": "<p>Kalor pembentukan timbal(II) karbonat adalah 699 kJ/mol. Persamaan reaksi yang paling tepat untuk proses tersebut adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>Pb(s) + C(s) + O2(g)  PbCO3(s)</p>",
+      "<p>Pb(s) + C(s) + 3/2 O2(g)  PbCO3(s)</p>",
+      "<p>Pb(s) + 2 C(s) + 3 O2(g)  2 PbCO3(s)</p>",
+      "<p>PbCO3(s)  Pb(s) + C(s) + 3/2 O2(g)</p>",
+      "<p>2 PbCO3(s)  2 Pb(s) + 2 C(s) + 3 O2(g) OSK 2018</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2018-q6",
+    "number": 6,
+    "type": "pilgan",
+    "stemHtml": "<p>Di antara larutan garam dengan konsentrasi 0,1 M berikut yang memberikan nilai pH paling tinggi adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>NaCl</p>",
+      "<p>NaNO3</p>",
+      "<p>NaClO4</p>",
+      "<p>NaHSO4</p>",
+      "<p>NaHCO3</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2018-q7",
+    "number": 7,
+    "type": "pilgan",
+    "stemHtml": "<p>Di antara larutan dalam air berikut: i. 0,2 M HF ii. 1,5 M CH3COONa iii. 3,0 M NH4Br iv. 0,5 M NH3 v. 0,85 M FeCl3 yang mempunyai pH di bawah 7,0 adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>i, iii, v</p>",
+      "<p>ii, iv</p>",
+      "<p>i, ii, iii</p>",
+      "<p>hanya i</p>",
+      "<p>tidak ada, semua bersifat basa</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2018-q8",
+    "number": 8,
+    "type": "pilgan",
+    "stemHtml": "<p>Ke dalam larutan HCl 4 M ditambahkan padatan berikut: I. Zn II. Cu III. Na2SO3 IV. Na2SO4 Padatan yang akan menghasilkan gas ketika ditambahkan ke dalam larutan HCl 4 M adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>Hanya I</p>",
+      "<p>Hanya II</p>",
+      "<p>Hanya I dan III</p>",
+      "<p>I , II dan III</p>",
+      "<p>Tidak ada reaksi yang menghasilkan gas</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2018-q9",
+    "number": 9,
+    "type": "pilgan",
+    "stemHtml": "<p>Panjang ikatan OO yang paling pendek terdapat dalam molekul:</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>O2</p>",
+      "<p>O3</p>",
+      "<p>H2O2</p>",
+      "<p>O2F2</p>",
+      "<p>H2S2O8</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2018-q10",
+    "number": 10,
+    "type": "pilgan",
+    "stemHtml": "<p>Berdasarkan teori VSEPR, pasangan molekul/ion yang memiliki geometri segiempat planar adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>NH4 + dan S2O3 2–</p>",
+      "<p>CCl4 dan SiF4</p>",
+      "<p>SO4 2– dan BF4 –</p>",
+      "<p>ICl4 – dan XeO4</p>",
+      "<p>POF3 dan SF4 OSK 2018</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2018-q11",
+    "number": 11,
+    "type": "pilgan",
+    "stemHtml": "<p>Di antara pernyataan di bawah ini yang benar adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>Energi kisi MgF2 lebih kecil dibandingkan MgCl2</p>",
+      "<p>Energi kisi NaCl lebih kecil dibandingkan KCl</p>",
+      "<p>Energi kisi KCl lebih kecil dibandingkan MgCl2</p>",
+      "<p>Energi kisi MgO lebih kecil dibandingkan CaS</p>",
+      "<p>Energi kisi NaF lebih kecil dibandingkan NaCl</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2018-q12",
+    "number": 12,
+    "type": "pilgan",
+    "stemHtml": "<p>Berikut ini diberikan tabel entalpi dissosiasi ikatan (EDI): Ikatan EDI, kJ.mol1 Ikatan EDI, kJ.mol1 H–H 432 O–O 146 O–H 467 O=O 495 Nilai entalpi pembentukan, ∆Hof untuk H2O(g) adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>–934 kJ mol–1</p>",
+      "<p>–858. kJ mol–1</p>",
+      "<p>–510. kJ mol–1</p>",
+      "<p>–429 kJ mol–1</p>",
+      "<p>–255 kJ mol–1</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2018-q13",
+    "number": 13,
+    "type": "pilgan",
+    "stemHtml": "<p>Diketahui energi ikatan: CC = 614 kJ/mol; C Cl = 328 kJ/mol; C C = 348 kJ/mol; Cl Cl = 244 kJ/mol; C H = 413 kJ/mol Perubahan entalpi bagi reaksi berikut adalah H2C=CH2(g) + Cl2(g)  ClH2C CH2Cl(g)</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>31 kJ</p>",
+      "<p>62 kJ</p>",
+      "<p>93 kJ</p>",
+      "<p>124 kJ</p>",
+      "<p>146 kJ</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2018-q14",
+    "number": 14,
+    "type": "pilgan",
+    "stemHtml": "<p>Perhatikan reaksi berikut: A + B + C  D Laju = k[A][B]2 Di antara pernyataan berikut yang tidak meningkatkan laju reaksi adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>Menaikkan konsentrasi A.</p>",
+      "<p>Menaikkan konsentrasi B.</p>",
+      "<p>Menaikkan konsentrasi C</p>",
+      "<p>Menambah katalis kedalam campuran reaksi.</p>",
+      "<p>Temperatur reaksi dinaikkan. OSK 2018</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2018-q15",
+    "number": 15,
+    "type": "pilgan",
+    "stemHtml": "<p>Diberikan data deret aktivitas berikut ini: Ion yang dapat direduksi oleh logam Zn adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>Al dan Mn</p>",
+      "<p>Al3+ dan Mn2+</p>",
+      "<p>Cr3+ dan Fe2+</p>",
+      "<p>Hanya Cr3+</p>",
+      "<p>Hanya Fe2+</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2018-q16",
+    "number": 16,
+    "type": "pilgan",
+    "stemHtml": "<p>Proses hidrometalurgi untuk pemurnian emas melibatkan pembentukan selektif senyawa kompleks emas yang larut dalam air. Spesi yang direduksi dan dioksidasi dalam reaksi berikut adalah 4 Au(s) + CN (aq) + O2(g) + 2 H2O(l)  4 Au(CN)2  (aq) + 4 OH (aq)</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>CN mengalami oksidasi dan Au(s) mengalami reduksi</p>",
+      "<p>Au(s) mengalami oksidasi dan CN mengalami reduksi</p>",
+      "<p>O2 mengalami oksidasi dan Au(s) mengalami reduksi</p>",
+      "<p>Au(s) mengalami oksidasi dan O2 mengalami reduksi</p>",
+      "<p>Reaksi ini bukan reaksi reduksi-oksidasi</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2018-q17",
+    "number": 17,
+    "type": "pilgan",
+    "stemHtml": "<p>Perhatikan reaksi kesetimbangan berikut: 2NOBr(g)  2NO(g) + Br2(g) Keq = 0,064 Pada kesetimbangan, wadah tertutup yang volumenya 1,00 L mengandung 0,030 mol NOBr dan 0,030 mol NO. Jumlah mol Br2 dalam wadah tersebut adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>0,0019</p>",
+      "<p>0,030</p>",
+      "<p>0,064</p>",
+      "<p>0,470</p>",
+      "<p>0,090</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2018-q18",
+    "number": 18,
+    "type": "pilgan",
+    "stemHtml": "<p>Asam lemah HA mempunyai nilai tetapan disosiasi Ka = 1,0 x 107. Di antara pernyataan berikut yang benar untuk larutan 0,30 M HA dalam air adalah i. [A] &lt;&lt; [HA] ii. [H+] = (Ka[HA])1/2 iii. [OH] &gt;&gt; [A]</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>Hanya i</p>",
+      "<p>Hanya ii</p>",
+      "<p>Hanya i dan ii</p>",
+      "<p>Hanya ii dan iii</p>",
+      "<p>Semua betul, i, ii, dan iii OSK 2018</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2018-q19",
+    "number": 19,
+    "type": "pilgan",
+    "stemHtml": "<p>Diketahui nilai Kb NH3 = 1,8 x 105 dan Ka HC2H3O2 = 1,8 x 105. Nilai pH dari larutan amonium asetat, NH4C2H3O2 0,065 M adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>1,19</p>",
+      "<p>2,96</p>",
+      "<p>7,00</p>",
+      "<p>11,06</p>",
+      "<p>12,81</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2018-q20",
+    "number": 20,
+    "type": "pilgan",
+    "stemHtml": "<p>Di antara senyawa berikut ini yang kelarutannya paling besar di dalam air adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>MnS , Ksp = 2,3 × 1013</p>",
+      "<p>CoCO3 , Ksp = 1,0 × 1010</p>",
+      "<p>Fe(OH)2 , Ksp = 7,9 × 1016</p>",
+      "<p>Ag2CrO4 , Ksp = 1,2 × 1012</p>",
+      "<p>Al(OH)3 , Ksp = 1,2 × 1033</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2018-q21",
+    "number": 21,
+    "type": "pilgan",
+    "stemHtml": "<p>Semua senyawa berikut adalah isomer dari siklopentanon, kecuali</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>2-metil siklobutanon</p>",
+      "<p>2-etil sikopropanon</p>",
+      "<p>2,3-dimetil siklopropena</p>",
+      "<p>Metil-siklobutil-eter</p>",
+      "<p>1-pentena-3-on</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2018-q22",
+    "number": 22,
+    "type": "pilgan",
+    "stemHtml": "<p>Konformasi Newman yang benar untuk senyawa di bawah ini adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>Gauche-2-metil pentana</p>",
+      "<p>Gauche-3-metil pentana</p>",
+      "<p>Eclips-4-metil heksana</p>",
+      "<p>Trans-2-metil heksana</p>",
+      "<p>Trans-3-metil heksana</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2018-q23",
+    "number": 23,
+    "type": "pilgan",
+    "stemHtml": "<p>Untuk mendapatkan senyawa jenuh, yaitu senyawa yang tidak memiliki ikatan rangkap, dapat dilakukan reaksi-reaksi berikut, kecuali</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>Hidrogenasi sikloheksena dengan katalis logam</p>",
+      "<p>Reduksi aseton dengan hidrida logam</p>",
+      "<p>Reaksi alkohol dalam larutan asam sulfat pekat</p>",
+      "<p>Adisi asam halida pada propena</p>",
+      "<p>Pembuatan polietilena OSK 2018</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2018-q24",
+    "number": 24,
+    "type": "pilgan",
+    "stemHtml": "<p>Di antara reaksi-reaksi di bawah ini yang tidak dapat digunakan untuk membuat CH3CH2Cl adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>CH2 = CH2 + HCl</p>",
+      "<p>CH2 = CH2Cl + H2</p>",
+      "<p>CH3CH2OH + HCl</p>",
+      "<p>CH3CH2OH + Cl2</p>",
+      "<p>CH3CH2OH + PCl3</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2018-q25",
+    "number": 25,
+    "type": "essay",
+    "stemHtml": "<p>Reaksi substitusi nukleofilik dengan nukleofil ion metoksida (CH3O) dapat berlangsung pada senyawa-senyawa berikut, kecuali</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-kim-osk-2018-q26",
+    "number": 26,
+    "type": "pilgan",
+    "stemHtml": "<p>Jenis reaksi yang paling tepat untuk reaksi di bawah ini adalah C6H6 + Cl2  C6H5Cl + HCl</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>Adisi elektrofilik</p>",
+      "<p>Substitusi elektrofilik aromatik</p>",
+      "<p>Substitusi radikal bebas</p>",
+      "<p>Adisi nukleofilik</p>",
+      "<p>Substitusi nukleofilik</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2018-q27",
+    "number": 27,
+    "type": "pilgan",
+    "stemHtml": "<p>Jika bromoetana direaksikan dengan kalium sianida, dan kemudian hasil reaksinya direduksi, maka produk senyawanya adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>CH3CH2CH2NH2</p>",
+      "<p>CH3CH2NH2</p>",
+      "<p>CH3CH2CH3</p>",
+      "<p>CH3CH2CN</p>",
+      "<p>CH3CH2CH2 CH2NH2 . OSK 2018</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2018-q28",
+    "number": 28,
+    "type": "pilgan",
+    "stemHtml": "<p>Kutu mengeluarkan bebauan untuk menarik sesama jenisnya. Senyawa ini dikenal dengan nama lardolure dan dapat dihidrolisis dengan asam. Struktur dari larddolure adalah sebagai berikut: Senyawa lardolure ini disederhanakan menjadi: Produk yang terjadi apabila lardolure dihidrolisis dengan asam adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>RCH=CH2 + HCOOH</p>",
+      "<p>RCH2CH3 + CO2</p>",
+      "<p>RCH(CH3)CO2H + HCO2H</p>",
+      "<p>RCH(CH3)OH + CO2</p>",
+      "<p>RCH(CH3)OH + HCO2H</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2018-q29",
+    "number": 29,
+    "type": "pilgan",
+    "stemHtml": "<p>Produk yang dihasilkan jika 4-metil-2-heksena direaksikan dengan Cl2 dengan adanya sinar UV adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>5-kloro-3-metil-1-heksena</p>",
+      "<p>4-kloro-3-metil-2-heksena</p>",
+      "<p>5-kloro-4-metil-2-heksena</p>",
+      "<p>2,3-dikloro-4-metil-2-heksena</p>",
+      "<p>4-kloro-4-metil-2-heksena OSK 2018</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2018-q30",
+    "number": 30,
+    "type": "essay",
+    "stemHtml": "<p>Jika senyawa 3-metil-2-pentena direaksikan dengan pereaksi halohidrin (Br2,H2O): produknya selalu menghasilkan senyawa anti (trans). Produk yang paling tepat untuk reaksi di atas adalah OSK 2018 B. Essai</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-kim-osk-2018-q31",
+    "number": 31,
+    "type": "essay",
+    "stemHtml": "<p>Gas Batubara (14 poin) Kombinasi campuran arang dan uap air menghasilkan campuran yang disebut sebagai gas batubara. Gas ini dapat digunakan sebagai bahan bakar atau bahan dasar untuk reaksi lainnya. Persamaan reaksi (belum setara) untuk menghasilkan gas batubara tersebut adalah: C(s) + H2Og) CH4(g) + CO2(g) a. Tuliskan reaksi setara pembentukan gas batubara tersebut. (1 poin) b. Tentukan berapa perubahan entalpi standard (Hreaksi) reaksi pembentukan gas batubara, bila diketahui entalpi standard reaksi: C(s) + H2O(g)  CO(g) + H2(g) H1 = +131,3 kJ CO(g) +H2O(g)  CO2(g) + H2(g) H2 = 41,2 kJ CH4(g) + H2O(g)  3H2(g) +CO(g) H3 = +206,1 kJ (4 poin) c. Apakah reaksi pembentukan gas batubara tersebut eksoterm atau endoterm? (2 poin) d. Bagaimanakah momen dipol (momen dua kutub) dan kepolaran dari molekul CH4 dan CO2? (3 poin) e. Gambarkan struktur titik Lewis molekul CH4 dan CO2. (4 poin)</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-kim-osk-2018-q32",
+    "number": 32,
+    "type": "essay",
+    "stemHtml": "<p>Dekomposisi CuO (16 poin) Pada 1024 oC dalam wadah tertutup, tekanan gas oksigen hasil dekomposisi tembaga(II) oksida, CuO adalah 0,49 atm. Reaksi (belum setara): CuO(s)  Cu2O(s) + O2(g) a. Tuliskan persamaan setara dekomposisi CuO(s). (1 poin) b. Tuliskan pernyataan Kp dan tentukan nilainya. (4 poin) c. Hitunglah fraksi yang terdekomposisi bila 0,16 mol CuO ditempatkan dalam wadah 2L pada temperatur 1024 oC. (6 poin) Bila digunakan sebanyak 1,0 mol sampel dalam wadah 2 L dan temperatur 1024 oC, maka: d. Berapa banyak fraksi CuO yang terurai? (3 poin) e. Berapa jumlah terkecil CuO (mol) yang dapat mengalami kesetimbangan pada volume 2L dan temperatur 1024 oC? (2 poin) OSK 2018</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-kim-osk-2018-q33",
+    "number": 33,
+    "type": "essay",
+    "stemHtml": "<p>Titrasi asam-basa (26 poin) Sebanyak 20,00 mL larutan asam klorida 0,01 M dititrasi dengan larutan natrium hidroksida 0,01 M menggunakan dua jenis indikator yaitu: metil merah (pH 4-6) dan phenolphthalein (pH 8-10). a. Tuliskan reaksi ion (netto) pada titrasi tersebut. (2 poin) b. Hitung pH larutan (2 desimal) saat penambahan penitrasi dengan volume sesuai pada tabel di lembar jawaban dan tuliskan nilai pH hasil perhitungan anda pada tabel tersebut. (10 poin) c. Gambarkan kurva pH larutan terhadap volume penitrasi pada kertas grafik (pada lembar jawaban). (3 poin) d. Dari grafik tersebut, tentukan berapa mL volume penitrasi saat indikator metil merah berubah warna dari merah menjadi tepat kuning? (3 poin) e. Jika digunakan indikator fenolftalein, berapa mL volume penitrasi saat indikator berubah warna dari tidak berwarna menjadi merah? (3 poin) f. Dari data tersebut, indikator mana yang paling akurat untuk titrasi asam-basa tersebut? (2 poin) g. Jika yang dititrasi adalah 20 mL larutan asam lemah HA 0,01 M (pKa = 4,7) dengan natrium hidroksida 0,01 M, indikator mana yang paling akurat? Buktikan dengan perhitungan. (3 poin)</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-kim-osk-2018-q34",
+    "number": 34,
+    "type": "essay",
+    "stemHtml": "<p>– Senyawa Hidrokarbon (14 poin) Sebanyak 0,5 g senyawa hidrokarbon E, C4H6 direaksikan dengan hidrogen dan katalis paladium. Dalam reaksi ini sebanyak 415 cm3 (diukur dalam keadaan STP) hidrogen terpakai. Reaksi senyawa E dengan merkuri(II) sulfat dalam asam sulfat encer menghasilkan senyawa F, C4H8O. Senyawa F memberikan hasil yag positif dalam reaksi iodoform. Polimerisasi senyawa E menghasilkan senyawa aromatik G, C12H18. a. Berapakah perbandingan mol antara senyawa E dengan hidrogen? Reaksi apakah ini? (4 poin) b. Berdasarkan jawaban soal (a) dan pernyataan soal yaitu senyawa E bereaksi dengan merkuri(II)sulfat menghasilkan F, gambarkan struktur senyawa E dan F serta nama IUPAC-nya! (6 poin) c. Tuliskan reaksi polimerisasi E menjadi senyawa aromatik G! (2 poin) d. Gambarkan struktur senyawa G dan nama IUPAC-nya! (2 poin) OSK 2018</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-kim-osk-2018-q35",
+    "number": 35,
+    "type": "essay",
+    "stemHtml": "<p>Senyawa alkil bromida. (14 poin) Suatu senyawa alkil bromida primer A, C4H9Br, bereaksi dengan KOH/alkohol menghasilkan B. Jika senyawa B direaksikan dengan HBr akan menjadi senyawa C yang merupakan isomer dari senyawa A. Senyawa A apabila direaksikan dengan natrium (reaksi Wurtz) akan menjadi D, C8H18. Tentukan struktur senyawa A dan tuliskan persamaan reaksi- reaksinya.  SEMOGA BERHASIL OSK 2018</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  }
+]

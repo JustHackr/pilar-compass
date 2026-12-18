@@ -1,0 +1,82 @@
+[
+  {
+    "id": "toki-osnp2022-q1",
+    "number": 1,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 1</strong></p><p>Tes Seleksi terdiri dari 2 Bagian dan dikerjakan dalam waktu maksimum 180 menit:<br />A. Analitika &amp; Logika: 10 soal isian singkat. Tuliskan jawaban pada kolom jawaban sesuai petunjuk<br />pada soal. Jika jawaban yang diminta merupakan ANGKA tuliskan dengan ANGKA TANPA<br />SATUAN. [Contoh: jawaban bernilai 5 dituliskan dengan angka 5 dan penulisan kata “lima” tidak<br />diperkenankan].<br />B. Problem Solving: 5 cerita yang masing-masing berisi<br />● 3 (tiga) soal, dijawab dengan isian singkat dengan ketentuan seperti pada soal bagian A, dan<br />● 1 (satu) soal, dijawab dengan membuat program menggunakan bahasa pemrograman C/C++.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2022-q2",
+    "number": 2,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 2</strong></p><p>Ujian bersifat closed book. Peserta harus mengerjakan sendiri soal tanpa dibantu oleh pihak lain<br />maupun memanfaatkan perangkat lain ataupun buku/catatan.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2022-q3",
+    "number": 3,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 3</strong></p><p>Periksa kembali kelengkapan berkas soal. Jika berkas Anda tidak lengkap/rusak/cacat/tak terbaca,<br />mintalah kepada panitia untuk penggantian berkas. Nomor dan jumlah halaman tertulis pada setiap<br />lembar.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2022-q4",
+    "number": 4,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 4</strong></p><p>Peserta HANYA diperkenankan membawa tanda pengenal serta peralatan tulis, yaitu: pensil, balpoin,<br />pulpen, serta penghapus ke dalam ruang ujian. Peralatan lain seperti perangkat elektronik dan<br />perangkat komunikasi tidak diperkenankan dibawa ke dalam ruang ujian.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2022-q5",
+    "number": 5,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 5</strong></p><p>Peserta yang melakukan pelanggaran akan dibatalkan dari keikutsertaan test dan dinyatakan gugur.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2022-q6",
+    "number": 6,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 6</strong></p><p>Berkas soal:<br />A. BOLEH digunakan untuk coretan tetapi TIDAK BOLEH dilepas dari bundelnya. Jika bundelan lepas<br />secara tidak disengaja, pengawas diharapkan membundelnya kembali atau diganti dengan<br />berkas baru.<br />B. TIDAK BOLEH dibawa pulang dan panitia setempat harus menghancurkannya atau<br />menyimpannya hingga seluruh provinsi di Indonesia selesai melaksanakan OSN-P ini.</p><p>Bagian A: Analitika/Logika (10 soal)<br />1.</p><p>Pada sebuah toko buah diketahui informasi sebagai berikut:</p><p>Buah</p><p>Jumlah Kalori Per Buah</p><p>Harga Per Buah</p><p>Stok Buah</p><p>Apel</p><p>91 cal</p><p>Rp. 2.360</p><p>3</p><p>Jeruk</p><p>71 cal</p><p>Rp. 2.120</p><p>3</p><p>Pisang</p><p>105 cal</p><p>Rp. 1.890</p><p>5</p><p>Kiwi</p><p>103 cal</p><p>Rp. 3.770</p><p>10</p><p>Mangga</p><p>96 cal</p><p>Rp. 2.870</p><p>5</p><p>Pak Blangkon hanya memiliki uang Rp. 25.000, dan dia ingin membeli masing-masing buah maksimal<br />sebanyak stok yang ada. Berapa jumlah maksimal kalori yang bisa didapatkan oleh Pak Blangkon?<br />{tuliskan jawaban dalam bentuk ANGKA saja}<br />2.</p><p>3.</p><p>4.</p><p>Kwak, Kwik, Kwuk, Kwek, Kwok ditugasi sebagai seorang diplomat. Kwak hanya dapat berbicara bahasa<br />Inggris dan Jerman. Kwik hanya berbicara dalam bahasa Perancis, Jepang, dan Cina. Kwuk hanya dapat<br />berbicara bahasa Jerman. Kwek hanya berbicara dalam bahasa Inggris, Jepang, dan Cina. Kwok hanya<br />dapat berbicara dalam bahasa Perancis dan Jerman. Ada berapa banyak pasangan diplomat yang harus<br />menggunakan penterjemah dalam berkomunikasi? {tuliskan jawaban dalam bentuk ANGKA saja}<br />Kwak menuliskan kata “INFORMATIC” pada kertas berulang kali tanpa dipisahkan spasi. Huruf apa yang<br />ditulis oleh Kwak pada urutan ke-22022 dan ke-32023? {tuliskan jawaban dalam bentuk DUA HURUF<br />KAPITAL tanpa spasi}<br />Pak Dengklek memiliki pekarangan yang berisi 8 kandang yang diberi label A, B, C, D, E, F, G dan H sebagai<br />berikut:</p><p>Tanda panah antara dua kandang (X, Y) menandakan bahwa terdapat jalan setapak yang bisa dilalui dari<br />kandang X ke kandang Y namun tidak sebaliknya. Jika saat ini posisi Pak Dengklek ada di kandang A, dan<br />ingin menuju ke kandang H. Ada berapa rute yang bisa dilalui Pak Dengklek dari kandang A ke kandang H,<br />di mana setiap kandang dapat dikunjungi maksimal satu kali? {tuliskan jawaban dalam bentuk ANGKA<br />saja}</p><p>Bidang Informatika/Komputer</p><p>OSN-P 2022</p><p>5.</p><p>Bebek-bebek</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2022-q7",
+    "number": 7,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 7</strong></p><p>Pak Dengklek akan membentuk sebuah tim yang akan bertanding pada Olimpiade Olahraga Bebek pada<br />cabang Bola Voli. Tim yang dibentuk harus terdiri dari 3 ekor bebek jantan dan 3 ekor bebek betina, yang<br />dipilih dari 6 ekor bebek jantan dengan berat berbeda dan 6 ekor bebek betina dengan berat yang<br />berbeda juga. Dari pengalaman sebelumnya diketahui bahwa semakin berat seekor bebek, maka semakin<br />kuat dalam bertanding. Oleh sebab itu dalam tim yang dibentuk tersebut, Pak Dengklek ingin memastikan<br />bahwa anggota tim hanya boleh mencakup paling banyak satu anggota dengan berat badan paling ringan<br />dari kedua jenis kelamin bebek. Dengan kata lain, bebek jantan paling ringan dan bebek betina paling<br />ringan tidak boleh dipilih sekaligus. Berapa banyak cara untuk menyusun tim tersebut?{tuliskan jawaban<br />dalam bentuk ANGKA saja}</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2022-q8",
+    "number": 8,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 8</strong></p><p>Pak Dengklek ditunjuk menjadi ketua panitia Konser Musik Bebek. Konser akan dilaksanakan pada sebuah<br />gedung pertunjukan berbentuk sektor lingkaran yang terdiri dari 6 baris kursi penonton. Pada baris<br />pertama (baris paling depan) terdiri dari 25 kursi penonton, baris kedua terdiri dari 35 kursi penonton,<br />baris ketiga terdiri dari 50 kursi penonton, baris keempat terdiri dari 70 kursi penonton, baris kelima<br />terdiri 95 kursi penonton, dan baris keenam terdiri dari 125 kursi penonton. Diketahui bahwa harga tiket<br />pada kursi baris paling depan adalah paling mahal dan selisih harga tiket antara dua baris yang<br />berdekatan adalah Rp. 10.000. Jika diasumsikan semua kursi penonton penuh dan Pak Dengklek<br />menginginkan agar diperoleh pemasukan Rp. 22.500.000, berapakah harga tiket pada baris ketiga?<br />{tuliskan jawaban dalam bentuk ANGKA saja, sebagai contoh jika jawaban anda adalah Rp. 30.000<br />maka cukup tulis jawaban 30000}</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2022-q9",
+    "number": 9,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 9</strong></p><p>Kwok sangat menyukai permen dan menyimpan permennya di dalam kotak yang dia miliki. Diketahui<br />bahwa setiap tiga hari sekali, dia pasti akan memakan sebanyak 3 permen atau sebanyak sisa permen<br />yang ada jika jumlahnya kurang dari 3. Setiap satu minggu sekali Pak Dengklek akan membelikan Kwok<br />sebanyak 5 permen baru. Pak Dengklek membelikan permen di pagi hari, dan Kwok selalu makan permen<br />di malam hari sebelum tidur. Jika pada hari ke-1 jumlah permen Kwok ada sebanyak 100 buah, Kwok<br />pertama kali makan permen pada hari ke-3 dan Pak Dengklek pertama kali membelikan permen untuk<br />Kwok pada hari ke-7, pada hari ke berapa paling cepat permen Kwok akan habis?{tuliskan jawaban dalam<br />bentuk ANGKA saja}</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2022-q10",
+    "number": 10,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal 10</strong></p><p>Kwak, Kwik, Kwuk, Kwek dan Kwok masing-masing tinggal di satu kandang berbeda. Kandang Kwuk ada<br />di sebelah utara kandang Kwak. Kandang Kwik bersebelahan dengan kandang Kwak. Kandang kwok<br />terletak paling selatan. Kandang Kwek ada di sebelah tenggara kandang Kwuk. Kandang siapa yang berada<br />di tengah-tengah? {tuliskan jawaban dalam huruf kecil semua }<br />~o Akhir Lembar Soal Bagian A o~</p><p>Bidang Informatika/Komputer</p><p>OSN-P 2022</p><p>Bagian B: Problem Solving (5 Soal Cerita)</p><p>B1. Lampu Hias<br />DESKRIPSI CERITA<br />Pak Dengklek memiliki tiga lampu hias. Setiap lampu akan menyala setiap rentang waktu tertentu selama satu<br />detik kemudian mati lagi. Lampu pertama menyala setiap rentang waktu P detik, lampu kedua menyala setiap<br />rentang waktu Q detik, sedangkan lampu ketiga menyala setiap rentang waktu R detik. Di awal, ketiga lampu<br />tersebut menyala secara bersamaan. Pak Dengklek bertanya-tanya, kapan lagi ketiga lampu tersebut akan<br />menyala bersamaan?<br />PERTANYAAN ISIAN SINGKAT<br />1. Jika diketahui P = 4, Q = 10, dan R = 12, apakah ketiga lampu akan menyala bersamaan pada detik ke<br />3000?<br />Jawaban: ……………. {tuliskan jawaban dalam bentuk YA/TIDAK}<br />2. Jika diketahui P = 1, Q = 2, dan R = 3, kapankah waktu terdekat berikutnya dimana ketiga lampu akan<br />menyala lagi secara bersamaan?<br />Jawaban: ……………. {tuliskan jawaban dalam bentuk ANGKA saja}<br />3. Jika diketahui P = 4, Q = 6, dan R = 9, kapankah waktu terdekat berikutnya dimana ketiga lampu akan<br />menyala lagi secara bersamaan?<br />Jawaban: ……………. {tuliskan jawaban dalam bentuk ANGKA saja}<br />MEMBUAT PROGRAM<br />4. Buatlah program menggunakan bahasa C/C++ sesuai deskripsi cerita di atas untuk menentukan<br />minimal pengantaran dengan ketentuan sebagai berikut:<br />Format Masukan:<br />Baris pertama berisi sebuah tiga buah bilangan P, Q, R. Baris berikutnya berisi sebuah bilangan bulat<br />positif N, menyatakan banyaknya pertanyaan Pak Dengklek. N buah baris berikutnya berisi masing-masing<br />sebuah bilangan bulat positif T, menyatakan waktu dalam detik setelah ketiga lampu dinyalakan.<br />Format Keluaran:<br />N buah baris yang masing-masing berisi string berisi teks YA atau TIDAK (dalam huruf besar) yang<br />menyatakan apakah pada waktu T tersebut, ketiga lampu menyala bersamaan atau tidak.<br />Conto</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  }
+]

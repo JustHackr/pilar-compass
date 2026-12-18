@@ -1,0 +1,176 @@
+[
+  {
+    "id": "toki-osnp2025-q1",
+    "number": 1,
+    "type": "pilgan",
+    "stemHtml": "<p><strong>Soal A1</strong></p><p>Manakah dari 5 pilihan string berikut yang merupakan string cantik OSN-P?</p><p><em>Status kunci jawaban: belum tersedia (unknown) — arsip resmi TOKI.</em></p>",
+    "choices": [
+      "<p>“OSN”</p>",
+      "<p>“SSNOSOPP”</p>",
+      "<p>“OSNPOP”</p>",
+      "<p>“NOWOSP”</p>",
+      "<p>“OSOPP”</p>"
+    ],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2025-q2",
+    "number": 2,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal A2</strong></p><p>BENAR atau SALAH: Diberikan string awal S = “SOPRANOSATPOLPP”, Pak Dengklek dapat membuat<br />sebuah string cantik OSN-P (tidak harus yang terpanjang) yang terdiri atas tepat 3 huruf ‘P’.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2025-q3",
+    "number": 3,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal A3</strong></p><p>Diberikan string awal S = “SOPRANOSATPOLPP”, apa string cantik OSN-P terpanjang yang mungkin<br />dibuat? Jika terdapat lebih dari satu kemungkinan jawaban, pilih yang paling kecil secara leksikograﬁs<br />(muncul paling awal dalam urutan kamus).<br />Tuliskan jawaban dalam bentuk STRING tanpa tanda petik.</p><p>6 studi kasus, 180 menit</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>A<br />String Cantik OSN-P</p><p>Soal Pemrograman<br />Tulislah sebuah program dengan bahasa C++ sesuai deskripsi dengan format dan batasan sebagai<br />berikut. Perhatikan bahwa untuk setiap kasus uji berlaku batasan waktu selama 2 detik dan batasan<br />memori sebanyak 256 MB.</p><p>Masukan<br />Masukan diberikan dalam format berikut:<br />S</p><p>Keluaran<br />Keluarkan sebuah baris berisi sebuah bilangan bulat yang menyatakan panjang string cantik OSN-P<br />terpanjang yang mungkin dibuat. Jika Pak Dengklek tidak dapat membuat sebuah string cantik OSN-P<br />dari string awal S, keluarkan -1.</p><p>Contoh Masukan dan Keluaran<br />Contoh Masukan<br />OSNP<br />INISOPRANOSATPOLPP<br />OSNTINGKATPROVINSI<br />OLIMPIADESAINSNASIONAL</p><p>Contoh Keluaran<br />4<br />9<br />5<br />-1</p><p>Penjelasan Contoh<br />Pada contoh pertama, string awal sudah merupakan string cantik OSN-P sehingga merupakan string<br />cantik OSN-P terpanjang yang mungkin dibuat.<br />Pada contoh kedua, Pak Dengklek dapat menghapus nol atau lebih huruf dari string<br />“INISOPRANOSATPOLPP” untuk membuat sebuah string cantik OSN-P sepanjang 9 huruf. Beberapa<br />kemungkinan hasilnya adalah “NSONOSPPP” dan “NSONOSOPP”.<br />Pada contoh ketiga, string cantik OSN-P terpanjang yang dapat dibuat adalah “OSNNP”.<br />Pada contoh keempat, Pak Dengklek tidak dapat membuatkan Anda string cantik OSN-P apa pun.</p><p>Batasan<br />Untuk seluruh kasus uji berlaku:<br />•<br />•</p><p>1 ≤ |S| ≤ 200.000, dengan |S| menyatakan panjang dari string S.<br />S hanya terdiri dari huruf-huruf kapital ‘A’ hingga ‘Z’.</p><p>Subsoal 1 (Mudah)<br />Pada subsoal ini, untuk seluruh kasus uji berlaku:<br />•</p><p>|S| ≤ 2000</p><p>Subsoal 2 (Sulit)<br />Tidak ada batasan tambahan pada subsoal ini.<br />6 studi kasus, 180 menit</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>B<br />Gudang Penyimpanan Kardus</p><p>B. Gudang Penyimpanan Kardus<br />Deskripsi<br />Pak Dengklek ingin membangun sebuah gudang untuk menyimpan kotak-kotak kardus miliknya.<br />Pak Dengklek memiliki N buah kardus. Setiap kard</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2025-q4",
+    "number": 4,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal B1</strong></p><p>Apabila kardus-kardus Pak Dengklek memiliki panjang 17 satuan dan lebar 8 satuan, berapakah paling<br />banyak kardus yang bisa Pak Dengklek simpan di dalam gudang dengan panjang sisi 45 satuan dengan<br />estetik?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p>6 studi kasus, 180 menit</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>B<br />Gudang Penyimpanan Kardus</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2025-q5",
+    "number": 5,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal B2</strong></p><p>BENAR atau SALAH: Apabila Pak Dengklek dapat menyimpan seluruh kardus di dalam gudang dengan<br />panjang sisi S satuan dengan estetik, maka Pak Dengklek pasti dapat menyimpan seluruh kardus di<br />dalam gudang dengan panjang sisi S + 1 satuan dengan estetik pula.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2025-q6",
+    "number": 6,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal B3</strong></p><p>Apabila Pak Dengklek memiliki 31 kardus dengan panjang 3 satuan dan lebar 1 satuan, maka berapa<br />panjang sisi gudang terkecil sehingga Pak Dengklek dapat menyimpan seluruh kardus dengan estetik?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p>Soal Pemrograman<br />Tulislah sebuah program dengan bahasa C++ sesuai deskripsi dengan format dan batasan sebagai<br />berikut. Perhatikan bahwa untuk setiap kasus uji berlaku batasan waktu selama 2 detik dan batasan<br />memori sebanyak 256 MB.</p><p>Masukan<br />Masukan diberikan dalam format berikut:<br />N P L</p><p>Keluaran<br />Keluarkan sebuah baris berisi sebuah bilangan bulat yang menyatakan panjang sisi gudang terkecil<br />sehingga Pak Dengklek dapat menyimpan seluruh kardus dengan estetik.</p><p>Contoh Masukan dan Keluaran<br />Contoh Masukan<br />17 1 1<br />1000000000000 2000 2000<br />4 2 1<br />1000000000000 4 3</p><p>Contoh Keluaran<br />5<br />2000000000<br />4<br />3464104</p><p>Penjelasan Contoh<br />Pada contoh pertama, meskipun ukuran kardus sangatlah kecil, Pak Dengklek hanya dapat menyimpan<br />paling banyak 16 kardus di dalam sebuah gudang dengan panjang sisi 4 satuan. Sehingga, untuk<br />menyimpan 17 kardus, panjang sisi gudang terkecil yang perlu dibangun adalah 5 satuan.<br />Pada contoh kedua, perhatikan bahwa gudang bisa saja dipenuhi oleh kardus-kardus Pak Dengklek<br />tanpa menyisakan ruang apa pun.<br />Pada contoh ketiga, sebenarnya keempat kardus dapat disimpan di dalam sebuah gudang dengan<br />panjang sisi 3 satuan apabila tidak harus estetik. Jika harus disusun dengan estetik, Pak Dengklek<br />perlu membangun gudang dengan panjang sisi 4 satuan.<br />Pada contoh keempat, perhatikan bahwa Anda perlu berhati-hati dengan overﬂow!<br />6 studi kasus, 180 menit</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>B<br />Gudang Penyimpanan Kardus</p><p>Batasan<br />Untuk seluruh kasus uji berlaku:<br />•<br />•</p><p>1 ≤ N ≤ 1012<br />1 ≤ L ≤ P ≤ 2000</p><p>Subsoal 1 (Mudah)<br />Pada subsoal ini, untuk seluruh kasus uji berlaku:<br />•</p><p>P=L</p><p>Subsoal 2 (Sulit)<br />Tidak ada batasan tambahan pada subsoal ini.</p><p>Peringatan<br />Untuk dapat menjawab pertanyaan ini dengan benar, Anda mungkin perlu menggunakan tipe data long<br />long untuk dapat menyimpan data dengan nilai yang besar. Tipe data int saja mungkin tidak cukup!</p><p>6 studi kasus, 180 menit</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>C<br />Balada Kemasan Telur</p><p>C. B</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2025-q7",
+    "number": 7,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal C1</strong></p><p>Apabila Pak Dengklek pada awalnya memiliki modal uang sebesar 111.111 rupiah, lalu ia memilih tipe<br />telur 7 untuk dibelanjakan, maka berapakah banyak telur yang akan dijual kembali pada akhirnya?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2025-q8",
+    "number": 8,
+    "type": "pilgan",
+    "stemHtml": "<p><strong>Soal C2</strong></p><p>Dari 5 skenario berikut, manakah banyak telur yang menghasilkan banyak kemungkinan kemasan yang<br />paling banyak?</p><p><em>Status kunci jawaban: belum tersedia (unknown) — arsip resmi TOKI.</em></p>",
+    "choices": [
+      "<p>Jika Pak Dengklek menjual kembali 21 × 51 = 10 butir telur</p>",
+      "<p>Jika Pak Dengklek menjual kembali 22 × 52 = 100 butir telur</p>",
+      "<p>Jika Pak Dengklek menjual kembali 22 × 51 = 20 butir telur</p>",
+      "<p>Jika Pak Dengklek menjual kembali 23 × 51 = 40 butir telur</p>",
+      "<p>Jika Pak Dengklek menjual kembali 26 × 50 = 64 butir telur</p>"
+    ],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2025-q9",
+    "number": 9,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal C3</strong></p><p>Apabila Pak Dengklek pada awalnya memiliki modal uang sebesar 45 rupiah, maka tipe telur apakah<br />yang perlu Pak Dengklek pilih agar ketika ia menjual kembali seluruh telurnya, banyak kemungkinan<br />kemasan yang mungkin adalah sebanyak-banyaknya? Jika terdapat lebih dari satu kemungkinan<br />jawaban, pilih yang paling kecil.<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p>Soal Pemrograman<br />Tulislah sebuah program dengan bahasa C++ sesuai deskripsi dengan format dan batasan sebagai<br />berikut. Perhatikan bahwa untuk setiap kasus uji berlaku batasan waktu selama 2 detik dan batasan<br />memori sebanyak 256 MB.</p><p>Masukan<br />Masukan diberikan dalam format berikut:<br />N</p><p>Keluaran<br />Keluarkan sebuah baris berisi sebuah bilangan bulat yang menyatakan tipe telur yang perlu Pak<br />Dengklek pilih agar ketika ia menjual kembali seluruh telurnya, banyak kemungkinan kemasan yang<br />mungkin adalah sebanyak-banyaknya. Jika terdapat lebih dari satu kemungkinan jawaban, pilih yang<br />paling kecil.</p><p>6 studi kasus, 180 menit</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>C<br />Balada Kemasan Telur</p><p>Contoh Masukan dan Keluaran<br />Contoh Masukan<br />18<br />60<br />1000000007</p><p>Contoh Keluaran<br />2<br />3<br />1000000007</p><p>Penjelasan Contoh<br />Pada contoh pertama, untuk dapat membelanjakan seluruh modal uangnya, Pak Dengklek boleh<br />memilih tipe telur 2 atau 3.<br />•</p><p>•</p><p>Apabila Pak Dengklek memilih tipe telur 2, maka Pak Dengklek akan membeli 18 ÷ 2 = 9<br />kemasan yang masing-masing berisi 2 × 2 = 4 telur, sehingga ia akan memiliki 9 × 4 = 36 telur.<br />Saat Pak Dengklek ingin menjual kembali seluruh telurnya, terdapat 9 kemungkinan kemasan<br />yang mungkin: ukuran 1 × 36, 2 × 18, 3 × 12, 4 × 9, 6 × 6, 9 × 4, 12 × 3, 18 × 2, dan 36 × 1.<br />Apabila Pak Dengklek memilih tipe telur 3, maka Pak Dengklek akan membeli 18 ÷ 3 = 6<br />kemasan yang masing-masing berisi 3 × 3 = 9 telur, sehingga ia akan memiliki 6 × 9 = 54 telur.<br />Saat Pak Dengklek ingin menjual kembali seluruh telurnya, terdapat 8 kemungkinan kemasan<br />yang mungkin: ukuran 1 × 54, 2 × 27, 3 × 18, 6 × 9, 9 × 6, 18 × 3, 27 × 2, dan 54 × 1.</p><p>Dengan demikian, untuk mendapatkan kemungkinan kemasan yang paling banyak, Pak Dengklek perlu<br />memilih tipe telur 2.<br />Pada contoh kedua, untuk dapat membelanjakan seluruh modal uangnya, Pak Dengklek b</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2025-q10",
+    "number": 10,
+    "type": "pilgan",
+    "stemHtml": "<p><strong>Soal D1</strong></p><p>Apabila Pak Dengklek hanya boleh melakukan operasi penyembunyian paling banyak 1 kali, manakah<br />dari 5 pilihan string S berikut yang memungkinkan Raja Bebek memborong telur varian Balado paling<br />banyak?</p><p><em>Status kunci jawaban: belum tersedia (unknown) — arsip resmi TOKI.</em></p>",
+    "choices": [
+      "<p>“BBBBB”</p>",
+      "<p>“BBAABBBB”</p>",
+      "<p>“AAAAABBBB”</p>",
+      "<p>“BABBBBBBBBAB”</p>",
+      "<p>“AABBBBAABABBBABBB”</p>"
+    ],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2025-q11",
+    "number": 11,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal D2</strong></p><p>Apabila penataan telur direpresentasikan dengan string “BAABBBAAAABBBBAAABBA”, dengan<br />melakukan operasi penyembunyian paling banyak 2 kali, berapakah banyaknya telur varian Balado<br />terbanyak yang mungkin dapat Raja Bebek borong?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2025-q12",
+    "number": 12,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal D3</strong></p><p>Apabila penataan telur direpresentasikan dengan string “BAABBBAAAABBBBAAABBA”, dengan<br />melakukan operasi penyembunyian paling banyak 3 kali, berapakah banyaknya telur varian Balado<br />terbanyak yang mungkin dapat Raja Bebek borong?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p>Soal Pemrograman<br />Tulislah sebuah program dengan bahasa C++ sesuai deskripsi dengan format dan batasan sebagai<br />berikut. Perhatikan bahwa untuk setiap kasus uji berlaku batasan waktu selama 2 detik dan batasan<br />memori sebanyak 256 MB.</p><p>Masukan<br />Masukan diberikan dalam format berikut:<br />N K<br />S</p><p>Keluaran<br />Keluarkan sebuah baris berisi sebuah bilangan bulat yang menyatakan banyaknya telur varian Balado<br />terbanyak yang mungkin dapat Raja Bebek borong.</p><p>6 studi kasus, 180 menit</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>D<br />Telur Kemasan Balado</p><p>Contoh Masukan dan Keluaran<br />Contoh Masukan<br />14 2<br />BBABAAAABAABBB<br />14 4<br />BBABAAAABAABBB<br />4 1000000000<br />BBBB<br />4 1000000000<br />AAAA</p><p>Contoh Keluaran<br />6<br />7<br />4<br />0</p><p>Penjelasan Contoh<br />Pada contoh pertama, Pak Dengklek dapat melakukan penyembunyian telur seperti pada deskripsi<br />cerita agar Raja Bebek dapat memborong 6 telur varian Balado.<br />Pada contoh kedua, Pak Dengklek dapat melakukan penyembunyian telur sebagai berikut:<br />1. Dari “BBABAAAABAABBB”, sembunyikan telur di posisi 6 hingga 7, tersisa “BBABAABAABBB”.<br />2. Dari “BBABAABAABBB”, sembunyikan telur di posisi 5 hingga 6, menyisakan “BBABBAABBB”.<br />3. Dari “BBABBAABBB”, sembunyikan telur di posisi 3 hingga 3, menyisakan “BBBBAABBB”.<br />4. Dari “BBBBAABBB”, sembunyikan telur di posisi 5 hingga 6, menyisakan “BBBBBBB”.<br />Pada contoh ketiga, karena seluruh telur merupakan varian Balado, Pak Dengklek tidak perlu<br />menyembunyikan telur apa pun.<br />Pada contoh keempat, karena seluruh telur merupakan varian Asli, Pak Dengklek hanya dapat<br />menyembunyikan seluruhnya sehingga Raja Bebek tidak dapat memborong apa pun.</p><p>Batasan<br />Untuk seluruh kasus uji berlaku:<br />•<br />•<br />•</p><p>1 ≤ N ≤ 200.000<br />1 ≤ K ≤ 109<br />S memiliki panjang N dan hanya terdiri dari huruf ‘A’ dan ‘B’.</p><p>Subsoal 1 (Mudah)<br />Pada subsoal ini, untuk seluruh kasus uji berlaku:<br />•<br />•</p><p>N ≤ 16<br />K≤2</p><p>Subsoal 2 (Sulit)<br />Tidak ada batasan tambahan pada subsoal ini.</p><p>6 studi kasus, 180 menit</p><p>Jenjang SMA/Sederajat<br />Bidang Infor</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2025-q13",
+    "number": 13,
+    "type": "pilgan",
+    "stemHtml": "<p><strong>Soal E1</strong></p><p>Apabila Pak Dengklek tidak dapat memangkas bambu-bambunya (dengan kata lain, nilai K = 0) dan<br />setiap ikat bambu harus terdiri dari setidaknya 3 bilah bambu, manakah dari 5 skenario berikut yang<br />memungkinkan Pak Dengklek untuk menjual seluruh bambunya dan dengan banyaknya ikat bambu<br />yang dijual paling banyak?</p><p><em>Status kunci jawaban: belum tersedia (unknown) — arsip resmi TOKI.</em></p>",
+    "choices": [
+      "<p>Pak Dengklek akan menjual 14 bilah bambu dengan panjang [1, 2, 3, 4, 5, 6, 7, 7, 6, 5, 4, 3, 2, 1]</p>",
+      "<p>Pak Dengklek akan menjual 14 bilah bambu dengan panjang [2, 3, 4, 2, 3, 4, 2, 3, 4, 2, 3, 4, 2, 3]</p>",
+      "<p>Pak Dengklek akan menjual 14 bilah bambu dengan panjang [5, 5, 5, 5, 6, 6, 6, 6, 7, 7, 7, 7, 8, 8]</p>",
+      "<p>Pak Dengklek akan menjual 14 bilah bambu dengan panjang [8, 7, 8, 7, 8, 7, 8, 7, 8, 7, 8, 7, 8, 7]</p>",
+      "<p>Pak Dengklek akan menjual 14 bilah bambu dengan panjang [1, 1, 1, 2, 3, 3, 3, 4, 5, 5, 5, 6, 6, 6]</p>"
+    ],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2025-q14",
+    "number": 14,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal E2</strong></p><p>BENAR atau SALAH: Pada kasus-kasus yang memungkinkan Pak Dengklek untuk menjual seluruh<br />bambu, maka untuk memaksimumkan banyaknya ikat bambu yang dapat Pak Dengklek jual, setiap ikat<br />bambu pasti terdiri dari kurang dari 2 × M bilah bambu.<br />6 studi kasus, 180 menit</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>E<br />Tebas Tebang Bambu</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2025-q15",
+    "number": 15,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal E3</strong></p><p>Pak Dengklek akan menjual 18 bilah bambu dengan panjang sebagai berikut:<br />[1, 1, 3, 3, 4, 5, 6, 7, 8, 9, 9, 13, 13, 14, 14, 14, 15, 16]<br />Apabila Pak Dengklek dapat memangkas bambu-bambunya agar panjangnya berkurang paling banyak<br />2 satuan, maka berapakah banyaknya ikat bambu maksimum yang dapat Pak Dengklek jual jika setiap<br />ikat bambu harus terdiri dari setidaknya 3 bilah bambu dan Pak Dengklek harus menjual seluruh<br />bambunya?<br />Jika ternyata Pak Dengklek tidak mungkin menjual seluruh bambunya, jawablah dengan -1.<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p>Soal Pemrograman<br />Tulislah sebuah program dengan bahasa C++ sesuai deskripsi dengan format dan batasan sebagai<br />berikut. Perhatikan bahwa untuk setiap kasus uji berlaku batasan waktu selama 3 detik dan batasan<br />memori sebanyak 256 MB.</p><p>Masukan<br />Masukan diberikan dalam format berikut:<br />N M K<br />A1 A2 … AN</p><p>Keluaran<br />Keluarkan sebuah baris berisi sebuah bilangan bulat yang menyatakan banyaknya ikat bambu<br />maksimum yang dapat Pak Dengklek jual apabila harus menjual seluruh bambunya. Jika Pak Dengklek<br />tidak mungkin menjual seluruh bambunya, keluarkan -1.</p><p>Contoh Masukan dan Keluaran<br />Contoh Masukan<br />9 3 0<br />2 5 3 5 6 5 3 5 2<br />9 3 1<br />2 5 3 5 6 5 3 5 2<br />9 3 3<br />2 5 3 5 6 5 3 5 2</p><p>Contoh Keluaran<br />-1<br />2<br />3</p><p>Penjelasan Contoh<br />Pada contoh pertama, Pak Dengklek tidak dapat memangkas bambu-bambunya. Alhasil, ia hanya<br />dapat membuat 1 ikat bambu saja berisikan 3 atau 4 bilah bambu dengan panjang 5. Namun, Pak<br />Dengklek tidak dapat menjual seluruh bambunya karena bambu-bambu lainnya tidak dapat<br />membentuk ikat bambu. Oleh karena itu, keluarannya adalah -1.</p><p>6 studi kasus, 180 menit</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>E<br />Tebas Tebang Bambu</p><p>Pada contoh kedua, Pak Dengklek dapat memangkas bambu ke-3, ke-5, dan ke-7 sehingga panjang tiap<br />bambu secara berturut-turut menjadi [2, 5, 2, 5, 5, 5, 2, 5, 2]. Pak Dengklek kemudian dapat membuat<br />2 ikat bambu: satu berisikan 4 bilah bambu dengan panjang 2, dan satu lagi berisikan 5 bilah bambu<br />dengan panjang 5. Perhatikan bahwa dengan menjual 2 ikat bambu tersebut, Pak Dengklek akan<br />menjual seluruh bambunya.<br />Pada contoh ketiga, Pak Dengklek bisa saja memangkas bambu ke-2 hingga ke-8 sehingga panjang tiap<br />bambu</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2025-q16",
+    "number": 16,
+    "type": "pilgan",
+    "stemHtml": "<p><strong>Soal F1</strong></p><p>Asumsikan pekarangan Pak Dengklek berukuran 2 baris dan 5 kolom. Manakah dari 5 kondisi hewan di<br />pekarangan berikut yang (mau tidak mau) pasti terjadi perselisihan ketika seluruh hewan pulang ke<br />kandang?</p><p><em>Status kunci jawaban: belum tersedia (unknown) — arsip resmi TOKI.</em></p>",
+    "choices": [
+      "<p>Ayam berada di petak (1, 5) dan bebek berada di petak (2, 1)</p>",
+      "<p>Ayam berada di petak (1, 2) dan bebek berada di petak (1, 4)</p>",
+      "<p>Ayam berada di petak (2, 5) dan bebek berada di petak (2, 4)</p>",
+      "<p>Ayam berada di petak (1, 2) dan bebek berada di petak (2, 4)</p>",
+      "<p>Ayam berada di petak (1, 4) dan bebek berada di petak (1, 2)</p>"
+    ],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2025-q17",
+    "number": 17,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal F2</strong></p><p>Asumsikan pekarangan Pak Dengklek berukuran 2 baris dan 1000 kolom. Diketahui juga bahwa hanya<br />terdapat tepat 1 ekor ayam dan tepat 1 ekor bebek. Apabila pada petak (2, 500) terdapat seekor ayam,<br />maka ada berapa banyak posisi awal bebek yang mungkin tidak mengakibatkan perselisihan ketika<br />kedua hewan pulang ke kandang?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2025-q18",
+    "number": 18,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal F3</strong></p><p>Asumsikan pekarangan Pak Dengklek berukuran 2 baris dan 6 kolom. Diketahui pula bahwa kondisi<br />lahan pekarangan direpresentasikan dengan matriks M berikut:</p><p>6 studi kasus, 180 menit</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>F<br />Kandang Ayam Kandang Bebek</p><p>Apabila terdapat seekor ayam pada pekarangan tersebut di petak (1, 1) lalu juga ada 4 ekor bebek yang<br />memenuhi kolom 5 hingga 6, atau dengan kata lain berada di petak (1, 5), (1, 6), (2, 5), dan (2, 6); maka<br />berapakah total nilai kerisihan paling kecil yang mungkin untuk kelima hewan pulang ke kandang<br />dengan syarat tidak terjadi perselisihan?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p>Soal Pemrograman<br />Tulislah sebuah program dengan bahasa C++ sesuai deskripsi dengan format dan batasan sebagai<br />berikut. Perhatikan bahwa untuk setiap kasus uji berlaku batasan waktu selama 3 detik dan batasan<br />memori sebanyak 256 MB.</p><p>Masukan<br />Masukan diberikan dalam format berikut:<br />N<br />S1<br />S2<br />M1,1 M1,2 … M1,N<br />M2,1 M2,2 … M2,N</p><p>Keluaran<br />Keluarkan sebuah baris berisi sebuah bilangan bulat yang menyatakan total nilai kerisihan paling kecil<br />yang mungkin untuk seluruh hewan pulang ke kandang dengan syarat tidak terjadi perselisihan. Jika<br />ternyata pasti terjadi perselisihan, keluarkan -1.</p><p>6 studi kasus, 180 menit</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>F<br />Kandang Ayam Kandang Bebek</p><p>Contoh Masukan dan Keluaran<br />Contoh Masukan<br />6<br />A.....<br />.B....<br />6 3 2 1 3 7<br />8 5 1 9 1 4<br />6<br />A.....<br />.B..B.<br />6 3 2 1 3 7<br />8 5 1 9 1 4<br />6<br />A.A...<br />.B..B.<br />6 3 2 1 3 7<br />8 5 1 9 1 4<br />6<br />A.A...<br />.A..B.<br />6 3 2 1 3 7<br />8 5 1 9 1 4</p><p>Contoh Keluaran<br />19</p><p>40</p><p>54</p><p>-1</p><p>Penjelasan Contoh<br />Pada contoh pertama, ayam dapat pulang ke kandang dengan hanya bergerak ke kiri sehingga rute yang<br />dilaluinya hanyalah melewati petak (1, 1) dengan nilai kerisihan 6. Untuk bebek, ia dapat pulang ke<br />kandang dengan bergerak ke kiri dua kali sehingga rute yang dilaluinya adalah melewati petak (2, 2) dan<br />(2, 1) dengan nilai kerisihan 5 + 8 = 13. Total nilai kerisihan dari seluruh hewan adalah 6 + 13 = 19.<br />Pada contoh kedua, terdapat seekor bebek tambahan dari contoh pertama. Untuk mendapatkan nilai<br />kerisihan terkecil, bebek tambahan ini secara berturut-turut akan bergerak ke atas, kiri, kiri, bawah, kiri,<br />kiri, d</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  }
+]

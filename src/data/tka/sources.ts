@@ -177,6 +177,42 @@ export const TKA_PAPERS: TkaPaper[] = [
     titleEn: "TKA PPKn SMA 2025 (elective paper)",
     titleId: "SOAL TKA PPKn SMA 2025 Pilihan",
   },
+  {
+    id: "sma-bi-lanjut",
+    track: "12",
+    subjectId: "bahasa_indonesia_lanjut",
+    cluster: "ips",
+    kind: "latihan",
+    titleEn: "TKA Advanced Indonesian SMA 2026 (elective paper)",
+    titleId: "SOAL TKA Bahasa Indonesia Tingkat Lanjut SMA 2026",
+  },
+  {
+    id: "sma-en-lanjut",
+    track: "12",
+    subjectId: "bahasa_inggris_lanjut",
+    cluster: "ips",
+    kind: "latihan",
+    titleEn: "TKA Advanced English SMA 2026 (elective paper)",
+    titleId: "SOAL TKA Bahasa Inggris Tingkat Lanjut SMA 2026",
+  },
+  {
+    id: "sma-antropologi",
+    track: "12",
+    subjectId: "antropologi",
+    cluster: "ips",
+    kind: "latihan",
+    titleEn: "TKA Anthropology SMA 2026 (elective paper)",
+    titleId: "SOAL TKA Antropologi SMA 2026 Pilihan",
+  },
+  {
+    id: "sma-informatika",
+    track: "12",
+    subjectId: "informatika",
+    cluster: "ipa",
+    kind: "latihan",
+    titleEn: "TKA Informatics SMA 2025 (elective paper)",
+    titleId: "SOAL TKA Informatika SMA 2025 Pilihan",
+  },
 ];
 
 export const PILIHAN_IPA_IDS = [
@@ -184,6 +220,7 @@ export const PILIHAN_IPA_IDS = [
   "kimia",
   "biologi",
   "matematika_lanjut",
+  "informatika",
 ] as const;
 
 export const PILIHAN_IPS_IDS = [
@@ -192,6 +229,9 @@ export const PILIHAN_IPS_IDS = [
   "geografi",
   "sejarah",
   "ppkn",
+  "antropologi",
+  "bahasa_indonesia_lanjut",
+  "bahasa_inggris_lanjut",
 ] as const;
 
 export function papersFor(track: TkaTrack, subjectId: string): TkaPaper[] {

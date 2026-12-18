@@ -20,23 +20,32 @@
     "test": "vitest run",
     "osn:scrape": "node scripts/scrape-osn.mjs",
     "materi:scrape": "node scripts/scrape-buku.mjs",
-    "competitions:scrape": "node scripts/scrape-puspresnas.mjs"
+    "competitions:scrape": "node scripts/scrape-puspresnas.mjs",
+    "db:migrate": "tsx src/db/migrate.ts"
   },
   "dependencies": {
+    "better-auth": "^1.7.30",
     "next": "16.2.12",
+    "nodemailer": "^10.6.7",
+    "pg": "^8.23.1",
     "postgres": "^3.4.9",
     "react": "19.2.4",
     "react-dom": "19.2.4",
+    "sanitize-html": "^2.19.0",
     "tesseract.js": "^5.1.1"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
+    "@types/nodemailer": "^8.0.2",
+    "@types/pg": "^8.23.1",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "@types/sanitize-html": "^2.16.2",
     "eslint": "^9",
     "eslint-config-next": "16.2.12",
     "tailwindcss": "^4",
+    "tsx": "^4.23.16",
     "typescript": "^5",
     "vitest": "^4.1.10"
   }

@@ -1,4 +1,5 @@
 import catalogJson from "@/data/osn/generated/catalog.json";
+import extraPapersJson from "@/data/osn/generated/extra-papers.json";
 import { sortPapersByYear } from "@/lib/osn/html";
 import type { TkaTrack } from "@/lib/tka/grade";
 import { canAccessTrack } from "@/lib/tka/grade";
@@ -19,7 +20,8 @@ const catalog = catalogJson as CatalogFile;
 
 export const OSN_SCRAPED_AT = catalog.scrapedAt;
 export const OSN_SUBJECTS: OsnSubject[] = catalog.subjects;
-export const OSN_PAPERS: OsnPaper[] = catalog.papers;
+const extraPapers = (extraPapersJson as { papers: OsnPaper[] }).papers ?? [];
+export const OSN_PAPERS: OsnPaper[] = [...catalog.papers, ...extraPapers];
 
 export function osnLevelTrack(level: OsnLevel): TkaTrack {
   return OSN_LEVELS.find((l) => l.id === level)?.track ?? "12";

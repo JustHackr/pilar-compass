@@ -10,7 +10,6 @@ import {
 } from "react";
 import { usePathname, useRouter } from "next/navigation";
 import { useLocale } from "@/lib/i18n/LocaleContext";
-import { isAdminEmail } from "@/data/spi-classes";
 import { getStoredEmail } from "@/lib/session";
 import { tkaFetchInit } from "@/lib/tka/client";
 import { preferOnboardedMe, tkaGateRedirect } from "@/lib/tka/gate";
@@ -36,15 +35,16 @@ export function useTkaMe() {
   return ctx;
 }
 
-function tkaFinished(email: string, profile: TkaMe["profile"]): boolean {
-  return isAdminEmail(email) || isTkaOnboarded(email) || Boolean(profile?.onboardingCompletedAt);
+function tkaFinished(me: TkaMe): boolean {
+  return me.role === "admin" || isTkaOnboarded(me.email) || Boolean(me.profile?.onboardingCompletedAt);
 }
 
 function keepFinishedMe(email: string, cached: TkaMe | null, server: TkaMe | null): TkaMe {
   const merged = server ? preferOnboardedMe(server, cached) : cached;
   if (merged?.profile?.onboardingCompletedAt) return merged;
   if (cached?.profile?.onboardingCompletedAt) return cached;
-  if (tkaFinished(email, null)) return cached ?? emptyOnboardedMe(email);
+  if (server && server.role === "admin") return server;
+  if (isTkaOnboarded(email)) return cached ?? emptyOnboardedMe(email);
   return merged ?? blankMe(email);
 }
 
@@ -110,42 +110,25 @@ export function TkaGate({
     const server = (await res.json()) as TkaMe;
     if (seq !== loadSeq.current) return;
     let data = keepFinishedMe(email || server.email, cached, server);
-    const cachedAhead =
-      Boolean(cached?.profile?.onboardingCompletedAt) &&
-      ((cached?.monthXp ?? 0) > (server.monthXp ?? 0) ||
-        (cached?.profile?.streakCount ?? 0) > (server.profile?.streakCount ?? 0) ||
-        !server.profile?.onboardingCompletedAt);
-    if (cachedAhead && cached) {
-      if (!server.profile?.onboardingCompletedAt) {
-        await restoreServerProfile(cached);
-      }
-      await fetch(
-        "/api/tka/progress/restore",
-        tkaFetchInit({
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify(cached),
-        }),
-      );
-      if (seq !== loadSeq.current) return;
-      const again = await fetch("/api/tka/me", {
-        ...tkaFetchInit(),
-        cache: "no-store",
-      });
-      if (again.ok) {
-        data = keepFinishedMe(email || server.email, cached, (await again.json()) as TkaMe);
+    if (!server.profile?.onboardingCompletedAt && cached?.profile?.onboardingCompletedAt) {
+      const ok = await restoreServerProfile(cached);
+      if (ok && seq === loadSeq.current) {
+        const again = await fetch("/api/tka/me", {
+          ...tkaFetchInit(),
+          cache: "no-store",
+        });
+        if (again.ok) {
+          data = keepFinishedMe(email || server.email, cached, (await again.json()) as TkaMe);
+        }
       }
     }
     if (data.profile?.onboardingCompletedAt) {
       markTkaOnboarded(data.email);
       writeCachedMe(data);
     }
-    if (tkaFinished(data.email, data.profile) && !data.profile?.onboardingCompletedAt) {
-      data = keepFinishedMe(data.email, cached, data);
-    }
     setMe(data);
     setLoadError(false);
-    if (requireAdmin && !isAdminEmail(data.email)) {
+    if (requireAdmin && data.role !== "admin") {
       setForbidden(true);
       return;
     }
@@ -157,14 +140,14 @@ export function TkaGate({
     void loadMe();
   }, [loadMe]);
 
-  const finished = Boolean(me && tkaFinished(me.email, me.profile));
+  const finished = Boolean(me && tkaFinished(me));
 
   useEffect(() => {
     if (!me || forbidden) return;
     const dest = tkaGateRedirect({
       pathname,
       email: me.email,
-      onboarded: tkaFinished(me.email, me.profile),
+      onboarded: tkaFinished(me),
     });
     if (dest) router.replace(dest);
   }, [forbidden, me, pathname, router]);

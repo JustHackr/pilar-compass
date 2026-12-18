@@ -1,0 +1,51 @@
+[
+  {
+    "id": "klorofil-fis-osp-2018-q1",
+    "number": 1,
+    "type": "essay",
+    "stemHtml": "<p>Pada karnaval malam, sering dijumpai permainan melempar bola memasuki target. Biasanya untuk suatu kecepatan lemparan v0 terdapat dua sudut lemparan di mana bola dapat memasuki target: (i) sudut lemparan yang lebih rendah, dan (ii) sudut lemparan yang lebih tinggi. Anggap target berupa lubang vertikal dan terletak pada koordinat (x, y) dari titik awal lemparan. target v0 y v0 x a. Carilah sudut lemparan (i) dan (ii), nyatakan jawaban Anda dalam kecepatan lemparan v0, koordinat target (x, y), dan percepatan gravitasi g. b. Pengunjung karnaval pada umumnya tidak dapat memperkirakan sudut lemparan dengan baik. Tentukan sudut manakah yang lebih baik, (i) atau (ii)? Anggap pengunjung (biasanya) dapat melempar dengan kecepatan v0 yang konstan. Petunjuk : Cari hubungan antara ketidakpastian sudut pelemparan dθ dengan ketidakpastian dalam posisi bola ketika mengenai target.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2018-q2",
+    "number": 2,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah bidang miring bermassa m1 dengan sudut kemiringan θ yang berada di atas lantai licin ditarik dengan gaya horizontal F yang konstan ke kanan. Panjang sisi horizontal bidang miring adalah L. Di atas sisi miring bidang miring tersebut terdapat balok m2. Seluruh permukaan antara balok dengan bidang miring, serta antara bidang miring dengan lantai bersifat licin. Pada saat awal, bidang miring maupun balok dalam keadaan diam, serta balok berada di ujung atas bidang miring. Percepatan gravitasi g ke bawah. lihat gambar berikut. g m2 licin F m1 θ licin L Tentukan : a. Persamaan gerak untuk bidang miring maupun balok. b. Percepatan bidang miring terhadap lantai. c. Waktu yang diperlukan balok agar sampai di dasar bidang miring. Jln. Mr. Cokrokusumo No.54 RT.015/005, Kel. Cempaka, Kec. Cempaka, Kota Banjarbaru, Kalimantan Selatan, Kode Pos 70733</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2018-q3",
+    "number": 3,
+    "type": "essay",
+    "stemHtml": "<p>Tinjau sebuah batang tipis bermassa m1 dengan panjang 4L yang dapat bergerak bebas di atas bidang horizontal (bidang xy) licin. Batang tipis mula-mula hanya berotasi terhadap pusat massanya O dengan kecepatan sudut ω1 berlawanan arah jarum jam (jika dilihat dari atas). Anggap O adalah pusat koordinat xy. Sebuah partikel bermassa m2 bergerak mendekati batang dengan kecepatan v2 sejajar sumbu y dengan jarak L (pada garis x= −L) ke arah y positif (lihat gambar di bawah). Pada saat tumbukan terjadi, batang membentuk sudut 450 terhadap sumbu x negatif. Sesaat setelah tumbukan, m1 bergerak ke kiri searah sumbu x negatif. Tumbukan bersifat lenting sempurna. a. Tentukan persamaan-persamaan yang memenuhi peristiwa tumbukan. Untuk selanjutnya gunakan kasus khusus m1 = m2 dan v2 = ω1L. b. Tentukan kecepatan m1, kecepatan m2 serta kecepatan sudut m1 setelah tumbukan. 4L ω1 y O x O m1 O v2 L L m2 (kiri) sebelum tumbukan (kanan) sesaat setelah tumbukan</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2018-q4",
+    "number": 4,
+    "type": "essay",
+    "stemHtml": "<p>Dua buah partikel masing-masing bermassa m1 dan m2 dihubungkan dengan pegas tak bermassa (konstanta pegas k) dan bergerak sepanjang busur lingkaran tanpa gesekan berjari-jari R. Percepatan gravitasi g yang mengarah ke bawah. Tentukan kecepatan Jln. Mr. Cokrokusumo No.54 RT.015/005, Kel. Cempaka, Kec. Cempaka, Kota Banjarbaru, Kalimantan Selatan, Kode Pos 70733 sudut mode normal osilasi kecil sistem tersebut. Berikan makna fisis kecepatan sudut tersebut. R m1 k m2</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2018-q5",
+    "number": 5,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah silinder pejal berjari-jari R “digulingkan” pada tangga yang posisinya miring dengan sudut elevasi θ terhadap bidang datar. Jarak antar anak tangga adalah d. Silinder berguling dengan cara menumbuk lalu bertumpu pada sebuah anak tangga. Diketahui gesekan antara anak tangga dan silinder sangat besar. Anak tangga dianggap sebagai batang kecil yang sumbunya menembus bidang gambar secara tegak lurus. Jln. Mr. Cokrokusumo No.54 RT.015/005, Kel. Cempaka, Kec. Cempaka, Kota Banjarbaru, Kalimantan Selatan, Kode Pos 70733 vi R d θ Mula-mula silinder berada antara anak tangga pertama dan kedua teratas, lalu silinder tersebut diberikan kecepatan sebesar vi yang berarah tegak lurus terhadap garis jari-jari yang menuju anak tangga kedua seperti diperlihatkan pada gambar di atas. Tentukan : a. Kecepatan silinder tepat sebelum menumbuk anak tangga ketiga. b. Kecepatan silinder tepat setelah menumbuk anak tangga ketiga. c. Kecepatan minimum vi agar silinder tetap menggelinding terus menerus.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2018-q6",
+    "number": 6,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah cincin kecil terletak pada batang vertikal dikaitkan pada tali tak bermassa dan tidak elastis yang ujung lainnya diikatkan pada bagian atas batang vertikal lain (batang tidak dapat bergerak) seperti tampak pada gambar kiri. Kemudian terdapat cincin identik lain yang dilepaskan dari ujung atas tali sehingga pada suatu saat tertentu kecepatan cincin tersebut adalah vi dan tali sedang membentuk sudut θ terhadap vertikal, seperti tampak pada gambar kanan. Tidak ada gesekan antara tali dengan cincin kanan, begitu juga antara cincin dan batang. Jarak antar kedua batang vertikal adalah d. Ambil acuan sumbu positif ke arah bawah. v1 θ d Jln. Mr. Cokrokusumo No.54 RT.015/005, Kel. Cempaka, Kec. Cempaka, Kota Banjarbaru, Kalimantan Selatan, Kode Pos 70733 Tentukan : a. Hubungan kecepatan cincin kiri dan kanan! (nyatakan dalam θ) b. Percepatan masing-masing cincin dinyatakan dalam d, sudut θ, turunan pertama sudut θ atau ω= dθ/dt dan turunan kedua sudut θ atau α= d2θ/dt2. c. Nilai sudut θ ketika sistem berada dalam posisi kesetimbangan? Tentukan pula jenis kesetimbangannya. Sistem berada dalam keadaan diam di titik setimbangnya. Kemudian sistem diberi sedikit gangguan kecil sehingga berosilasi di sekitar titik setimbangnya. d. Tentukan frekuensi sudut osilasi untuk simpangan sudut kecil di titik setimbangnya.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2018-q7",
+    "number": 7,
+    "type": "essay",
+    "stemHtml": "<p>Pembangkit listrik tenaga surya (PLTS) merupakan salah satu alternatif sumber listrik yang semakin populer belakangan ini. Namun, energi surya tidak tersedia setiap saat (tidak pada malam hari ataupun ketika cuaca mendung). Oleh karena itu, dibutuhkan suatu bentuk penyimpanan energi listrik yang dapat mendistribusikan beban listrik dalam jangka waktu satu ataupun beberapa hari. Pada umumnya, kita menggunakan baterai yang berkapasitas tinggi untuk menyimpan energi surya, tetapi metode ini tidak optimal, karena (i) baterai berkapasitas tinggi tidak murah, untuk membeli baterai berkapasitas 5 kWh (1 kwh = 3,6 × 106 J) diperlukan biaya sekitar Rp. 100 juta, (ii) baterai memiliki massa hidup yang relatif sangat singkat (sekitar 5-10 tahun), dan kinerjanya menurun seiring waktu, dan (iii) baterai tidak begitu ramah lingkungan. Pada soal ini, kita meninjau cara penyimpanan energi alternatif yang mungkin kedengaran agak aneh, tetapi semakin lama semakin banyak orang yang tertarik untuk mengaplikasikannya, yaitu energi potensial. Pada suatu bidang miring yang lapang (misalnya lereng bukit) dengan kemiringan θ= 100, terdapat kereta api (massa satu gerbong kereta m= 105 kg) yang bergerak naik (menyimpan energi) dan turun (mendistribusikan energi). Untuk soal ini, gunakan g= 9,8 m/s2, sin 100 = 0,174, dan cos 100 = 0,985. Jln. Mr. Cokrokusumo No.54 RT.015/005, Kel. Cempaka, Kec. Cempaka, Kota Banjarbaru, Kalimantan Selatan, Kode Pos 70733 Rumah (usage) θ solar cell power storage power consumption sel surya penyimpanan energi konsumsi energi a. Berapa energi potensial yang dimiliki oleh satu gerbong kereta yang telah bergerak naik pada rel sepanjang 1 km? Energi potensial ini ekuivalen dengan berapa banyak baterai 5 kWh yang terisi penuh? b. Tentunya, metode penyimpanan energi ini tidak efektif untuk PLTS skala kecil (satu atau beberapa rumah), karena akan sangat memberatkan pada investasi tetap (seperti pembelian lahan, pembangunan rel dan lokomotif, dan infrastruktur lainnya). Seharusnya sistem ini menggunakan paling minimum 20 gerbong yang bergerak naik dan turun. Apabila rata-rata konsumsi listrik satu rumah adalah 200 W, berapa banyak rumah yang listriknya bisa tersuplai apabila pendistribusian energi (discharge) terjadi dalam tempo satu hari? c. Panel solar berukuran 1 m × 1 m dapat memberikan daya listrik sebesar P= P0 sin (2π Tt) Di mana t adalah waktu sejak terbitnya matahari, T= 1 hari adalah periode rotasi bumi, dan P0 = 200 W adalah daya maksimum panel solar (pada siang hari ketika matahari tepat berada di atas kepala). Berapa banyak panel solar yang harus dipasang untuk menyimpan energi listrik (charge) pada 20 gerbong kereta dalam tempo satu hari? Anggap cuaca tidak pernah mendung. d. Untuk kasus yang lebih realistik, terdapat energi yang hilang (terdisipasi) dari proses konversi energi listrik mekanik dan gesekan pada gerbong kereta terhadap rel. Efisiensi konversi energi listrik (dari panel surya) ke energi gerak kereta adalah η1 = 0,8 dan efisiensi konversi energi gerak kereta ke energi listrik (untuk konsumsi listrik) adalah η2 = 0,9. Koefisien gesek kereta terhadap relnya adalah μ= 0,05. Berapa efisiensi total untuk satu siklus penyimpanan energi listrik (charge) yang dilanjutkan dengan distribusi energi listrik (discharge)?</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  }
+]

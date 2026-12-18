@@ -1,0 +1,414 @@
+[
+  {
+    "id": "klorofil-kim-osn-2020-q1",
+    "number": 1,
+    "type": "pilgan",
+    "stemHtml": "<p>Dalam suasana basa, logam kobalt (Co) dapat mengalami reaksi oksidasi menjadi Co(OH)3 sementara natrium hipoklorit, NaOCl, dapat direduksi menjadi NaCl. Apabila reaksi tersebut disetarakan maka koefisien reaksi kobalt dan NaOCl masing-masing adalah ....</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>2 dan 3</p>",
+      "<p>1 dan 3</p>",
+      "<p>3 dan 2</p>",
+      "<p>1 dan 2</p>",
+      "<p>3 dan 1</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osn-2020-q2",
+    "number": 2,
+    "type": "pilgan",
+    "stemHtml": "<p>Massa CaCl2 yang dibutuhkan untuk membuat 500 mL larutan CaCl2 yang konsentrasinya 0,200 M adalah ....</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>0,100 g</p>",
+      "<p>0,200 g</p>",
+      "<p>5,55 g</p>",
+      "<p>11,1 g</p>",
+      "<p>22,2 g</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osn-2020-q3",
+    "number": 3,
+    "type": "pilgan",
+    "stemHtml": "<p>Di antara kelompok senyawa berikut ini, yang merupakan senyawa ionik adalah ....</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>N2O4, NH3, NH4Cl</p>",
+      "<p>NH4Cl , NaCl, Na2O2</p>",
+      "<p>NF3, (NH4)2SO4, PCl3</p>",
+      "<p>AsH3, AlCl3, PCl3</p>",
+      "<p>NCl3, NaCl, CaC2</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osn-2020-q4",
+    "number": 4,
+    "type": "pilgan",
+    "stemHtml": "<p>Asam sulfat, H2SO4, dibuat dengan mereaksikan 400 g SO2, 175 g O2 dan 125 g H2O. Reaksi berlangsung menurut persamaan reaksi (belum setara) SO2(g) + O2(g) + H2O  H2SO4 Pernyataan yang tidak benar adalah ....</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>Jika reaksi berlangsung sempurna, maka 6,25 mol SO2 berubah menjadi 612,5 g H2SO4</p>",
+      "<p>SO2 merupakan pereaksi pembatas</p>",
+      "<p>Air terdapat dalam jumlah berlebih</p>",
+      "<p>Pada proses ini dihasilkan 700 g H2SO4</p>",
+      "<p>Pada akhir reaksi terdapat sisa oksigen 75 g OSK 2020</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osn-2020-q5",
+    "number": 5,
+    "type": "pilgan",
+    "stemHtml": "<p>Bila nilai Ho untuk reaksi: Mg(s) + Cl2 (g)  2MgCl2(s) adalah –1283,6 kJ, maka entalpi pembentukan standar, fHo, magnesium klorida adalah ....</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>0 kJ/mol</p>",
+      "<p>–321 kJ/mol</p>",
+      "<p>– 641,8 kJ/mol</p>",
+      "<p>1283,6 kJ/mol</p>",
+      "<p>–1283,6 kJ/mol</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osn-2020-q6",
+    "number": 6,
+    "type": "pilgan",
+    "stemHtml": "<p>Berdasarkan data kalor pembentukan H2O(g) = –241,8 kJ/mol, kalor disosiasi H2(g) = +436 kJ/mol, dan kalor disosiasi O2(g) = +498 kJ/mol, maka energi ikatan O–H adalah ....</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>221,6 kJ/mol</p>",
+      "<p>443,2 kJ/mol</p>",
+      "<p>463,4 kJ/mol</p>",
+      "<p>587,9 kJ/mol</p>",
+      "<p>926,8 kJ/mol</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osn-2020-q7",
+    "number": 7,
+    "type": "pilgan",
+    "stemHtml": "<p>Di antara serial bilangan kuantum berikut, yang menjelaskan orbital 4f adalah ....</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>n = 2, l = 0, ml = 0</p>",
+      "<p>n = 3, l = 1, ml = -1</p>",
+      "<p>n = 3, l = 2, ml = -1</p>",
+      "<p>n = 4, l = 2, ml = +1</p>",
+      "<p>n = 4, l = 3, ml = +2</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osn-2020-q8",
+    "number": 8,
+    "type": "pilgan",
+    "stemHtml": "<p>Di antara unsur berikut, yang dapat membentuk ion bermuatan +2 dengan konfigurasi elektron 1s22s22p63s23p6 3d10 adalah ....</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>K</p>",
+      "<p>Si</p>",
+      "<p>Zn</p>",
+      "<p>Ca</p>",
+      "<p>Ge</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osn-2020-q9",
+    "number": 9,
+    "type": "pilgan",
+    "stemHtml": "<p>Di antara molekul atau ion berikut ini: SO3, CO2, NO2 , dan ClO2 , yang isoleketronik adalah ....</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>SO3 dan CO2</p>",
+      "<p>NO2  dan ClO2 </p>",
+      "<p>CO2 dan NO2 </p>",
+      "<p>NO2  dan SO3</p>",
+      "<p>CO2 dan ClO2  OSK 2020</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osn-2020-q10",
+    "number": 10,
+    "type": "pilgan",
+    "stemHtml": "<p>Berdasarakan geometri molekulnya, di antara ion atau molekul berikut yang mempunyai momen dipol paling besar adalah ....</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>NO3 </p>",
+      "<p>SO2</p>",
+      "<p>SiH4</p>",
+      "<p>BF4 </p>",
+      "<p>PCl5</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osn-2020-q11",
+    "number": 11,
+    "type": "pilgan",
+    "stemHtml": "<p>Urutan yang benar mengenai peningkatan ukuran radius ion Na+, Mg2+, dan Al3+ adalah ....</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>Na+ &lt; Mg2+ &lt; Al3+</p>",
+      "<p>Mg2+ &lt; Al3+ &lt; Na+</p>",
+      "<p>Al3+ &lt; Na+ &lt; Mg2+</p>",
+      "<p>Al3+ &lt; Mg2+ &lt; Na+</p>",
+      "<p>Na+ &lt; Al3+ &lt; Mg2+</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osn-2020-q12",
+    "number": 12,
+    "type": "pilgan",
+    "stemHtml": "<p>Di antara senyawa ion berikut, yang mempunyai energi kisi paling kecil adalah ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>NaI</p>",
+      "<p>LiF</p>",
+      "<p>KBr</p>",
+      "<p>NaCl</p>",
+      "<p>CsI</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osn-2020-q13",
+    "number": 13,
+    "type": "pilgan",
+    "stemHtml": "<p>Jenis orbital hibrid atom C yang diberi tanda pada senyawa berikut ini adalah .... Atom C ke 1 2 3 4</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>sp2 sp3 sp sp2</p>",
+      "<p>sp sp3 sp sp</p>",
+      "<p>sp sp3 sp2 sp</p>",
+      "<p>sp2 sp3 sp2 sp</p>",
+      "<p>sp3 sp3 sp sp2 OSK 2020</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osn-2020-q14",
+    "number": 14,
+    "type": "pilgan",
+    "stemHtml": "<p>Pada 298 K, perubahan entalpi pembentukan standar dan perubahan entropi standar dari reaksi berikut : C(s) + 1⁄2O2(g) + 2H2(g) ⇌ CH3OH(g) berturut-turut adalah –205 kJ/mol dan 240 J/mol.K. Maka nilai ln Kp untuk reaksi tersebut adalah ....</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>28,9</p>",
+      "<p>53,9</p>",
+      "<p>111,6</p>",
+      "<p>133,5</p>",
+      "<p>2931,6</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osn-2020-q15",
+    "number": 15,
+    "type": "pilgan",
+    "stemHtml": "<p>Perhatikanlah grafik energi reaksi hipotetis berikut : A + B  C + D, Nilai energi yang mengalami perubahan bila ditambahkan katalis adalah ....</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>Hanya I</p>",
+      "<p>Hanya II</p>",
+      "<p>I dan II</p>",
+      "<p>I dan III</p>",
+      "<p>I, II, dan III</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osn-2020-q16",
+    "number": 16,
+    "type": "pilgan",
+    "stemHtml": "<p>Perhatikan reaksi kesetimbangan hipotetis berikut ini: A(g) + 2B (g) ⇌ 3C (g) + D(g) Sebanyak 5 mol A dan 3 mol B ditempatkan dalam suatu wadah dan kemudian didiamkan. Setelah terjadi kesetimbangan, ternyata terdapat 1 mol B. Jumlah mol A, C dan D pada kesetimbangan adalah ....</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>1,0 mol A, 3,0 mol C, 1,0 mol D</p>",
+      "<p>4,0 mol A, 3,0 mol C, 1,0 mol D</p>",
+      "<p>1,0 mol A, 6,0 mol C, 1,0 mol D</p>",
+      "<p>3,0 mol A, 2,0 mol C, 2,0 mol D</p>",
+      "<p>4,0 mol A, 3,0 mol C, 4,0 mol D OSK 2020</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osn-2020-q17",
+    "number": 17,
+    "type": "pilgan",
+    "stemHtml": "<p>Senyawa aktif dalam aspirin adalah asam asetilsalisilat, HC9H7O4, yang mempunyai nilai tetapan kesetimbangan asam, Ka 3,3  104. Agar larutan mempunyai pH 3,0, maka perbandingan konsentrasi ion asetilsalisilat terhadap asam asetilsalisilat dalam larutan haruslah sama dengan ....</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>0,03</p>",
+      "<p>0,13</p>",
+      "<p>0,23</p>",
+      "<p>0,33</p>",
+      "<p>0,43</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osn-2020-q18",
+    "number": 18,
+    "type": "pilgan",
+    "stemHtml": "<p>Larutan Fe(NO3)3 dielektrolisis dengan elektroda platina hingga diperoleh endapan besi seberat 24,2 g. Pada elektrolisis ini, volume gas yang dihasilkan pada suhu 0 C dan tekanan 1 atmosfer adalah ....</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>1,68 L</p>",
+      "<p>2,24 L</p>",
+      "<p>3,36 L</p>",
+      "<p>4,48 L</p>",
+      "<p>7,26 L</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osn-2020-q19",
+    "number": 19,
+    "type": "pilgan",
+    "stemHtml": "<p>Hasil kali kelarutan MgF2 dalam air murni adalah 7,4  1011. Hasil kali kelarutan MgF2 dalam larutan NaF 0,1 M adalah ....</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>7,4  109 M</p>",
+      "<p>7,4  103 M</p>",
+      "<p>7,4  1015 M</p>",
+      "<p>2,6  104 M</p>",
+      "<p>2,6  109 M</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osn-2020-q20",
+    "number": 20,
+    "type": "pilgan",
+    "stemHtml": "<p>Elektrolisis umum digunakan untuk mendapatkan logam murni dari ion-ionnya. Suatu percobaan dilakukan dengan memberikan arus sebesar 3 A selama 2 jam terhadap larutan ion logam X yang memiliki muatan +2. Di akhir percobaan, diperoleh logam X sebanyak 7,11 g. Logam X tersebut adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>Ba</p>",
+      "<p>Ni</p>",
+      "<p>Sr</p>",
+      "<p>Cu</p>",
+      "<p>Zn</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osn-2020-q21",
+    "number": 21,
+    "type": "pilgan",
+    "stemHtml": "<p>Kelarutan molar magnesium hidroksida (Ksp = 8 x 1012) dalam suatu larutan penyangga dengan pH = 11 adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>1,7 x 104 M</p>",
+      "<p>1,0 x 1011 M</p>",
+      "<p>8,0 x 1012 M</p>",
+      "<p>8,0 x 109 M</p>",
+      "<p>8,0 x 106 M OSK 2020</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osn-2020-q22",
+    "number": 22,
+    "type": "pilgan",
+    "stemHtml": "<p>Tatanama yang paling tepat untuk senyawa organik berikut adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>(E)-1-sikloheksilbut-2-en-1-ol</p>",
+      "<p>(Z)-1-sikloheksilbut-2-en-1-ol</p>",
+      "<p>(E)-4-sikloheksil-4-ol-but-2-ena</p>",
+      "<p>(Z)-4-sikloheksil-4-ol-but-2-ena</p>",
+      "<p>((Z)-1-ol-but-2-enil)sikloheksana</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osn-2020-q23",
+    "number": 23,
+    "type": "pilgan",
+    "stemHtml": "<p>Urutan keasaman senyawa turunan asam asetat berikut mulai dari yang paling asam adalah ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>I &gt; II &gt; III</p>",
+      "<p>I &gt; III &gt; II</p>",
+      "<p>II &gt; III &gt; I</p>",
+      "<p>II &gt; I &gt; III</p>",
+      "<p>III &gt; II &gt; I</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osn-2020-q24",
+    "number": 24,
+    "type": "pilgan",
+    "stemHtml": "<p>Di antara oksidator di bawah ini yang paling sesuai digunakan untuk mengoksidasi senyawa propena menjadi 1,2-propanadiol, adalah .... I. KMnO4(dingin) II. KMnO4(panas) III. Ozon (O3) IV. OsO4</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>I, dan II</p>",
+      "<p>I dan IV</p>",
+      "<p>Hanya III</p>",
+      "<p>III dan IV</p>",
+      "<p>Hanya II OSK 2020</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osn-2020-q25",
+    "number": 25,
+    "type": "pilgan",
+    "stemHtml": "<p>Pernyataan yang tidak benar mengenai senyawa berikut adalah ....</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>Mempunyai delapan ikatan σ-antar atom karbon dan empat ikatan rangkap dua yang terkonjugasi.</p>",
+      "<p>Nama senyawa tersebut adalah 4-vinil-1,3,5-heptatriena.</p>",
+      "<p>Dapat mengikat delapan atom klor jika direaksikan dengan Cl2/CCl4 berlebih.</p>",
+      "<p>Mempunyai empat ikatan π (pi) dengan nama 4-propenil-1,3,5- heksatriena</p>",
+      "<p>Mempunyai delapan ikatan σ-antar atom karbon, dapat mengalami reaksi adisi elektrofilik jika direaksikan dengan larutan HBr dalam air.</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osn-2020-q26",
+    "number": 26,
+    "type": "pilgan",
+    "stemHtml": "<p>Toluena dapat mengalami reaksi substitusi elektrofilik. Di antara kelima pereaksi di bawah ini yang akan menghasilkan produk pada posisi orto dan para toluena adalah ....</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>CH3MgBr</p>",
+      "<p>CH3COCl, FeCl3</p>",
+      "<p>Zn(Hg), HCl, H2O</p>",
+      "<p>H2N-NH2</p>",
+      "<p>KMnO4, H2O</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osn-2020-q27",
+    "number": 27,
+    "type": "pilgan",
+    "stemHtml": "<p>Di antara pereaksi di bawah ini yang dapat digunakan untuk membedakan antara fenol dan asam benzoat adalah ....</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>CH3Cl, FeCl3</p>",
+      "<p>HNO3. H2SO4</p>",
+      "<p>CH3COCl, FeCl3</p>",
+      "<p>Cl2, FeCl3</p>",
+      "<p>NaHCO3 OSK 2020</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osn-2020-q28",
+    "number": 28,
+    "type": "pilgan",
+    "stemHtml": "<p>Pereaksi I dan II yang paling tepat digunakan pada tahapan reaksi di bawah ini Adalah .... Pereaksi I Pereaksi II</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>KCN. H2O KMnO4</p>",
+      "<p>HCN K2Cr2O7</p>",
+      "<p>HCN H+, H2O</p>",
+      "<p>HCN KMnO4</p>",
+      "<p>NaCN H2O</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osn-2020-q29",
+    "number": 29,
+    "type": "pilgan",
+    "stemHtml": "<p>Senyawa trikloretena banyak dipakai sebagai bahan pembersih, di antara pereaksi berikut yang ketika bereaksi dengan trikloretena dapat menghasilkan senyawa yang mempunyai satu atom karbon yang asimetris adalah ...</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>Br2</p>",
+      "<p>H2</p>",
+      "<p>HCl</p>",
+      "<p>NaOH.</p>",
+      "<p>NaCN</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osn-2020-q30",
+    "number": 30,
+    "type": "essay",
+    "stemHtml": "<p>Di antara pereaksi berikut yang paling tepat untuk mensintesis etana dari etil alkohol seperti pada tahapan reaksi berikut adalah .... Pereaksi I II III</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-kim-osn-2020-q31",
+    "number": 31,
+    "type": "essay",
+    "stemHtml": "<p>Reaksi Kalium Karbonat dan Kalsium NItrat (32 poin) Seorang siswa melakukan eksperimen 262,2 g kalium karbonat dilarutkan dalam air sampai volume 500 mL. kemudian dalam wadah lain ia melarutkan 442,8 g kalsium nitrat dalam air sampai volume 500 mL. Kemudian kedua larutan tersebut dicampurkan sampai terbentuk padatan putih. Endapan ini dipisahkan dari larutannya, dicuci, dikeringkan dan ditimbang. a. Tuliskan persamaan reaksi setara untuk pencampuran kedua larutan tersebut [2] b. Hitung berapa massa padatan putih (dalam gram) yang terbentuk. [3] c. Jika filtrat hasil pencampuran tersebut diuapkan sampai kering, diperoleh padatan putih lain yang terdiri dari dua senyawa. Tuliskan rumus kimia kedua senyawa dalam campuran padatan putih tersebut dan beri penjelasan yang sesuai [4] d. Hitung massa masing-masing senyawa dalam padatan hasil pengeringan filtrat tersebut. [6] e. Tuliskan dua persamaan reaksi ionisasi larutan kalium karbonat dalam air. Hitung pH larutan kalium karbonat 0,1 M. Diketahui nilai Ka1 = 4,3 x 107 dan Ka2 = 4,8 x 1012 untuk asam karbonat, dan Kw = 1,0 x 1014. Simpulkan apakah larutan kaliumkarbonat 0,1 M bersifat asam? [9] f. Dari diagram berikut, diketahui M = kalsium, identifikasikan senyawa A, B, C, D dan tuliskan 4 persamaan reaksi setara pembentukan senyawa tersebut. [8]</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-kim-osn-2020-q32",
+    "number": 32,
+    "type": "essay",
+    "stemHtml": "<p>Reaksi Aluminium Karbida dengan Air (12 poin) Gas metana dapat dihasilkan dari reaksi antara aluminum karbida (Al4C3) dengan air. Produk lain dari reaksi ini selain gas metana adalah alumunium hidroksida. a. Tuliskan persamaan reaksi pembentukan gas metana dari aluminum karbida, lengkap dengan fasanya (s, l, g atau aq). [2] b. Sebanyak 20 g aluminum karbida direaksikan dengan 100 mL air (kerapatan air = 1 g/mL). Tentukan volume gas metana (dalam L) yang dihasilkan pada suhu 25 oC dan 1 atm (asumsi gas metana adalah gas ideal). [4] c. Tentukan persen hasil dari reaksi pada sub soal (c), jika pada percobaan dihasilkan sebanyak 5,00 g metana. [3] d. Senyawa aluminum karbida merupakan senyawa kovalen. Gambarkan struktur Lewis Al4C3. (hint: struktur berbentuk rantai dan berselang seling) [3] OSK 2020</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-kim-osn-2020-q33",
+    "number": 33,
+    "type": "essay",
+    "stemHtml": "<p>Fosgen (18 poin) Fosgen adalah bahan kimia beracun yang digunakan pada perang dunia pertama. Gas ini dapat disintesa dengan mereaksikan gas CO dan gas Cl2 sesuai reaksi: CO(g) + Cl2(g)  COCl2(g) a. Tuliskanlah struktur titik Lewis molekul COCl2. [3] b. Berdasarkan tabel entalpi ikatan berikut ini, perkirakanlah kalor reaksi (rH) untuk pembentukan gas fosgen. [5] Jenis Ikatan Energi Ikatan (kJ/mol) C─C 360 C=O 750 CΞC 1070 C─Cl 330 Cl─Cl 240 c. Tentukanlah apakah reaksinya eksotermis atau endotermis. [2] Bila dipanaskan pada 600 oC, gas fosgen akan terdisosiasi dan komposisi sistem tersebut setelah tercapai kesetimbangan akan membentuk kesetimbangan sebagai berikut: COCl2 (g) ⇌ CO(g) + Cl2(g) Kp = 0,0041 pada 600 K Bila pada awalnya dalam wadah tertutup terdapat gas fosgen dengan tekanan 0,124 atm, maka: d. Tentukanlah tekanan parsial masing masing gas pada sistem tersebut tersebut setelah tercapai kesetimbangan pada 600 oC. [8]</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-kim-osn-2020-q34",
+    "number": 34,
+    "type": "essay",
+    "stemHtml": "<p>Reaksi Senyawa Alkil Bromida (20 poin) Jika senyawa alkil bromida primer A, C4H9Br direaksikan dengan larutan KOH/alkohol panas, maka akan menghasilkan senyawa B. Senyawa B jika direaksikan dengan hidrogen bromida akan menjadi senyawa C yang merupakan isomer senyawa A. Senyawa A apabila direaksikan dengan natrium akan menjadi senyawa D, C8H18. Senyawa D ini berbeda strukturnya dengan senyawa E yang terbentuk ketika n- butilbromida direaksikan dengan natrium. Tentukan semua struktur molekul mulai dari senyawa A hingga E bersama persamaan reaksinya. SEMOGA BERHASIL OSK 2020</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  }
+]

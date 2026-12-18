@@ -30,8 +30,11 @@ describe("osn meta", () => {
     expect(sorted.map((p) => p.title)).toEqual(["A-same-year", "B", "A", "C"]);
   });
 
-  it("strips scripts from question HTML", () => {
+  it("strips scripts, event handlers, svg, and javascript URLs with allowlist sanitizer (S8)", () => {
     expect(sanitizeOsnHtml(`<p>Hi</p><script>alert(1)</script>`)).toBe("<p>Hi</p>");
+    expect(sanitizeOsnHtml(`<img src="x" onerror="alert(1)" /><svg onload="alert(1)"></svg>`)).toBe('<img src="x" />');
+    expect(sanitizeOsnHtml(`<a href="javascript:alert(1)">click</a>`)).toBe('<a rel="noopener noreferrer">click</a>');
+    expect(sanitizeOsnHtml(`<p>H<sub>2</sub>O &amp; <strong>CO<sub>2</sub></strong></p>`)).toBe("<p>H<sub>2</sub>O &amp; <strong>CO<sub>2</sub></strong></p>");
   });
 
   it("splits br-separated A–E choices in one paragraph", () => {

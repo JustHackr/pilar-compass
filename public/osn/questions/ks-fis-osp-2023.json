@@ -1,0 +1,51 @@
+[
+  {
+    "id": "klorofil-fis-osp-2023-q1",
+    "number": 1,
+    "type": "essay",
+    "stemHtml": "<p>Dua piringan kecil identik, masing-masing bermassa m, terletak di atas permukaan licin bidang datar. Kedua piringan tersebut dihubungkan satu sama lain oleh sebuah pegas ringan yang dalam keadaan tidak terdeformasi panjangnya l0 dan konstanta pegas k. Pada saat tertentu salah satu piringan digerakkan pada arah horizontal tegak lurus pegas dengan kecepatan v0. Tentukan (nyatakan dalam parameter yang diketahui m, l0, k, v0): a. Energi kinetik sistem! b. Simpangan pegas maksimum (x) yang terjadi selama proses gerak piringan, jika x≪l0!</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2023-q2",
+    "number": 2,
+    "type": "essay",
+    "stemHtml": "<p>Bungee jumping adalah olahraga ekstrim di mana seseorang melompat dari ketinggian yang tinggi dengan menggunakan tali elastis yang diikatkan ke kaki. Konon katanya, ketika terjun ke bawah, olahragawan tersebut mengalami akselerasi yang lebih besar dari gravitasi. Pada soal ini, tali bungee sepanjang L tersebut memiliki massa m, dan olahragawan tersebut memiliki massa M. Anggap tidak ada gesekan pada tali dan udara, dan abaikan elastisitas tali saat terjun. a. Kecepatan maksimal yang dapat dicapai olahragawan pada bungee jumping adalah ketika tali sudah vertikal, namun belum tertarik dan meregang (gambar kanan). Hitung kecepatan vf tersebut, nyatakan dalam akselerasi gravitasi g, panjang tali L, dan perbandingan massa tali-olahragawan η= m M! b. Carilah percepatan olahragawan ai ketika baru mulai terjun, dan percepatan olahragawan af ketika sudah mencapai kecepatan maksimum vf. Nyatakan jawaban Anda dalam g dan η! Petunjuk: Ketika proses terjun, kecepatan vertikal pada titik balik tali adalah setengah dari kecepatan segmen tali yang sedang terjun. Jika diperlukan, Anda juga dapat berasumsi bahwa titik balik tali berbentuk setengah lingkaran dengan radius yang sangat kecil (r≪L), dan gaya sentrifugal mendominasi dinamika pada titik balik tali tersebut.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2023-q3",
+    "number": 3,
+    "type": "essay",
+    "stemHtml": "<p>Pada sebuah bidang miring tetap dengan sudut kemiringan α terdapat sebuah benda bermassa m yang terhubung dengan sebuah benda lain bermassa M melalui suatu tali tak bermassa melalui sebuah lubang kecil. Benda M pada awalnya ditahan sehingga berada dalam keadaan diam, sedangkan benda m berjarak D dari lubang pada posisi horizontal dan sedang bergerak dengan kelajuan sudut ω0. Kemudian benda M dilepaskan dan mulai bergerak turun, sehingga benda m akan bergerak mendekati lubang dengan lintasan berupa setengah lingkaran. Diketahui sudut yang terbentuk tali terhadap garis horizontal adalah φ. Semua permukaan licin dan percepatan gravitasi adalah g. Tentukan : a. Besar tegangan tali sebagai fungsi dari φ! Nyatakan jawabannya dalam m, M, g, α, D, dan φ. b. Besar percepatan benda balok M sebagai fungsi dari φ! Nyatakan jawabannya dalam m, M, g, α, D, dan φ.</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2023-q4",
+    "number": 4,
+    "type": "essay",
+    "stemHtml": "<p>Seorang polisi mencoba membuntuti tersangka yang melarikan diri. Ketika t= 0 tersangka berada di titik acuan (0,0) dan sedang bergerak ke arah utara dengan kecepatan konstan sebesar vT. Pada awalnya, polisi berada di pos polisi pada jarak L di sebelah timur tersangka. Selama bergerak, ia mempertahankan arah kecepatannya sehingga selalu menuju posisi tersangka. Polisi tersebut beroperasi berdasarkan perintah dari atasannya, terdapat dua jenis perintah: &quot;intai&quot; dan &quot;tangkap&quot;. Pada operasi &quot;intai&quot;, polisi harus mempertahankan jaraknya ke tersangka selalu tetap sebesar L, sedangkan pada operasi &quot;tangkap”, polisi harus bergerak dengan kelajuan konstan vP. Diketahui massa polisi beserta kendaraannya adalah m, dan bergerak tanpa ada gaya resistif. Tinjau kasus jika polisi melakukan operasi &quot;intai&quot;. Tentukan : a. waktu tempuh polisi sebagai fungsi sudut θ yang dibentuk antara vektor kecepatan polisi dan tersangka! b. Jarak yang ditempuh polisi sebagai fungsi waktu t! c. Daya maksimum kendaraan polisi selama pergerakannya! Tinjau kasus jika polisi melakukan operasi &quot;tangkap&quot;. d. Jika vP= vT, tentukan posisi polisi sebagai fungsi waktu t ketika arah kecepatannya sama dengan tersangka! e. Jika vP&gt; vT, tentukan jarak yang ditempuh polisi untuk bertemu dengan tersangka!</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2023-q5",
+    "number": 5,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah satelit sedang berada pada jarak s dari bumi yang bermassa M dan berjari-jari R, kecepatan satelit saat itu adalah v&lt; √2GM s, dengan sudut φ terhadap garis yang menghubungkannya ke pusat bumi seperti pada gambar di bawah, G adalah konstanta gravitasi umum. Asumsikan massa satelit jauh lebih kecil dari massa bumi dan gaya gesek pada atmosfer bumi dapat diabaikan. Pertama, anggap satelit tidak pernah menumbuk bumi. a. Tentukan periode satelit mengelilingi bumi! Untuk bagian-bagian soal berikutnya, ambil nilai v= √2GM s. b. Tentukan waktu yang dibutuhkan satelit untuk mencapai jarak terdekatnya terhadap pusat bumi! Sekarang, anggap satelit dapat menumbuk bumi. Tentukan: c. Sudut antara vektor kecepatan satelit dengan permukaan bumi ketika terjadi tumbukan! d. Sudut antara garis yang menghubungkan satelit dengan pusat bumi pada keadaan awal dan keadaan ketika satelit menumbuk bumi!</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2023-q6",
+    "number": 6,
+    "type": "essay",
+    "stemHtml": "<p>Sebuah molekul triatomik CS2 (karbon disulfida) memiliki struktur molekul berbentuk garis lurus. Ikatan antar atom C dan S dapat disederhanakan sebagai ikatan antar massa oleh pegas tak bermassa seperti pada gambar. Pada gambar di atas, kedua pegas memiliki konstanta yang sama sebesar k. Massa atom C diwakili m1, sedangkan massa atom S diwakili oleh m2. Disini akan ditinjau osilasi tergandeng hanya pada arah horizontal (sumbu panjang molekul). Tentukan: a. persamaan gerak osilasi di atas! b. seluruh nilai kuadrat kecepatan sudut osilasi! c. tuliskan interpretasi fisis hasil (b) di atas dengan meninjau simpangan masing-masing massa! Frekuensi osilasi molekul CS2 dapat diukur menggunakan spektroskopi infrared dan Raman. Setiap mode osilasi menghasilkan panjang gelombang radiasi tertentu. Pada molekul CS2 diperoleh dua buah panjang gelombang λ1 dan λ2 yang berkaitan dengan mode osilasi di atas dengan nilai λ1 −1 = 655 cm−1 dan λ2 −1 = 1494 cm−1 (data diambil dari sebuah paper di jurnal Molecules tahun 2020). Diketahui massa atom C dan S berturut-turut adalah 12u dan 32u dengan u satu satuan massa atom. d. Dengan meninjau data hasil spektroskopi di atas, tunjukkan kesesuaian antara hasil perhitungan teori menggunakan model pegas dengan hasil pengukuran spektroskopi di atas! e. Tentukan besar error antara hasil teori dan pengukuran di atas!</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-fis-osp-2023-q7",
+    "number": 7,
+    "type": "essay",
+    "stemHtml": "<p>Pada bidang horizontal xy mula-mula terdapat tiga buah partikel identik A, B, dan C yang masing-masing bermassa m. Antara A dan B dihubungkan oleh tali tak bermassa dengan panjang L, demikian pula antara B dan C juga dihubungkan oleh tali tak bermassa dengan panjang L. Mula-mula partikel A pada sumbu x di titik x= −L, partikel B di pusat koordinat O, sedangkan tali BC membentuk sudut α= 60° terhadap sumbu x positif. Mula-mula ketiga partikel tersebut diam, kemudian terdapat partikel D bermassa m yang bergerak pada sumbu y mendekati partikel B dengan kecepatan konstan v0. Lihat gambar. Asumsikan bahwa: • Partikel D menumbuk secara lenting sempurna • Tumbukan terjadi dalam waktu yang sangat singkat • Sesaat setelah tumbukan, kedua tali yang berhubungan AB maupun BC putus. Tentukan: a. vektor kecepatan A, B, C, dan D setelah tumbukan! b. jarak minimum antara A dan C setelah tumbukan! c. waktu setelah tumbukan ketika jarak antara D dengan pusat massa sistem ABC seminimal mungkin!</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  }
+]

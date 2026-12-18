@@ -1,0 +1,152 @@
+[
+  {
+    "id": "toki-osnp2026-q1",
+    "number": 1,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal A1</strong></p><p>(10 poin)<br />Apabila telur-telur yang dijual adalah S = “BABABABABABA”, berapakah maksimum banyaknya kotak<br />yang dapat Pak Dengklek beli?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p>6 studi kasus, 180 menit</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>A<br />Kotak Telur</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2026-q2",
+    "number": 2,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal A2</strong></p><p>(10 poin)<br />Apabila telur-telur yang dijual adalah S = “BABABABABABA”, berapakah maksimum banyaknya kotak<br />yang dapat Pak Dengklek beli, apabila terdapat syarat tambahan bahwa harus ada setidaknya satu<br />kotak yang terdiri atas empat telur bebek?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2026-q3",
+    "number": 3,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal A3</strong></p><p>(10 poin)<br />Diketahui bahwa toko telur menjual 3 telur ayam dan x telur bebek. Apabila ternyata maksimum<br />banyaknya kotak yang dapat Pak Dengklek beli adalah 7 kotak, maka berapakah nilai x paling kecil yang<br />mungkin?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p>Soal Pemrograman<br />Tulislah sebuah program dengan bahasa C++ sesuai deskripsi dengan format dan batasan sebagai<br />berikut. Perhatikan bahwa untuk setiap kasus uji berlaku batasan waktu selama 2 detik dan batasan<br />memori sebanyak 256 MB.</p><p>Masukan<br />Masukan diberikan dalam format berikut:<br />S</p><p>Keluaran<br />Keluarkan sebuah baris berisi banyaknya maksimum kotak telur yang dapat dibeli.</p><p>Contoh Masukan dan Keluaran<br />Contoh Masukan<br />ABBBAABBBBBBB<br />BBBBBBBBBBB<br />ABABAAAA<br />AAAABBBBBBBBBBBB</p><p>Contoh Keluaran<br />3<br />2<br />0<br />4</p><p>Penjelasan Contoh<br />Contoh pertama merupakan contoh yang terdapat pada deskripsi.<br />Pada contoh kedua, Pak Dengklek dapat membeli 2 kotak telur yang masing-masing berisi BBBB.<br />Pada contoh ketiga, Pak Dengklek tidak dapat membeli satu pun kotak telur.</p><p>6 studi kasus, 180 menit</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>A<br />Kotak Telur</p><p>Pada contoh keempat, Pak Dengklek dapat membeli 4 kotak telur, misalnya sebagai berikut:<br />1. satu kotak berisi BBBA,<br />2. satu kotak berisi ABBB,<br />3. satu kotak berisi ABBB, dan<br />4. satu kotak berisi ABBB.</p><p>Batasan<br />Untuk seluruh kasus uji berlaku:<br />•<br />•</p><p>1 ≤ |S| ≤ 200.000, dengan |S| menyatakan panjang dari string S.<br />S hanya terdiri dari karakter ‘A’ dan ‘B’.</p><p>Subsoal 1 (20 poin)<br />Pada subsoal ini, untuk seluruh kasus uji berlaku:<br />•</p><p>S hanya terdiri dari karakter ‘B’.</p><p>Subsoal 2 (50 poin)<br />Tidak ada batasan tambahan pada subsoal ini.</p><p>6 studi kasus, 180 menit</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>B<br />Lagi-Lagi Berbagi Candil</p><p>B. Lagi-Lagi Berbagi Candil<br />Deskripsi<br />Pak Dengklek sedang berada di toko candil. Terdapat N merek candil, dinomori dari 1 hingga N. Candil<br />merek i dijual dalam satuan kotak yang setiap kotaknya berisi Ai butir candil. Untuk masing-masing<br />merek, toko candil memiliki stok kotak yang tidak terbatas.<br />Pak Dengklek memiliki M ekor bebek. Ia ingin membelikan candil untuk bebek-bebeknya, dengan<br />aturan berikut:<br />•<br />•</p><p>Pak Dengklek akan membeli tepat dua kotak candil (boleh dari merek yang sam</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2026-q4",
+    "number": 4,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal B1</strong></p><p>(10 poin)<br />Misalkan terdapat N = 3 merek candil di toko candil. Kotak untuk merek i berisi 2 × i butir candil, atau<br />dengan kata lain: A = [2, 4, 6]. Apabila Pak Dengklek memiliki M = 4 ekor bebek, maka berapa total butir<br />candil maksimum yang mungkin Pak Dengklek beli dan tetap memenuhi aturan?<br />Tuliskan jawaban dalam bentuk ANGKA. Apabila jawabannya adalah TIDAK MUNGKIN<br />DILAKUKAN, maka jawablah dengan menuliskan -1.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2026-q5",
+    "number": 5,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal B2</strong></p><p>(10 poin)<br />Misalkan terdapat N = 14 merek candil di toko candil. Kotak untuk merek i berisi i2 + 8 butir candil, atau<br />dengan kata lain:<br />A = [9, 12, 17, 24, 33, 44, 57, 72, 89, 108, 129, 152, 177, 204]<br />Apabila Pak Dengklek memiliki M = 10 ekor bebek, maka berapa total butir candil maksimum yang<br />mungkin Pak Dengklek beli dan tetap memenuhi aturan?<br />Tuliskan jawaban dalam bentuk ANGKA. Apabila jawabannya adalah TIDAK MUNGKIN<br />DILAKUKAN, maka jawablah dengan menuliskan -1.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2026-q6",
+    "number": 6,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal B3</strong></p><p>(10 poin)<br />BENAR atau SALAH: Apabila Pak Dengklek memiliki M = 2 ekor bebek, maka berapa pun nilai dari N<br />dan Ai, untuk membeli dua kotak candil sehingga total butir candilnya maksimum dan tetap memenuhi<br />aturan, Pak Dengklek selalu dapat membeli dua kotak candil dengan merek yang sama.</p><p>6 studi kasus, 180 menit</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>B<br />Lagi-Lagi Berbagi Candil</p><p>Soal Pemrograman<br />Tulislah sebuah program dengan bahasa C++ sesuai deskripsi dengan format dan batasan sebagai<br />berikut. Perhatikan bahwa untuk setiap kasus uji berlaku batasan waktu selama 2 detik dan batasan<br />memori sebanyak 256 MB.</p><p>Masukan<br />Masukan diberikan dalam format berikut:<br />N M<br />A1 A2 … AN</p><p>Keluaran<br />Keluarkan sebuah baris berisi total banyaknya butir candil terbanyak yang mungkin Pak Dengklek beli.<br />Apabila Pak Dengklek tidak mungkin melakukan hal tersebut, keluarkan sebuah baris berisi -1.</p><p>Contoh Masukan dan Keluaran<br />Contoh Masukan<br />5 4<br />2 4 1 3 11<br />5 4<br />2 4 1 3 10<br />5 4<br />3 3 7 7 11</p><p>Contoh Keluaran<br />12<br />20<br />-1</p><p>Penjelasan Contoh<br />Pada contoh pertama, Pak Dengklek dapat membeli satu kotak candil merek 3 dan satu kotak candil<br />merek 5, sehingga Pak Dengklek mendapatkan 1 + 11 = 12 butir candil, yang habis dibagi 4.<br />Pada contoh kedua, Pak Dengklek dapat membeli dua kotak candil merek 5, sehingga Pak Dengklek<br />mendapatkan 10 + 10 = 20 butir candil, yang habis dibagi 4.<br />Pada contoh ketiga, Pak Dengklek tidak mungkin membeli dua kotak candil yang jumlah butir candilnya<br />habis dibagi 4.</p><p>Batasan<br />Untuk seluruh kasus uji berlaku:<br />•<br />•<br />•</p><p>1 ≤ N ≤ 200.000<br />1 ≤ M ≤ 200.000<br />1 ≤ Ai ≤ 109</p><p>Subsoal 1 (20 poin)<br />Pada subsoal ini, untuk seluruh kasus uji berlaku:<br />•</p><p>N ≤ 1000</p><p>6 studi kasus, 180 menit</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>B<br />Lagi-Lagi Berbagi Candil</p><p>Subsoal 2 (50 poin)<br />Tidak ada batasan tambahan pada subsoal ini.</p><p>6 studi kasus, 180 menit</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>C<br />Kali Pembagi</p><p>C. Kali Pembagi<br />Deskripsi<br />Pak Dengklek merancang sebuah permainan baru bernama Kali Pembagi. Pada mulanya, ia menuliskan<br />sebuah bilangan bulat positif awal N pada secarik kertas. Tujuan permainan ini adalah agar bilangan<br />pada kertas tersebut berubah menjadi sebuah bilangan bulat positif M,</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2026-q7",
+    "number": 7,
+    "type": "pilgan",
+    "stemHtml": "<p><strong>Soal C1</strong></p><p>(10 poin)<br />Apabila bilangan awal N = 18, manakah dari 5 pilihan nilai M berikut yang dapat diraih dari bilangan<br />awal N dan membutuhkan banyak operasi paling sedikit?<br />(Jika terdapat lebih dari satu pilihan yang membutuhkan banyak operasi sama-sama paling sedikit,<br />pilihlah pilihan dengan nilai M yang paling kecil.)</p><p><em>Status kunci jawaban: belum tersedia (unknown) — arsip resmi TOKI.</em></p>",
+    "choices": [
+      "<p>M = 24</p>",
+      "<p>M = 48</p>",
+      "<p>M = 72</p>",
+      "<p>M = 90</p>",
+      "<p>M = 162 6 studi kasus, 180 menit Jenjang SMA/Sederajat Bidang Informatika C Kali Pembagi</p>"
+    ],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2026-q8",
+    "number": 8,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal C2</strong></p><p>(10 poin)<br />Apabila bilangan awal N = 4, berapakah banyaknya kemungkinan bilangan M berbeda yang dapat diraih<br />apabila dilakukan setidaknya satu dan paling banyak tiga operasi? Perhatikan bahwa nilai M pasti<br />lebih besar dari N.<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2026-q9",
+    "number": 9,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal C3</strong></p><p>(10 poin)<br />Apabila bilangan awal N = 24, berapakah banyaknya kemungkinan bilangan M berbeda yang dapat<br />diraih apabila dilakukan setidaknya satu dan paling banyak tiga operasi? Perhatikan bahwa nilai M<br />pasti lebih besar dari N.<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p>Soal Pemrograman<br />Tulislah sebuah program dengan bahasa C++ sesuai deskripsi dengan format dan batasan sebagai<br />berikut. Perhatikan bahwa untuk setiap kasus uji berlaku batasan waktu selama 2 detik dan batasan<br />memori sebanyak 256 MB.</p><p>Masukan<br />Masukan diberikan dalam format berikut:<br />N M</p><p>Keluaran<br />Keluarkan sebuah baris berisi banyaknya operasi minimum yang mungkin untuk meraih bilangan M dari<br />bilangan awal N. Apabila tidak mungkin untuk meraih bilangan M dari bilangan awal N, keluarkan<br />sebuah baris berisi -1.</p><p>Contoh Masukan dan Keluaran<br />Contoh Masukan<br />12 288<br />4 1024<br />12 18</p><p>Contoh Keluaran<br />2<br />3<br />-1</p><p>Penjelasan Contoh<br />Contoh pertama merupakan contoh yang terdapat pada deskripsi.<br />Pada contoh kedua, Pak Dengklek dapat meraih M = 1024 dengan 3 operasi sebagai berikut:<br />1. Nilai p = 4, pilih q = 4, bilangan pada kertas diganti menjadi 4 × 4 = 16.<br />2. Nilai p = 16, pilih q = 8, bilangan pada kertas diganti menjadi 16 × 8 = 128.<br />3. Nilai p = 128, pilih q = 8, bilangan pada kertas diganti menjadi 128 × 8 = 1024.<br />Pada contoh ketiga, tidak mungkin untuk meraih 18 dari bilangan awal 12.<br />6 studi kasus, 180 menit</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>C<br />Kali Pembagi</p><p>Batasan<br />Untuk seluruh kasus uji berlaku:<br />•</p><p>2 ≤ N &lt; M ≤ 1012</p><p>Subsoal 1 (20 poin)<br />Pada subsoal ini, untuk seluruh kasus uji berlaku:<br />•</p><p>N dan M merupakan bilangan dua pangkat; dengan kata lain: N = 2a untuk suatu bilangan bulat<br />positif a, dan M = 2b untuk suatu bilangan bulat positif b.</p><p>Subsoal 2 (50 poin)<br />Tidak ada batasan tambahan pada subsoal ini.</p><p>Peringatan<br />Untuk dapat menjawab pertanyaan ini dengan benar, Anda mungkin perlu menggunakan tipe data long<br />long untuk dapat menyimpan data dengan nilai yang besar. Tipe data int saja mungkin tidak cukup!</p><p>6 studi kasus, 180 menit</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>D<br />Makan Bebek Gratis</p><p>D. Makan Bebek Gratis<br />Deskripsi<br />Pak Dengklek ditunjuk pemerintah negara Toki untuk uji coba program Makan Beb</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2026-q10",
+    "number": 10,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal D1</strong></p><p>(10 poin)<br />Misalkan terdapat N = 3 sekolah dengan data sebagai berikut:<br />•<br />•<br />•</p><p>Di sekolah 1, terdapat K1 = 4 ruang kelas, dengan banyaknya murid M1 = [2, 5, 5, 3].<br />Di sekolah 2, terdapat K2 = 5 ruang kelas, dengan banyaknya murid M2 = [6, 3, 4, 1, 8].<br />Di sekolah 3, terdapat K3 = 3 ruang kelas, dengan banyaknya murid M3 = [5, 1, 7].</p><p>Apabila untuk setiap sekolah, Pak Dengklek akan memilih dua ruang kelas sedemikian sehingga total<br />banyaknya murid (yakni Si) paling sedikit, berapakah nilai Smin sesuai deﬁnisi di atas?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2026-q11",
+    "number": 11,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal D2</strong></p><p>(10 poin)<br />Misalkan terdapat N = 3 sekolah dengan data sebagai berikut:<br />•<br />•<br />•</p><p>Di sekolah 1, terdapat K1 = 4 ruang kelas, dengan banyaknya murid M1 = [2, 5, 5, 3].<br />Di sekolah 2, terdapat K2 = 5 ruang kelas, dengan banyaknya murid M2 = [6, 3, 4, 1, 8].<br />Di sekolah 3, terdapat K3 = 3 ruang kelas, dengan banyaknya murid M3 = [5, 1, 7].</p><p>Diketahui pula bahwa anggaran cukup untuk memproduksi berapa pun porsi (yakni, P dapat dianggap<br />tak terhingga).<br />6 studi kasus, 180 menit</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>D<br />Makan Bebek Gratis</p><p>Misalkan Pak Dengklek melakukan uji coba sedemikian sehingga didapatkan nilai Smin setidaknya 6.<br />Berapakah sebetulnya banyaknya porsi yang telah Pak Dengklek produksi? Jika terdapat lebih dari satu<br />kemungkinan, pilih yang paling sedikit.<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2026-q12",
+    "number": 12,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal D3</strong></p><p>(10 poin)<br />Misalkan terdapat N = 3 sekolah dengan data sebagai berikut:<br />•<br />•<br />•</p><p>Di sekolah 1, terdapat K1 = 4 ruang kelas, dengan banyaknya murid M1 = [2, 5, 5, 3].<br />Di sekolah 2, terdapat K2 = 5 ruang kelas, dengan banyaknya murid M2 = [6, 3, 4, 1, 8].<br />Di sekolah 3, terdapat K3 = 3 ruang kelas, dengan banyaknya murid M3 = [5, 1, 7].</p><p>Apabila diketahui bahwa anggaran cukup untuk memproduksi paling banyak P = 30 porsi, maka<br />berapakah nilai Smin terbesar yang mungkin?<br />Tuliskan jawaban dalam bentuk ANGKA. Apabila jawabannya adalah TIDAK MUNGKIN<br />DILAKUKAN, maka jawablah dengan menuliskan -1.</p><p>Soal Pemrograman<br />Tulislah sebuah program dengan bahasa C++ sesuai deskripsi dengan format dan batasan sebagai<br />berikut. Perhatikan bahwa untuk setiap kasus uji berlaku batasan waktu selama 3 detik dan batasan<br />memori sebanyak 256 MB.</p><p>Masukan<br />Masukan diberikan dalam format berikut:<br />N P<br />K1 M1[1] M1[2] … M1[K1]<br />K2 M2[1] M2[2] … M2[K2]<br />⋮<br />KN MN[1] MN[2] … MN[KN]</p><p>Keluaran<br />Keluarkan sebuah baris berisi nilai Smin terbesar yang mungkin. Apabila tidak mungkin melaksanakan<br />uji coba Makan Bebek Gratis dengan total porsi tidak melebihi P, keluarkan sebuah baris berisi -1.</p><p>Contoh Masukan dan Keluaran<br />Contoh Masukan<br />3 150<br />2 40 20<br />4 10 20 30 40<br />3 20 40 10</p><p>6 studi kasus, 180 menit</p><p>Contoh Keluaran<br />40</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>3 150<br />2 40 20<br />2 30 10<br />2 10 20<br />3 100<br />2 40 20<br />4 10 20 30 40<br />3 20 40 10</p><p>D<br />Makan Bebek Gratis</p><p>30</p><p>-1</p><p>Penjelasan Contoh<br />Pada contoh pertama, Pak Dengklek dapat memilih peserta uji coba sebagai berikut:<br />•<br />•<br />•</p><p>Untuk sekolah 1, pilih ruang kelas 1 (berisi 40 murid) dan 2 (berisi 20 murid).<br />Untuk sekolah 2, pilih ruang kelas 1 (berisi 10 murid) dan 3 (berisi 30 murid).<br />Untuk sekolah 3, pilih ruang kelas 2 (berisi 40 murid) dan 3 (berisi 10 murid).</p><p>Dengan cara ini, total banyaknya murid yang menerima Makan Bebek Gratis adalah 40 + 20 + 10 + 30 +<br />40 + 10 = 150. Sekolah dengan banyaknya murid paling sedikit adalah sekolah 2, dengan Smin = S2 = 10<br />+ 30 = 40. Tidak ada cara lain yang menghasilkan nilai Smin lebih besar.<br />Pada contoh kedua, karena setiap sekolah hanya memiliki dua ruang kelas, maka hanya terdapat satu<br />cara, yakni memilih kedua kelas dari setiap s</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2026-q13",
+    "number": 13,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal E1</strong></p><p>(10 poin)<br />Misalkan sebuah pagar bekas telah dibagi menjadi 7 pagar baru sebagai berikut:<br />[1, 3], [2, 4, 4, 2], [5, 5, 6, 1, 5], [6, 6, 6], [7], [9, 8, 9, 8], [9, 9, 9]<br />Perhatikan bahwa pembagian ini tidak valid karena tidak seluruhnya pagar baru yang dihasilkan estetik.<br />Dari 7 pagar baru tersebut, berapakah sebetulnya banyaknya pagar baru yang estetik?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2026-q14",
+    "number": 14,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal E2</strong></p><p>(10 poin)<br />Misalkan pagar bekas terdiri atas N = 20 bilah bambu dengan ketinggian berikut:<br />H = [1, 2, 3, 3, 3, 3, 3, 3, 4, 5, 6, 6, 6, 6, 6, 5, 7, 8, 7, 8]<br />Berapakah cara pembagian pagar bekas, sehingga seluruh pagar baru yang dihasilkan estetik?<br />Tuliskan jawaban dalam bentuk ANGKA.<br />6 studi kasus, 180 menit</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>E<br />Pagar Bambu</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2026-q15",
+    "number": 15,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal E3</strong></p><p>(10 poin)<br />Misalkan pagar bekas terdiri atas N bilah bambu dengan nilai Hi = 1 apabila i ganjil dan Hi = 2 apabila i<br />genap. Dengan kata lain, H = [1, 2, 1, 2, 1, 2, 1, ...]. Berapakah nilai N paling kecil agar terdapat<br />setidaknya 100 cara pembagian pagar bekas, sehingga seluruh pagar baru yang dihasilkan estetik?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p>Soal Pemrograman<br />Tulislah sebuah program dengan bahasa C++ sesuai deskripsi dengan format dan batasan sebagai<br />berikut. Perhatikan bahwa untuk setiap kasus uji berlaku batasan waktu selama 3 detik dan batasan<br />memori sebanyak 256 MB.</p><p>Masukan<br />Masukan diberikan dalam format berikut:<br />N<br />H1 H2 … HN</p><p>Keluaran<br />Keluarkan sebuah baris berisi banyaknya cara pembagian sehingga seluruh pagar yang dihasilkan<br />estetik, modulo 1.000.000.007.</p><p>Contoh Masukan dan Keluaran<br />Contoh Masukan<br />7<br />4 7 7 4 7 7 8</p><p>Contoh Keluaran<br />5</p><p>5<br />4 7 7 4 7<br />9<br />1 2 3 4 5 6 7 8 9<br />18<br />1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2</p><p>3<br />0<br />1597</p><p>Penjelasan Contoh<br />Pada contoh pertama, terdapat 5 cara pembagian Pak Dengklek sehingga seluruh pagar baru yang<br />dihasilkan estetik:<br />1. [4, 7], [7, 4], [7, 7, 8],<br />2. [4, 7], [7, 4, 7], [7, 8],<br />3. [4, 7, 7], [4, 7], [7, 8],<br />4. [4, 7, 7, 4], [7, 7, 8], dan<br />5. [4, 7, 7, 4, 7], [7, 8].</p><p>6 studi kasus, 180 menit</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>E<br />Pagar Bambu</p><p>Pada contoh kedua, terdapat 3 cara pembagian Pak Dengklek sehingga seluruh pagar baru yang<br />dihasilkan estetik:<br />1. [4, 7], [7, 4, 7],<br />2. [4, 7, 7], [4, 7], dan<br />3. [4, 7, 7, 4, 7] (pagar bekas tetap utuh).<br />Pada contoh ketiga, tidak ada cara pembagian Pak Dengklek sehingga seluruh pagar baru yang<br />dihasilkan estetik.<br />Pada contoh keempat, perhatikan bahwa banyaknya cara bisa sangat besar meskipun nilai N kecil.<br />Jangan lupa untuk melakukan modulo dengan 1.000.000.007, dan hati-hati dengan overﬂow!</p><p>Batasan<br />Untuk seluruh kasus uji berlaku:<br />•<br />•</p><p>1 ≤ N ≤ 200.000<br />1 ≤ Hi ≤ 200.000</p><p>Subsoal 1 (20 poin)<br />Pada subsoal ini, untuk seluruh kasus uji berlaku:<br />•</p><p>N ≤ 1000</p><p>Subsoal 2 (50 poin)<br />Tidak ada batasan tambahan pada subsoal ini.</p><p>6 studi kasus, 180 menit</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>F<br />Juru Masak</p><p>F. Juru Masak<br />Deskripsi<br />Pak Dengklek merupakan pemilik restoran bebek gore</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2026-q16",
+    "number": 16,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal F1</strong></p><p>(10 poin)<br />Apabila terdapat N = 4 juru masak dengan informasi sebagai berikut:<br />Juru Masak (i)<br />Label (Li)<br />Asisten dari (Pi)<br />Porsi harian (Wi)</p><p>1<br />J<br />20</p><p>2<br />S<br />1<br />30</p><p>3<br />J<br />1<br />60</p><p>4<br />S<br />2<br />40</p><p>Berapakah banyaknya porsi maksimum per hari yang mungkin dimasak di cabang baru?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2026-q17",
+    "number": 17,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal F2</strong></p><p>(10 poin)<br />Misalkan terdapat N juru masak yang mana seluruhnya adalah senior. Untuk i &gt; 1, juru masak i<br />merupakan asisten dari juru masak i – 1, dengan kata lain Pi = i – 1.<br />BENAR atau SALAH: Untuk nilai Wi berapa pun, untuk mendapatkan porsi maksimum per harinya, Pak<br />Dengklek pasti meminjamkan setidaknya ⌊N / 2⌋ juru masak.<br />Perhatikan bahwa notasi ⌊x⌋ menyatakan pembulatan bilangan riil x ke bawah.</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  },
+  {
+    "id": "toki-osnp2026-q18",
+    "number": 18,
+    "type": "essay",
+    "stemHtml": "<p><strong>Soal F3</strong></p><p>(10 poin)<br />Apabila terdapat N = 9 juru masak dengan informasi sebagai berikut:<br />Juru Masak (i)<br />Label (Li)<br />Asisten dari (Pi)<br />Porsi harian (Wi)</p><p>1<br />J<br />100</p><p>2<br />S<br />1<br />14</p><p>3<br />S<br />2<br />8</p><p>4<br />S<br />1<br />13</p><p>5<br />S<br />4<br />9</p><p>6<br />S<br />1<br />12</p><p>7<br />S<br />6<br />5</p><p>8<br />S<br />1<br />11</p><p>9<br />S<br />8<br />6</p><p>Berapakah banyaknya porsi maksimum per hari yang mungkin dimasak di cabang baru?<br />Tuliskan jawaban dalam bentuk ANGKA.</p><p>Soal Pemrograman<br />Tulislah sebuah program dengan bahasa C++ sesuai deskripsi dengan format dan batasan sebagai<br />berikut. Perhatikan bahwa untuk setiap kasus uji berlaku batasan waktu selama 3 detik dan batasan<br />memori sebanyak 256 MB.</p><p>Masukan<br />Masukan diberikan dalam format berikut:<br />N<br />L<br />P2 P3 … PN<br />W1 W2 … WN<br />6 studi kasus, 180 menit</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>F<br />Juru Masak</p><p>Keluaran<br />Keluarkan sebuah baris berisi banyaknya porsi maksimum per hari yang mungkin.</p><p>Contoh Masukan dan Keluaran<br />Contoh Masukan<br />9<br />SSJJSSSJS<br />1 1 2 3 3 3 4 4<br />30 90 80 60 10 40 20 70 50<br />9<br />SSSSSSSSS<br />1 1 2 3 3 3 4 4<br />30 90 80 60 10 40 20 70 50<br />9<br />JSSJSSJSS<br />1 1 1 2 2 3 3 4<br />10 5 5 5 10 10 10 10 10<br />9<br />JJJJJJJJJ<br />1 1 1 2 2 3 3 4<br />10 5 5 5 10 10 10 10 10</p><p>Contoh Keluaran<br />280</p><p>290</p><p>45</p><p>0</p><p>Penjelasan Contoh<br />Contoh pertama merupakan contoh yang terdapat pada deskripsi.<br />Pada contoh kedua, cara untuk meminjamkan juru masak yang menghasilkan porsi maksimum yakni<br />dengan meminjamkan juru masak 2, 3, 8, dan 9.</p><p>Pada contoh ketiga, cara untuk meminjamkan juru masak yang menghasilkan porsi maksimum yakni<br />dengan meminjamkan juru masak 1, 3, 5, 6, dan 9.</p><p>6 studi kasus, 180 menit</p><p>Jenjang SMA/Sederajat<br />Bidang Informatika</p><p>F<br />Juru Masak</p><p>Pada contoh keempat, Pak Dengklek tidak dapat meminjamkan satu pun juru masak sesuai aturan.</p><p>Batasan<br />Untuk seluruh kasus uji berlaku:<br />•<br />•<br />•<br />•</p><p>2 ≤ N ≤ 200.000<br />L memiliki panjang N dan hanya terdiri dari karakter ‘S’ dan ‘J’.<br />Pi &lt; i<br />1 ≤ Wi ≤ 10.000</p><p>Subsoal 1 (20 poin)<br />Pada subsoal ini, untuk seluruh kasus uji berlaku:<br />•</p><p>L hanya terdiri dari karakter ‘S’.</p><p>Subsoal 2 (50 poin)<br />Tidak ada batasan tambahan pada subsoal ini.</p><p>6 studi kasus, 180 menit</p><p><em>Soal isian/pemrograman resmi TOKI. Latihan &amp; judge: <a href=\"https://tlx.toki.id/problems\" target=\"_blank\">tlx.toki.id</a>. Status kunci: belum tersedia (unknown).</em></p>",
+    "choices": [],
+    "discussionUrl": "https://tlx.toki.id/problems"
+  }
+]

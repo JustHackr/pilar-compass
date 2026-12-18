@@ -1,0 +1,386 @@
+[
+  {
+    "id": "klorofil-kim-osk-2019-q1",
+    "number": 1,
+    "type": "pilgan",
+    "stemHtml": "<p>Berikut ini adalah rumus struktur guanidin yang terdapat dalam urin dari hasil metabolisme protein: Persen massa nitrogen dalam guanidin adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>79,66 %</p>",
+      "<p>77,78 %</p>",
+      "<p>73,33 %</p>",
+      "<p>71,19 %</p>",
+      "<p>69,49 %</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2019-q2",
+    "number": 2,
+    "type": "pilgan",
+    "stemHtml": "<p>Sebanyak 1,50 g sampel suatu bijih yang mengandung perak dilarutkan. Semua Ag yang larut diubah menjadi 0,124 g Ag2S. Persen massa Ag dalam bijih tersebut adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>4,15%</p>",
+      "<p>6,41%</p>",
+      "<p>7,20%</p>",
+      "<p>8,27%</p>",
+      "<p>10,8%</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2019-q3",
+    "number": 3,
+    "type": "pilgan",
+    "stemHtml": "<p>Muscovite adalah salah satu dari mineral mika dengan rumus senyawa KAl2(AlSi3O10)(OH)2. Hasil analisis sejumlah sampel muscovite menunjukkan kandungan Si sebanyak 0,42 g. Massa sampel muscovite yang dianalisis adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>4,20 g</p>",
+      "<p>2,98 g</p>",
+      "<p>1,99 g</p>",
+      "<p>1,53 g</p>",
+      "<p>1,26 g</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2019-q4",
+    "number": 4,
+    "type": "pilgan",
+    "stemHtml": "<p>Sebanyak 1,5 mL sampel larutan asam sulfat dari suatu baterai mobil dititrasi dengan 23,7 mL larutan NaOH 1,47 M menggunakan indikator fenolftalein untuk menentukan titik akhir titrasi. Konsentrasi (dalam satuan molaritas) sampel larutan asam sulfat tersebut adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>0,36 M</p>",
+      "<p>3,15 M</p>",
+      "<p>6,30 M</p>",
+      "<p>11,6 M</p>",
+      "<p>23,2 M</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2019-q5",
+    "number": 5,
+    "type": "pilgan",
+    "stemHtml": "<p>Di laboratorium, gas klor dapat dibuat dari reaksi antara HCl dengan MnO2. Persamaan reaksi setara adalah: MnO2(s) + 4HCl(aq) → Cl2(g) + MnCl2(aq) + 2H2O(l) Bila reaksi berlangsung sempurna, massa larutan HCl pekat (36,0% berat) yang diperlukan untuk menghasilkan Cl2 sebanyak 2,50 g adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>5,2 g</p>",
+      "<p>9,6 g</p>",
+      "<p>14,3 g</p>",
+      "<p>19,4 g</p>",
+      "<p>26,4 g OSK2019 Hal 1</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2019-q6",
+    "number": 6,
+    "type": "pilgan",
+    "stemHtml": "<p>Dari persamaan reaksi berikut ini: SnO2(s) + 2H2(g)  Sn(s) + 2H2O(l) Volume gas hidrogen (diukur pada 1 atm dan 273 K) yang dibutuhkan untuk bereaksi sempurna dengan 2,00 g SnO2 adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>13,3 mL</p>",
+      "<p>26,5 mL</p>",
+      "<p>145 mL</p>",
+      "<p>298 mL</p>",
+      "<p>595 mL</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2019-q7",
+    "number": 7,
+    "type": "pilgan",
+    "stemHtml": "<p>Suatu sampel gas sebanyak 0,238 g dalam 100 mL wadah pada temperatur 14 oC memberikan tekanan sebesar 600 mmHg. Gas tersebut adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>Nitrogen</p>",
+      "<p>Argon</p>",
+      "<p>Klor</p>",
+      "<p>Xenon</p>",
+      "<p>Kripton</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2019-q8",
+    "number": 8,
+    "type": "pilgan",
+    "stemHtml": "<p>Entalpi pembentukan standar (Hfo) timbel(II) karbonat adalah 699 kJ/mol. Pernyataan persamaan termokimia yang paling tepat untuk proses tersebut adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>Pb(s) + C(s) + O2(g)  PbCO3(s) Hfo = +699 kJ/mol</p>",
+      "<p>Pb(s) + C(s) + 3/2 O2(g)  PbCO3(s) Hfo = 699 kJ/mol</p>",
+      "<p>2 Pb(s) + 2 C(s) +3 O2(g)  2 PbCO3(s) Hfo = 1398 kJ/mol</p>",
+      "<p>PbCO3(s)  Pb(s) + C(s) + 3/2 O2(g) Hfo = 699 kJ/mol</p>",
+      "<p>2 PbCO3(s)  2 Pb(s) + 2 C(s) +3 O2(g) Hfo = 1398 kJ/mol</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2019-q9",
+    "number": 9,
+    "type": "pilgan",
+    "stemHtml": "<p>Perhatikan persamaan termokimia berikut: 2H2(g) + 2Cl2(g) → 4HCl(g) ∆Ho = –92,4 kJ Di antara pernyataan berikut yang tidak-benar mengenai persamaan termokimia di atas adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>Bila persaman tersebut dibalik, nilai ∆Ho adalah +92,4 kJ.</p>",
+      "<p>Empat ikatan HCl lebih kuat dibandingkan empat ikatan dalam H2 dan Cl2.</p>",
+      "<p>Nilai ∆Ho adalah juga –92,4 kJ bila HCl yang dihasilkan berwujud cair.</p>",
+      "<p>Sebanyak 23,1 kJ kalor akan dilepaskan bila dihasilkan 1 mol gas HCl.</p>",
+      "<p>Nilai Hfo pembentukan gas HCl adalah 23,1 kJ/mol</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2019-q10",
+    "number": 10,
+    "type": "pilgan",
+    "stemHtml": "<p>Senyawa diklorodifluorometana, CCl2F2 banyak dipakai sebagai aerosol propelan atau pendingin pada pengatur temperatur ruangan (AC), dan bersifat inert (sukar bereaksi). Di antara pernyataan berikut yang benar mengenai senyawa inert tersebut adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>Energi ikatan karbon – fluor besar</p>",
+      "<p>Ikatan karbon – fluor polaritasnya rendah</p>",
+      "<p>Karbon memiliki keelektronegatifan tinggi</p>",
+      "<p>Senyawa fluor tidak mudah terbakar</p>",
+      "<p>Gaya van der Waals antar fluor lemah OSK2019 Hal 2</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2019-q11",
+    "number": 11,
+    "type": "pilgan",
+    "stemHtml": "<p>Reaksi antara gas NO dan gas O2 menghasilkan gas NO2 adalah reaksi orde kedua terhadap gas NO, dan orde pertama terhadap gas O2. Jika konsentrasi kedua reaktan dinaikkan dua kali, maka peningkatan laju reaksi adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>Tidak berubah (tetap)</p>",
+      "<p>Dua kali</p>",
+      "<p>Empat kali</p>",
+      "<p>Enam kali</p>",
+      "<p>Delapan kali</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2019-q12",
+    "number": 12,
+    "type": "pilgan",
+    "stemHtml": "<p>Untuk reaksi pembentukan ozon: 3O2(g)  2O3(g) Laju pembentukan O3 adalah 2,0 x 107 mol.L1.detik1. Laju hilangnya gas O2 dalam mol.L1.detik1 adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>1,0 x 107</p>",
+      "<p>1,3 x 107</p>",
+      "<p>2,0 x 107</p>",
+      "<p>3,0 x107</p>",
+      "<p>4,5 x 107</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2019-q13",
+    "number": 13,
+    "type": "pilgan",
+    "stemHtml": "<p>Larutan 0,2 M natrium klorobenzoat (C7H4ClO2Na) memiliki pH 8,65. pH larutan 0,2 M asam klorobenzoat (C7H5ClO2) adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>5,35</p>",
+      "<p>8,65</p>",
+      "<p>2,35</p>",
+      "<p>3,45</p>",
+      "<p>3,25</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2019-q14",
+    "number": 14,
+    "type": "pilgan",
+    "stemHtml": "<p>Suatu larutan penyangga (buffer) yang dibuat dengan cara mencampurkan NH3 dan NH4Cl mempunyai pH 10. Di antara prosedur berikut yang dapat digunakan untuk menurunkan pH larutan buffer tersebut adalah 1. Menambahkan larutan dengan HCl 2. Menambah larutan dengan NH3 3. Menambah larutan dengan NH4Cl</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>Hanya 1</p>",
+      "<p>Hanya 2</p>",
+      "<p>Hanya 3</p>",
+      "<p>Hanya 1 dan 3</p>",
+      "<p>Hanya 2 dan 3</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2019-q15",
+    "number": 15,
+    "type": "pilgan",
+    "stemHtml": "<p>Di dalam pelarut air, HCN adalah asam lemah (Ka= 6,2 x 1010), sedangkan NH3 adalah basa lemah (Kb = 1,8 x 105). Sifat larutan 1,0 M NH4CN adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>Asam kuat</p>",
+      "<p>Basa kuat</p>",
+      "<p>Netral</p>",
+      "<p>Asam lemah</p>",
+      "<p>Basa lemah OSK2019 Hal 3</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2019-q16",
+    "number": 16,
+    "type": "pilgan",
+    "stemHtml": "<p>Konsentrasi I minimum yang diperlukan untuk mengendapkan ion Ag+ dalam suatu larutan yang mengandung campuran ion Ag+ (0,1 M) dan Pb2+ (0,1 M) adalah (Diketahui Ksp AgI = 8,3 x 1017 dan Ksp PbI2 = 7,9 x 109)</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>8,30 x 1016 M</p>",
+      "<p>9,11 x 109 M</p>",
+      "<p>7,90 x 108 M</p>",
+      "<p>2,80 x 104 M</p>",
+      "<p>1,99 x 103 M</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2019-q17",
+    "number": 17,
+    "type": "pilgan",
+    "stemHtml": "<p>Dalam suasana basa, logam kobalt (Co) dapat mengalami reaksi oksidasi menjadi Co(OH)3; sementara natrium hipoklorit, NaOCl, dapat dioksidasi menjadi NaCl. Apabila reaksi tersebut disetarakan, maka koefisien reaksi kobalt dan NaOCl adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>2 dan 3</p>",
+      "<p>1 dan 3</p>",
+      "<p>3 dan 2</p>",
+      "<p>1 dan 2</p>",
+      "<p>3 dan 1</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2019-q18",
+    "number": 18,
+    "type": "pilgan",
+    "stemHtml": "<p>Berikut ini diberikan deret keaktifan beberapa logam: Al  Al3+ + 3 e- Mn  Mn2+ + 2 e- Zn  Zn2+ + 2 e- makin mudah teroksidasi Cr  Cr3+ + 3 e- Fe  Fe2+ + 2 e- Ion yang dapat direduksi oleh Zn adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>Al3+ dan Mn2+</p>",
+      "<p>Mn2+ dan Cr3+</p>",
+      "<p>Cr3+ dan Fe2+</p>",
+      "<p>Hanya Cr3+</p>",
+      "<p>Hanya Mn2+</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2019-q19",
+    "number": 19,
+    "type": "pilgan",
+    "stemHtml": "<p>Suatu sel elektrokimia memiliki diagram sel sebagai berikut Pt I Pu3+(aq), Pu4+(aq) II Cl2(g), Cl- (aq) I Pt Potensial sel standar yang terukur adalah 0,35 M, dan potensial reduksi klor adalah 1,36 V. Potensial reduksi standar dari Pu4+/Pu3+ adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>+2,37 V</p>",
+      "<p>+1,01 V</p>",
+      "<p>-1,71 V</p>",
+      "<p>-1,01 V</p>",
+      "<p>+1,71 V OSK2019 Hal 4</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2019-q20",
+    "number": 20,
+    "type": "pilgan",
+    "stemHtml": "<p>Elektrolisis umum digunakan untuk mendapatkan logam murni dari ion-ionnya. Suatu percobaan dilakukan dengan memberikan arus sebesar 3 A selama 2 jam terhadap larutan ion logam X yang bermuatan +2. Di akhir percobaan, diperoleh logam X sebanyak 7,11 g. Logam X tersebut adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>Ba</p>",
+      "<p>Ni</p>",
+      "<p>Sr</p>",
+      "<p>Cu</p>",
+      "<p>Zn</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2019-q21",
+    "number": 21,
+    "type": "pilgan",
+    "stemHtml": "<p>Kelarutan molar magnesium hidroksida (Ksp = 8 x 1012) dalam suatu larutan penyangga dengan pH = 11 adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>1,7 x 104 M</p>",
+      "<p>1,0 x 1011 M</p>",
+      "<p>8,0 x 1012 M</p>",
+      "<p>8,0 x 109 M</p>",
+      "<p>8,0 x 106 M</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2019-q22",
+    "number": 22,
+    "type": "pilgan",
+    "stemHtml": "<p>Jumlah isomer C2H2Cl2 yang termasuk isomer geometri cis-trans adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>1</p>",
+      "<p>2</p>",
+      "<p>3</p>",
+      "<p>4</p>",
+      "<p>5</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2019-q23",
+    "number": 23,
+    "type": "pilgan",
+    "stemHtml": "<p>Nama IUPAC senyawa berikut adalah O</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>2,4-dimetil-2-pentenon</p>",
+      "<p>2,5-dimetilsiklopenten-3-on</p>",
+      "<p>3,5-dimetilsiklopent-2-enon</p>",
+      "<p>2,4-dimetilsiklopent-2-enon</p>",
+      "<p>2-metil-5-metilsiklopent-2-enon OSK2019 Hal 5</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2019-q24",
+    "number": 24,
+    "type": "pilgan",
+    "stemHtml": "<p>Senyawa DDT sejak tahun 1945 sampai dengan 1980 banyak digunakan sebagai pembasmi insektida penyebab penyakit malaria. Di antara pernyataan mengenai DDT di bawah ini yang benar adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>Suatu molekul yang mempunyai satu atom karbon khiral</p>",
+      "<p>DDT merupakan senyawa yang sangat polar</p>",
+      "<p>Bereaksi dengan NaOH menghasilkan senyawa yang mempunyai dua gugus fenolik</p>",
+      "<p>Dapat diendapkan jika direaksikan dengan perak nitrat dalam etanol</p>",
+      "<p>Jika direaksikan dengan PCl5 akan mengeluarkan uap HCl</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2019-q25",
+    "number": 25,
+    "type": "pilgan",
+    "stemHtml": "<p>Oksidator yang dapat digunakan untuk mengoksidasi metilbenzena menjadi asam benzoat adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>Klor</p>",
+      "<p>Campuran asam nitrat pekat dan asam sulfat</p>",
+      "<p>Hidrogen peroksida</p>",
+      "<p>Larutan Iod dan NaOH</p>",
+      "<p>Larutan Kalium permanganat</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2019-q26",
+    "number": 26,
+    "type": "essay",
+    "stemHtml": "<p>Di antara senyawa berikut yang merupakan produk dari reaksi brom /CCl4 dengan alkena C4H8. OSK2019 Hal 6</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": []
+  },
+  {
+    "id": "klorofil-kim-osk-2019-q27",
+    "number": 27,
+    "type": "pilgan",
+    "stemHtml": "<p>Produk minor yang penting dari reaksi antara natrium sianida dengan 2-iodopentana dalam aseton anhidrat adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>1-pentena</p>",
+      "<p>2-pentena</p>",
+      "<p>2-pentanol</p>",
+      "<p>2-pentanon</p>",
+      "<p>4,5-dimetiloktana</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2019-q28",
+    "number": 28,
+    "type": "pilgan",
+    "stemHtml": "<p>Di antara pernyataan berikut yang benar tentang ikatan C-C dalam benzena adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>Ikatannya lebih lemah dari ikatan tunggal C-C</p>",
+      "<p>Mempunyai energi ikatan yang lebih kecil daripada ikatan C=C</p>",
+      "<p>Ikatannya lebih pendek daripada ikatan C-C</p>",
+      "<p>Tidak semua ikatannya mempunyai panjang yang sama</p>",
+      "<p>Ikatan tunggal dan ganda berselang-seling</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2019-q29",
+    "number": 29,
+    "type": "pilgan",
+    "stemHtml": "<p>Suatu senyawa Y dapat menghilangkan warna brom jika ditambahkan dengan Br2/CCl4. Senyawa Y tersebut adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>Benzena</p>",
+      "<p>Sikloheksana</p>",
+      "<p>Metil benzena</p>",
+      "<p>Pentana</p>",
+      "<p>Pentena</p>"
+    ]
+  },
+  {
+    "id": "klorofil-kim-osk-2019-q30",
+    "number": 30,
+    "type": "pilgan",
+    "stemHtml": "<p>Senyawa trikloroetena banyak dipakai sebagai bahan pembersih. Di antara pereaksi berikut yang dapat bereaksi dengan trikloroetena menghasilkan produk khiral adalah</p><p><em>Status kunci jawaban: belum tersedia (unknown).</em></p>",
+    "choices": [
+      "<p>H2</p>",
+      "<p>Br2</p>",
+      "<p>HCl</p>",
+      "<p>NaOH</p>",
+      "<p>NaCN OSK2019 Hal 7 B. Essay Soal-1. Mineral Dolomit (19 poin) Mineral dolomit mengandung campuran magnesium karbonat dan kalsium karbonat. Mineral ini memiliki banyak manfaat, di antaranya sebagai batu hias, sebagai sumber pembuatan magnesium oksida dan logam magnesium, serta di dalam aplikasi hortikultura bermanfaat untuk membantu menjaga pH media. Analisis kandungan dolomit dapat dilakukan menggunakan titrasi asam basa. Sebanyak 0,1000 g sampel dolomit dilarutkan di dalam 50,00 mL larutan HCl 0,1000 M. Selanjutnya kelebihan asam dalam larutan dititrasi dengan 32,55 mL larutan NaOH 0,0872 M. a. Tuliskan persamaan reaksi yang setara antara sampel dolomit dengan HCl, lengkap dengan fasanya. (4 poin) b. Tuliskan persamaan reaksi yang setara dalam titrasi HCl oleh NaOH. (2 poin) c. Hitung mol HCl yang bereaksi dengan sampel dolomit. (3 poin) d. Hitung massa magnesium karbonat (g) dalam sampel dolomit. (4 poin) e. Hitung persen mol magnesium karbonat dalam sampel dolomit. (3 poin) f. Hitung persen massa kalsium karbonat dalam sampel dolomit. (3 poin) Soal-2. Bauksit (18 poin) Bauksit adalah sumber alam untuk mendapatkan logam aluminium. Bauksit mengandung oksida aluminium(III) dan oksida besi(III). Untuk memisahkan kedua oksida tersebut, bauksit direaksikan dengan larutan NaOH panas. a. Oksida apa yang larut dalam larutan NaOH panas? Tuliskan persamaan reaksi setara pelarutan oksida tersebut (3 poin) Endapan yang terbentuk dari reaksi di atas dipisahkan dengan disaring dan ke dalam filtrat larutan basa tersebut, dialirkan gas karbon dioksida sehingga terbentuk endapan berupa koloid berwarna putih. Endapan yang terbentuk dari reaksi di atas dipisahkan dengan disaring dan ke dalam filtrat larutan basa tersebut, dialirkan gas karbon dioksida sehingga terbentuk endapan berupa koloid berwarna putih. Endapan ini bersifat amfoter dapat larut dalam larutan asam kuat juga dalam larutan basa kuat tanpa menghasilkan produk gas. b. Tuliskan rumus endapan koloid yang terbentuk dan tuliskan persamaan reaksi setara pelarutan endapat tersebut dalam asam kuat dan dalam basa kuat (5 poin) Endapan koloid tersebut disaring dan dibakar pada suhu tinggi untuk mendapatkan oksida aluminium(III). c. Tuliskan persamaan reaksi setara pembakaran endapan koloid tersebut. (2 poin) OSK2019 Hal 8 Oksida aluminium(III) dicampur dengan kriolit Na3AlF6 dan dilebur. Leburan ini dielektrolisis menggunakan elektroda grafit. Kriolit dapat dibuat dari natrium fluorida dan aluminium fluorida. d. Tuliskan persamaan reaksi setara elektrolisis leburan oksida aluminium(III) yang terjadi di katoda dan anoda (2 poin) e. Apa peran kriolit pada proses tersebut dan tuliskan persamaan reaksi pembuatan kriolit (2 poin) f. Hitung berapa ton bauksit yang diperlukan agar dihasilkan 1 ton aluminium dengan anggapan efisiensi proses 100% dan persen massa oksida aluminium(III) dalam bauksit adalah 90%. (4 poin) Soal-3. Gas Nitrogen Dioksida (22 poin) Gas nitrogen dioksida, NO2, bila dialirkan ke dalam air akan membentuk asam nitrat, HNO3, dan asam nitrit, HNO2. a. Tuliskan persamaan reaksi bila gas NO2 dialirkan ke dalam air. (2 poin) b. Hitung pH larutan yang diperoleh bila ke dalam 1 L air dialirkan sebanyak 2,3 g gas NO2. Diketahui nilai Ka HNO2 adalah 4 x104. (6 poin) c. Gambarkan struktur Lewis untuk NO2, NO2– dan NO3– beserta resonansinya, dan tentukan muatan formal N dan O pada masing-masing struktur. (14 poin) Soal-4. Produksi Asam Asetat dari Asetilena (17 poin) Asam asetat (CH3COOH) secara industri dapat dibuat dengan menggunakan bahan dasar gas etilena (C2H4). Langkah pertama, gas asetilena dioksidasi menjadi asetaldehida (CH3CHO) dengan katalis PdCl2–CuCl2. Kemudian oksidasi dilanjutkan dan asetaldehida dirubah menjadi asam asetat (CH3COOH) dengan menggunakan katalis Mn-(Asetat)2. Asam asetat yang terbentuk dilarutkan dalam air. a. Tuliskan dua tahapan reaksi perubahan asetilena menjadi asam asetat. (4 poin) Sebanyak 50 mol gas asetilena pada temperatur 27 oC dan tekanan 1,05 atm, dioksidasi bertahap dan diperoleh 1600 gram larutan asam asetat (larutan A) dengan kerapatan 1,055 g/cm3. Sebanyak 2,5 mL larutan A diambil dan ditambahkan air, sehingga diperoleh larutan sebanyak 1 L (larutan B). Nilai pH larutan B yang diperoleh adalah 3,20. Diketahui Ka CH3COOH (HAst) = 2 x 105 b. Hitung volume gas (L) asetilena yang digunakan untuk reaksi ini. (3 poin) c. Hitung konsentrasi molar dan persentase massa (% massa) asam asetat dalam larutan A. (6 poin) d. Hitung persen perolehan (% konversi) asetilena menjadi asam asetat. (4 poin) OSK2019 Hal 9 Soal-5 Reaksi 2-Bromobutana (14 poin) Senyawa 2-bromobutana jika direaksikan dengan KOH/C2H5OH panas akan dihasilkan tiga isomer butena (A), (B) dan (C). Jika produk yang paling kecil (A) diozonolisis, maka akan menjadi formaldehida dan aldehid lain dalam jumlah yang sama. Ozonolisis pada (B) dan (C) akan menghasilkan produk tunggal yang sama (D). Tentukan struktur molekul senyawa (A), (B), (C) dan (D) dan tuliskan semua persamaan reaksinya. SEMOGA BERHASIL OSK2019 Hal 10</p>"
+    ]
+  }
+]

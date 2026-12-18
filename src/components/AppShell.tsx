@@ -10,18 +10,19 @@ import { resetTour } from "@/lib/tour";
 import { useLocale } from "@/lib/i18n/LocaleContext";
 import { LocaleToggle } from "@/lib/i18n/LocaleToggle";
 import { OnboardingTour } from "@/components/OnboardingTour";
-import { isAdminEmail } from "@/data/spi-classes";
+import { authClient } from "@/lib/auth-client";
 import { logClientActivity, tkaFetchInit } from "@/lib/tka/client";
 import { cachedProfile } from "@/lib/tka/profileCache";
 import { ProfileAvatarMark } from "@/components/tka/ProfileAvatarMark";
 
 type Props = {
   email: string;
+  isAdmin?: boolean;
   onSignOut: () => void;
   children: React.ReactNode;
 };
 
-export function AppShell({ email, onSignOut, children }: Props) {
+export function AppShell({ email, isAdmin = false, onSignOut, children }: Props) {
   const pathname = usePathname();
   const { t } = useLocale();
   const [replayTour, setReplayTour] = useState(false);
@@ -31,7 +32,8 @@ export function AppShell({ email, onSignOut, children }: Props) {
   const lastPath = useRef<string | null>(null);
 
   async function signOut() {
-    await fetch("/api/tka/logout", tkaFetchInit({ method: "POST" }));
+    await fetch("/api/tka/logout", tkaFetchInit({ method: "POST" })).catch(() => undefined);
+    await authClient.signOut().catch(() => undefined);
     clearSession();
     onSignOut();
   }
@@ -60,7 +62,7 @@ export function AppShell({ email, onSignOut, children }: Props) {
     { href: "/materi", label: t("nav.materi") },
     { href: "/competitions", label: t("nav.competitions") },
     { href: "/calculator", label: t("nav.calculator") },
-    ...(isAdminEmail(email) ? [{ href: "/admin", label: t("nav.admin") }] : []),
+    ...(isAdmin ? [{ href: "/admin", label: t("nav.admin") }] : []),
   ];
 
   return (
