@@ -24,6 +24,9 @@ export default function HomePage() {
             <Link href="/materi" className="btn-secondary">
               {t("home.cta.materi")}
             </Link>
+            <Link href="/ielts" className="btn-secondary">
+              {t("home.cta.ielts")}
+            </Link>
             <Link href="/competitions" className="btn-secondary">
               {t("home.cta.comps")}
             </Link>
