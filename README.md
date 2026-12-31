@@ -6,7 +6,7 @@
 
 ![Pilar Compass home](docs/screenshots/02-home.png)
 
-Students at [Sekolah Pilar Indonesia](https://sekolah-pilar-indonesia.sch.id/) juggle competition deadlines, TKA practice, textbooks, IELTS prep, and university plans across too many ministry sites. Pilar Compass puts those tools in one gated school app: find open *ajang talenta*, practice TKA, OSN, and IELTS, browse official SIBI books, and see a transparent university match % with a short roadmap.
+Students at [Sekolah Pilar Indonesia](https://sekolah-pilar-indonesia.sch.id/) juggle competition deadlines, TKA practice, textbooks, IELTS and Digital SAT prep, and university plans across too many ministry sites. Pilar Compass puts those tools in one gated school app: find open *ajang talenta*, practice TKA, OSN, IELTS, and Digital SAT, browse official SIBI books, and see a transparent university match % with a short roadmap.
 
 It is built for **SPI Junior and Senior High**. The same codebase is meant to be copied. Change the school name, email domain, logo, and homerooms — then deploy on Vercel with your own domain.
 
@@ -18,6 +18,7 @@ It is built for **SPI Junior and Senior High**. The same codebase is meant to be
 | **TKA** | Short lessons and tryouts by grade track (6 / 9 / 12), with streaks, XP, and a class leaderboard |
 | **OSN** | Past OSK / OSP / OSN papers scored like a tryout, plus official ministry PDFs |
 | **IELTS** | Original Academic strategy guides, transcript-based listening drills, reading quizzes, and Writing/Speaking self-check sets |
+| **Digital SAT** | Original Reading & Writing and Math domain guides, adaptive-test strategy notes, and graded practice drills |
 | **Materials** | Grades 4–12 textbooks from [SIBI](https://buku.kemendikdasmen.go.id/) — PDFs stay on the ministry site |
 | **Calculator** | Kurikulum Merdeka scores → match % with visible weights and a roadmap (not official admissions) |
 | **Admin** | Homeroom rosters, activity, and TKA metrics for `admin@pilar.sch.id` |

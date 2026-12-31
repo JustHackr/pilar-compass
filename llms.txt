@@ -8,7 +8,7 @@
 - Repo: https://github.com/JustHackr/pilar-compass
 - License: MIT
 - Audience: SPI Junior & Senior High (email-domain gate; demo accepts `@pilar.sch.id`)
-- Modules: Competitions · TKA · OSN · IELTS · Materials · University calculator · Admin dashboard
+- Modules: Competitions · TKA · OSN · IELTS · Digital SAT · Materials · University calculator · Admin dashboard
 
 ## Docs
 - [README](README.md)

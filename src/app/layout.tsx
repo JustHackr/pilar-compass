@@ -13,7 +13,7 @@ const roboto = Roboto({
 export const metadata: Metadata = {
   title: `${SCHOOL.productName} · ${SCHOOL.name}`,
   description:
-    "Academic competition finder, TKA/OSN/IELTS practice, official textbooks, and a university match calculator for school students.",
+    "Academic competition finder, TKA/OSN/IELTS/SAT practice, official textbooks, and a university match calculator for school students.",
 };
 
 export default function RootLayout({
