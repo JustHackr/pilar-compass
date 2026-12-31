@@ -2069,3 +2069,61 @@ select.field-input {
   font-size: 13px;
   color: var(--navy);
 }
+
+.ielts-guide p {
+  margin: 0 0 16px;
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--heading);
+}
+
+.ielts-gap,
+.ielts-draft {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 16px 0;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.ielts-gap input,
+.ielts-draft textarea {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 12px 14px;
+  background: var(--white);
+  color: var(--ink);
+  font-weight: 400;
+}
+
+.ielts-draft textarea {
+  min-height: 180px;
+  resize: vertical;
+  line-height: 1.6;
+}
+
+.ielts-review,
+.ielts-rubric,
+.ielts-outline {
+  margin: 16px 0 24px;
+  padding-left: 20px;
+}
+
+.ielts-review li,
+.ielts-rubric li {
+  margin-bottom: 16px;
+}
+
+.ielts-rubric {
+  list-style: none;
+  padding-left: 0;
+}
+
+.ielts-rubric label {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  min-height: 44px;
+}

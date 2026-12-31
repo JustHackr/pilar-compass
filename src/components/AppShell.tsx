@@ -60,6 +60,8 @@ export function AppShell({ email, isAdmin = false, onSignOut, children }: Props)
     { href: "/tka", label: t("nav.tka") },
     { href: "/osn", label: t("nav.osn") },
     { href: "/materi", label: t("nav.materi") },
+    { href: "/ielts", label: t("nav.ielts") },
+    { href: "/sat", label: t("nav.sat") },
     { href: "/competitions", label: t("nav.competitions") },
     { href: "/calculator", label: t("nav.calculator") },
     ...(isAdmin ? [{ href: "/admin", label: t("nav.admin") }] : []),

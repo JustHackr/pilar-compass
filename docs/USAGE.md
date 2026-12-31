@@ -28,7 +28,7 @@ Switch **EN / ID** in the top bar. Most labels follow the language toggle; compe
 
 ## 3. Home
 
-Home is the launch pad: TKA, OSN, school materials, competitions, and the university match calculator.
+Home is the launch pad: TKA, OSN, school materials, IELTS, Digital SAT, competitions, and the university match calculator.
 
 ![Home](screenshots/02-home.png)
 
@@ -80,7 +80,27 @@ Refresh the catalog with `npm run materi:scrape`.
 
 ![Materials](screenshots/12-materi.png)
 
-## 7. Competitions
+## 7. Prepare for IELTS
+
+Original Academic IELTS notes and practice for Listening, Reading, Writing, Speaking, and foundations.
+
+1. Open **IELTS**.
+2. Pick a skill card.
+3. Read a strategy guide, then open a practice set.
+4. Listening sets are transcript-based, so no audio file is required.
+5. Use **Official free resources** on the IELTS hub for public partner sample tests.
+
+## 8. Prepare for Digital SAT
+
+Original Digital SAT notes and practice for Reading & Writing, Math, and test strategy.
+
+1. Open **SAT**.
+2. Pick Reading & Writing, Math, or Test Overview.
+3. Read a domain guide, then open a practice set.
+4. Math sets include multiple-choice and student-produced responses.
+5. Use **Official free resources** on the SAT hub for College Board, Khan Academy, and Desmos.
+
+## 9. Competitions
 
 Official Puspresnas *ajang talenta* (OSN, OPSI, FIKSI, LKS, FLS3N, debate, and other academic events). Sports (O2SN) are out of scope.
 
@@ -93,7 +113,7 @@ If the ministry site is down, the app uses the last saved snapshot. Refresh with
 
 ![Competitions](screenshots/13-competitions.png)
 
-## 8. University match calculator
+## 10. University match calculator
 
 Enter Kurikulum Merdeka scores (or upload a report photo for OCR), pick a target university, and get a **transparent match %** plus a short roadmap.
 
@@ -109,13 +129,13 @@ This is an illustrative heuristic with visible weights — **not** an official a
 
 ![Match result](screenshots/15-calculator-result.png)
 
-## 9. Profile
+## 11. Profile
 
 Open the avatar or pencil in the top bar. Students can edit display name, class, electives, and photo. Sign out from the same bar.
 
 ![Profile](screenshots/16-profile.png)
 
-## 10. Admin dashboard
+## 12. Admin dashboard
 
 Sign in as `admin@pilar.sch.id` (or the admin email you set in `src/config/school.ts`). You land on **Admin**.
 

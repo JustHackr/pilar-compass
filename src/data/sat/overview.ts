@@ -1,0 +1,88 @@
+import type { SatPracticeSet } from "./types";
+
+export const SAT_OVERVIEW_SETS: SatPracticeSet[] = [
+  {
+    id: "overview-format-quiz",
+    sectionId: "overview",
+    titleEn: "Overview drill · Format, scoring, and timing",
+    titleId: "Latihan overview · Format, skor, dan waktu",
+    ledeEn: "Check the Digital SAT structure, 400–1600 scoring, and pacing rules.",
+    ledeId: "Cek struktur Digital SAT, penilaian 400–1600, dan aturan ritme.",
+    questions: [
+      {
+        id: "ov-01",
+        type: "mcq",
+        stem: "How many sections does the Digital SAT have?",
+        choices: ["1", "2", "3", "4"],
+        answer: 1,
+        explanationEn: "The Digital SAT has Reading and Writing, then Math.",
+        explanationId: "Digital SAT punya Reading and Writing, lalu Math.",
+      },
+      {
+        id: "ov-02",
+        type: "mcq",
+        stem: "What is the total score range of the Digital SAT?",
+        choices: ["200–800", "400–1600", "1–36", "0–100"],
+        answer: 1,
+        explanationEn: "Each section is 200–800, so the total range is 400–1600.",
+        explanationId: "Setiap bagian 200–800, jadi rentang total 400–1600.",
+      },
+      {
+        id: "ov-03",
+        type: "mcq",
+        stem: "What happens in the second module of each section?",
+        choices: [
+          "It always repeats the first module.",
+          "It adapts based on performance in the first module.",
+          "It is optional.",
+          "It is untimed.",
+        ],
+        answer: 1,
+        explanationEn: "The second module is adaptive and depends on first-module performance.",
+        explanationId: "Modul kedua adaptif dan bergantung pada kinerja modul pertama.",
+      },
+      {
+        id: "ov-04",
+        type: "mcq",
+        stem: "Is there a guessing penalty on the Digital SAT?",
+        choices: [
+          "Yes, a quarter point is subtracted.",
+          "Yes, a half point is subtracted.",
+          "No, a wrong answer simply earns no credit.",
+          "Yes, but only on Math.",
+        ],
+        answer: 2,
+        explanationEn: "There is no guessing penalty. A wrong answer earns no credit.",
+        explanationId: "Tidak ada penalti menebak. Jawaban salah tidak mendapat kredit.",
+      },
+      {
+        id: "ov-05",
+        type: "mcq",
+        stem: "Where is a calculator available?",
+        choices: [
+          "Only during Reading and Writing",
+          "Throughout the Math section",
+          "Only on the last Math question",
+          "Nowhere on the Digital SAT",
+        ],
+        answer: 1,
+        explanationEn: "A calculator, including Desmos, is available throughout Math.",
+        explanationId: "Kalkulator, termasuk Desmos, tersedia sepanjang Math.",
+      },
+      {
+        id: "ov-06",
+        type: "mcq",
+        stem: "What should you do if a Reading and Writing item is taking much longer than a minute?",
+        choices: [
+          "Leave the module immediately.",
+          "Mark it and return later in the same module.",
+          "Skip the rest of the test.",
+          "Change every later answer.",
+        ],
+        answer: 1,
+        explanationEn: "You can mark a question and return to it before the current module ends.",
+        explanationId: "Kamu bisa menandai soal dan kembali sebelum modul saat ini berakhir.",
+      },
+    ],
+  },
+];
