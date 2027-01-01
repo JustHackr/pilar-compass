@@ -55,8 +55,10 @@ export function emptyOnboardedMe(email: string): TkaPublicMe {
     today: {
       lessonsCompleted: 0,
       tryoutsSubmitted: 0,
+      practiceCompleted: 0,
       xpEarned: 0,
       streakCounted: false,
+      boardPoints: 0,
     },
     monthXp: 0,
     monthScore: 0,
@@ -72,8 +74,10 @@ export function blankMe(email: string): TkaPublicMe {
     today: {
       lessonsCompleted: 0,
       tryoutsSubmitted: 0,
+      practiceCompleted: 0,
       xpEarned: 0,
       streakCounted: false,
+      boardPoints: 0,
     },
     monthXp: 0,
     monthScore: 0,

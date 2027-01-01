@@ -42,7 +42,7 @@ The **Admin** item in the nav only appears when you signed in as the admin email
 2. Pick a track card (for example SMA / Grade 12).
 3. Open a subject (Mathematics, Indonesian, English, or electives).
 4. Start a **lesson** for one skill, or a **tryout** paper when it is not marked coming soon.
-5. Open **Leaderboard** from the TKA hub to see class XP and streaks.
+5. Open **Leaderboard** from the TKA hub to see monthly points from TKA, OSN, IELTS, and Digital SAT, plus streaks. Higher-grade students earn reduced points on lower-grade TKA and OSN sets.
 
 ![Grade 12 TKA subjects](screenshots/06-tka-grade-12.png)
 
@@ -59,7 +59,7 @@ National Science Olympiad papers for SD, SMP, and SMA, plus official Puspresnas 
 1. Open **OSN**.
 2. Choose a level your track can see (admin / Grade 12 sees all three).
 3. Pick a subject, then open a past paper.
-4. Answer and score like a TKA tryout. Official PDFs open on the ministry site.
+4. Answer and score like a TKA tryout. A finished paper awards leaderboard points (scaled down if the paper is below your grade). Official PDFs open on the ministry site.
 
 ![OSN hub](screenshots/10-osn.png)
 
@@ -88,7 +88,8 @@ Original Academic IELTS notes and practice for Listening, Reading, Writing, Spea
 2. Pick a skill card.
 3. Read a strategy guide, then open a practice set.
 4. Listening sets are transcript-based, so no audio file is required.
-5. Use **Official free resources** on the IELTS hub for public partner sample tests.
+5. Finishing a practice set awards leaderboard points once per month.
+6. Use **Official free resources** on the IELTS hub for public partner sample tests.
 
 ## 8. Prepare for Digital SAT
 
@@ -98,7 +99,8 @@ Original Digital SAT notes and practice for Reading & Writing, Math, and test st
 2. Pick Reading & Writing, Math, or Test Overview.
 3. Read a domain guide, then open a practice set.
 4. Math sets include multiple-choice and student-produced responses.
-5. Use **Official free resources** on the SAT hub for College Board, Khan Academy, and Desmos.
+5. Finishing a practice set awards leaderboard points once per month.
+6. Use **Official free resources** on the SAT hub for College Board, Khan Academy, and Desmos.
 
 ## 9. Competitions
 

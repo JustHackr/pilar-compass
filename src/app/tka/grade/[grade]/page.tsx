@@ -7,6 +7,7 @@ import { PILIHAN_IPA_IDS, PILIHAN_IPS_IDS } from "@/data/tka/sources";
 import { useLocale } from "@/lib/i18n/LocaleContext";
 import { canAccessTrack, isTkaTrack } from "@/lib/tka/grade";
 import { useTkaMe } from "@/components/tka/TkaGate";
+import { GradeScaleNote } from "@/components/leaderboard/GradeScaleNote";
 
 function SubjectCards({
   grade,
@@ -80,6 +81,7 @@ export default function TkaGradePage() {
     <div className="page-wrap tka-page">
       <p className="eyebrow">{t("tka.hub.eyebrow")}</p>
       <h1>{t(`tka.track.${grade}`)}</h1>
+      <GradeScaleNote studentTrack={profile.tkaTrack} contentTrack={grade} />
 
       <h2 className="tka-section">{t("tka.wajib")}</h2>
       <SubjectCards

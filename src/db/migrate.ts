@@ -145,6 +145,7 @@ async function run() {
         "tka_tryout_attempts",
         "tka_skill_mastery",
         "tka_activity_events",
+        "tka_board_awards",
       ];
       for (const tbl of demoTables) {
         const res = await pool.query<{ email: string }>(`SELECT DISTINCT email FROM ${tbl} WHERE email LIKE $1`, [demoLike]);

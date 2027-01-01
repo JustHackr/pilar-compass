@@ -5,10 +5,11 @@ import { useEffect, useState } from "react";
 import { useParams } from "next/navigation";
 import { OsnHtml } from "@/components/osn/OsnHtml";
 import { useTkaMe } from "@/components/tka/TkaGate";
-import { canAccessOsnLevel, paperById, type OsnQuestion } from "@/data/osn/bank";
+import { canAccessOsnLevel, osnLevelTrack, paperById, type OsnQuestion } from "@/data/osn/bank";
 import { tkaFetchInit } from "@/lib/tka/client";
 import { useLocale } from "@/lib/i18n/LocaleContext";
 import type { OsnPaperScore } from "@/lib/osn/scoring";
+import { BoardAwardNote, GradeScaleNote } from "@/components/leaderboard/GradeScaleNote";
 
 export default function OsnPaperPage() {
   const { t } = useLocale();
@@ -21,7 +22,14 @@ export default function OsnPaperPage() {
   const [answers, setAnswers] = useState<Record<string, number>>({});
   const [started, setStarted] = useState(false);
   const [startAt] = useState(() => Date.now());
-  const [result, setResult] = useState<OsnPaperScore | null>(null);
+  const [result, setResult] = useState<
+    | (OsnPaperScore & {
+        boardPoints?: number;
+        boardDuplicate?: boolean;
+        gradeScalePercent?: number;
+      })
+    | null
+  >(null);
 
   const allowed =
     Boolean(paper) &&
@@ -96,6 +104,9 @@ export default function OsnPaperPage() {
       total: data.total,
       scorePercent: data.attempt.scorePercent,
       review: data.review,
+      boardPoints: data.boardPoints,
+      boardDuplicate: data.boardDuplicate,
+      gradeScalePercent: data.gradeScalePercent,
     });
     await reload();
   }
@@ -127,6 +138,10 @@ export default function OsnPaperPage() {
           {t("osn.questionCount", { n: questions.length })} · {t(`osn.format.${paper.format}`)}
         </p>
         <p className="tka-source">{t("osn.practiceNote")}</p>
+        <GradeScaleNote
+          studentTrack={me.profile?.tkaTrack}
+          contentTrack={osnLevelTrack(paper.level)}
+        />
         <button className="btn-primary" type="button" onClick={() => setStarted(true)}>
           {t("osn.startPaper")}
         </button>
@@ -145,6 +160,11 @@ export default function OsnPaperPage() {
           })}
         </h1>
         <p className="lede">{t("osn.finishedLede")}</p>
+        <BoardAwardNote
+          points={result.boardPoints}
+          duplicate={result.boardDuplicate}
+          percent={result.gradeScalePercent}
+        />
         <h2 className="tka-section">{t("osn.review")}</h2>
         <ul className="tka-skill-list">
           {result.review.map((item) => (

@@ -40,12 +40,16 @@ export function parseDb(raw: unknown): TkaDb {
   const parsed = (raw && typeof raw === "object" ? raw : {}) as Partial<TkaDb>;
   return {
     profiles: parsed.profiles ?? emptyDb().profiles,
-    daily: parsed.daily ?? [],
+    daily: (parsed.daily ?? []).map((row) => ({
+      ...row,
+      practiceCompleted: row.practiceCompleted ?? 0,
+    })),
     lessons: parsed.lessons ?? [],
     tryouts: parsed.tryouts ?? [],
     mastery: parsed.mastery ?? {},
     otps: parsed.otps ?? {},
     events: parsed.events ?? [],
+    boardAwards: parsed.boardAwards ?? [],
   };
 }
 
@@ -61,6 +65,7 @@ export function mergeWithDemo(saved: TkaDb, seed: TkaDb = demoDb()): TkaDb {
     mastery: { ...seed.mastery, ...saved.mastery },
     otps: { ...seed.otps, ...saved.otps },
     events: saved.events.length ? saved.events : seed.events,
+    boardAwards: saved.boardAwards,
   };
 }
 
@@ -110,8 +115,12 @@ async function ensureNormalizedTables(sql: import("postgres").Sql): Promise<void
     tryouts_submitted INTEGER NOT NULL DEFAULT 0,
     xp_earned INTEGER NOT NULL DEFAULT 0,
     streak_counted BOOLEAN NOT NULL DEFAULT FALSE,
+    practice_completed INTEGER NOT NULL DEFAULT 0,
+    board_points INTEGER,
     PRIMARY KEY (email, activity_date)
   )`;
+  await sql`ALTER TABLE tka_daily_activity ADD COLUMN IF NOT EXISTS practice_completed INTEGER NOT NULL DEFAULT 0`;
+  await sql`ALTER TABLE tka_daily_activity ADD COLUMN IF NOT EXISTS board_points INTEGER`;
   await sql`CREATE TABLE IF NOT EXISTS tka_lesson_attempts (
     id TEXT PRIMARY KEY,
     email TEXT NOT NULL,
@@ -146,6 +155,14 @@ async function ensureNormalizedTables(sql: import("postgres").Sql): Promise<void
     detail TEXT,
     meta JSONB
   )`;
+  await sql`CREATE TABLE IF NOT EXISTS tka_board_awards (
+    email TEXT NOT NULL,
+    month TEXT NOT NULL,
+    activity_key TEXT NOT NULL,
+    points INTEGER NOT NULL,
+    awarded_at TIMESTAMPTZ NOT NULL,
+    PRIMARY KEY (email, month, activity_key)
+  )`;
 }
 
 async function readPostgres(): Promise<TkaDb> {
@@ -153,11 +170,12 @@ async function readPostgres(): Promise<TkaDb> {
     await ensureNormalizedTables(sql);
     const db = emptyDb();
 
-    const [profiles, daily, lessons, tryouts, mastery, events] = await Promise.all([
+    const [profiles, daily, lessons, tryouts, mastery, events, awards] = await Promise.all([
       sql`SELECT email, display_name, age, tka_track, kelas, pilihan_ids, avatar_data_url,
                  onboarding_completed_at, streak_count, streak_last_date
           FROM tka_profiles`,
-      sql`SELECT email, activity_date, lessons_completed, tryouts_submitted, xp_earned, streak_counted
+      sql`SELECT email, activity_date, lessons_completed, tryouts_submitted, practice_completed,
+                 xp_earned, streak_counted, board_points
           FROM tka_daily_activity`,
       sql`SELECT id, email, skill_id, finished_at, xp, outcomes
           FROM tka_lesson_attempts ORDER BY finished_at ASC`,
@@ -167,6 +185,8 @@ async function readPostgres(): Promise<TkaDb> {
           FROM tka_skill_mastery`,
       sql`SELECT id, at, email, type, path, detail, meta
           FROM tka_activity_events ORDER BY at DESC LIMIT 400`,
+      sql`SELECT email, month, activity_key, points, awarded_at
+          FROM tka_board_awards`,
     ]);
 
     for (const r of profiles) {
@@ -192,8 +212,10 @@ async function readPostgres(): Promise<TkaDb> {
         date: String(r.activity_date),
         lessonsCompleted: Number(r.lessons_completed ?? 0),
         tryoutsSubmitted: Number(r.tryouts_submitted ?? 0),
+        practiceCompleted: Number(r.practice_completed ?? 0),
         xpEarned: Number(r.xp_earned ?? 0),
         streakCounted: Boolean(r.streak_counted),
+        ...(r.board_points == null ? {} : { boardPoints: Number(r.board_points) }),
       });
     }
 
@@ -246,6 +268,16 @@ async function readPostgres(): Promise<TkaDb> {
       });
     }
 
+    for (const r of awards) {
+      db.boardAwards.push({
+        email: String(r.email),
+        month: String(r.month),
+        activityKey: String(r.activity_key),
+        points: Number(r.points ?? 0),
+        awardedAt: new Date(r.awarded_at as string).toISOString(),
+      });
+    }
+
     return db;
   });
 }
@@ -281,15 +313,19 @@ async function writePostgres(db: TkaDb): Promise<void> {
       for (const d of db.daily) {
         await tx`
           INSERT INTO tka_daily_activity (
-            email, activity_date, lessons_completed, tryouts_submitted, xp_earned, streak_counted
+            email, activity_date, lessons_completed, tryouts_submitted, practice_completed,
+            xp_earned, streak_counted, board_points
           ) VALUES (
-            ${d.email}, ${d.date}, ${d.lessonsCompleted}, ${d.tryoutsSubmitted}, ${d.xpEarned}, ${d.streakCounted}
+            ${d.email}, ${d.date}, ${d.lessonsCompleted}, ${d.tryoutsSubmitted}, ${d.practiceCompleted ?? 0},
+            ${d.xpEarned}, ${d.streakCounted}, ${d.boardPoints ?? null}
           )
           ON CONFLICT (email, activity_date) DO UPDATE SET
             lessons_completed = excluded.lessons_completed,
             tryouts_submitted = excluded.tryouts_submitted,
+            practice_completed = excluded.practice_completed,
             xp_earned = excluded.xp_earned,
-            streak_counted = excluded.streak_counted
+            streak_counted = excluded.streak_counted,
+            board_points = excluded.board_points
         `;
       }
 
@@ -327,6 +363,14 @@ async function writePostgres(db: TkaDb): Promise<void> {
           INSERT INTO tka_activity_events (id, at, email, type, path, detail, meta)
           VALUES (${e.id}, ${e.at}, ${e.email}, ${e.type}, ${e.path ?? null}, ${e.detail ?? null}, ${e.meta ? tx.json(e.meta as never) : null})
           ON CONFLICT (id) DO NOTHING
+        `;
+      }
+
+      for (const award of db.boardAwards) {
+        await tx`
+          INSERT INTO tka_board_awards (email, month, activity_key, points, awarded_at)
+          VALUES (${award.email}, ${award.month}, ${award.activityKey}, ${award.points}, ${award.awardedAt})
+          ON CONFLICT (email, month, activity_key) DO NOTHING
         `;
       }
     });

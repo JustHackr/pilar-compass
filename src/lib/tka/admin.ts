@@ -1,7 +1,7 @@
 import { SPI_CLASSES, isAdminEmail, matchSpiClass, type SpiClass } from "@/data/spi-classes";
 import { ALL_TKA_SKILLS } from "@/data/tka/skills";
 import { TRYOUT_PACKS } from "@/data/tka/tryouts";
-import { monthlyActivityScore } from "./scoring";
+import { dailyBoardPoints } from "@/lib/leaderboard/points";
 import { persistToDisk, usesPostgres } from "./store";
 import type { ActivityEvent, TkaDb, TkaProfile } from "./types";
 import { wibDateStr } from "./wib";
@@ -124,7 +124,7 @@ export function buildAdminOverview(db: TkaDb) {
       .map((p) => {
         const score = monthDaily
           .filter((d) => d.email === p.email)
-          .reduce((s, d) => s + monthlyActivityScore(d), 0);
+          .reduce((s, d) => s + dailyBoardPoints(d), 0);
         const lastLesson = [...lessons].reverse().find((l) => l.email === p.email);
         const lastTryout = [...tryouts].reverse().find((t) => t.email === p.email);
         return {

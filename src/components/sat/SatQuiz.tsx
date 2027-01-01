@@ -1,19 +1,37 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import type { SatPracticeSet } from "@/data/sat/types";
 import { gradeSatQuestion, scoreSatSet, type SatGiven } from "@/lib/sat/scoring";
 import { useLocale } from "@/lib/i18n/LocaleContext";
+import { completeSatPractice, type BoardAwardPayload } from "@/lib/leaderboard/client";
+import { BoardAwardNote } from "@/components/leaderboard/GradeScaleNote";
+import { useTkaMe } from "@/components/tka/TkaGate";
 
 export function SatQuiz({ set }: { set: SatPracticeSet }) {
   const { t, locale } = useLocale();
+  const { reload } = useTkaMe();
   const questions = set.questions;
   const [index, setIndex] = useState(0);
   const [choice, setChoice] = useState<number | null>(null);
   const [text, setText] = useState("");
   const [phase, setPhase] = useState<"ask" | "feedback" | "done">("ask");
   const [answers, setAnswers] = useState<Record<string, SatGiven>>({});
+  const [award, setAward] = useState<BoardAwardPayload | null>(null);
   const question = questions[index];
+
+  useEffect(() => {
+    if (phase !== "done") return;
+    let cancelled = false;
+    void completeSatPractice({ setId: set.id, answers }).then(async (payload) => {
+      if (cancelled) return;
+      setAward(payload);
+      await reload();
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [answers, phase, reload, set.id]);
 
   if (!question && phase !== "done") return null;
 
@@ -54,6 +72,11 @@ export function SatQuiz({ set }: { set: SatPracticeSet }) {
             total: result.total,
           })}
         </p>
+        <BoardAwardNote
+          points={award?.boardPoints}
+          duplicate={award?.boardDuplicate}
+          percent={award?.gradeScalePercent}
+        />
         <ol className="ielts-review">
           {questions.map((q) => {
             const ok = gradeSatQuestion(q, answers[q.id]);

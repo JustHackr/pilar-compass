@@ -17,6 +17,7 @@ export default function IeltsHubPage() {
       <p className="eyebrow">{t("ielts.hub.eyebrow")}</p>
       <h1>{t("ielts.hub.title")}</h1>
       <p className="lede">{t("ielts.hub.lede")}</p>
+      <p className="tka-hint-line">{t("tka.board.lede")}</p>
 
       <div className="tka-grade-grid">
         {IELTS_SECTIONS.map((section) => (

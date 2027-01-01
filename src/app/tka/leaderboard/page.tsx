@@ -36,6 +36,7 @@ export default function TkaLeaderboardPage() {
     <div className="page-wrap tka-page">
       <p className="eyebrow">{t("tka.hub.eyebrow")}</p>
       <h1>{t("tka.leaderboard")}</h1>
+      <p className="lede">{t("tka.board.lede")}</p>
       <div className="tka-actions">
         <button
           type="button"
@@ -70,7 +71,9 @@ export default function TkaLeaderboardPage() {
                 <strong>{r.displayName}</strong>
                 <small> {r.kelas}</small>
               </span>
-              <span>{r.score}</span>
+              <span>
+                {r.score} {t("tka.board.points")}
+              </span>
               <span>🔥 {r.streakCount}</span>
             </li>
           ))}
