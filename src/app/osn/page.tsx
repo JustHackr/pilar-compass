@@ -22,6 +22,7 @@ export default function OsnHubPage() {
       <p className="eyebrow">{t("osn.hub.eyebrow")}</p>
       <h1>{t("osn.hub.title")}</h1>
       <p className="lede">{t("osn.hub.lede")}</p>
+      <p className="tka-hint-line">{t("tka.board.lede")}</p>
 
       <div className="tka-grade-grid">
         {levels.map((level) => {

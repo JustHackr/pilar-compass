@@ -23,6 +23,7 @@ import {
 } from "@/lib/tka/scoring";
 import { TkaStimulus } from "@/components/tka/TkaStimulus";
 import { useTkaMe } from "@/components/tka/TkaGate";
+import { BoardAwardNote, GradeScaleNote } from "@/components/leaderboard/GradeScaleNote";
 
 export default function TkaLessonPage() {
   const { t, locale } = useLocale();
@@ -59,6 +60,11 @@ export default function TkaLessonPage() {
   );
   const [saving, setSaving] = useState(false);
   const [saveError, setSaveError] = useState(false);
+  const [award, setAward] = useState<{
+    boardPoints?: number;
+    boardDuplicate?: boolean;
+    gradeScalePercent?: number;
+  } | null>(null);
 
   const currentId = queue[0];
   const question = currentId ? byId.get(currentId) : undefined;
@@ -133,6 +139,12 @@ export default function TkaLessonPage() {
         setPhase("done");
         return;
       }
+      const data = (await res.json()) as {
+        boardPoints?: number;
+        boardDuplicate?: boolean;
+        gradeScalePercent?: number;
+      };
+      setAward(data);
       await reload();
       setSaving(false);
       setPhase("done");
@@ -155,6 +167,11 @@ export default function TkaLessonPage() {
       <div className="page-wrap tka-page">
         <h1>{t("tka.lessonDone")}</h1>
         <p className="lede">XP +{xp + XP_LESSON_BONUS}</p>
+        <BoardAwardNote
+          points={award?.boardPoints}
+          duplicate={award?.boardDuplicate}
+          percent={award?.gradeScalePercent}
+        />
         {saveError ? <p className="field-error">{t("tka.lessonSaveError")}</p> : null}
         <div className="tka-actions">
           <button
@@ -185,6 +202,10 @@ export default function TkaLessonPage() {
       <p className="eyebrow">
         {locale === "id" ? skill.titleId : skill.titleEn}
       </p>
+      <GradeScaleNote
+        studentTrack={me.profile?.tkaTrack}
+        contentTrack={skill.track ?? "12"}
+      />
       <details className="tka-material">
         <summary>{t("tka.material")}</summary>
         <p>{locale === "id" ? skill.materialId : skill.materialEn}</p>

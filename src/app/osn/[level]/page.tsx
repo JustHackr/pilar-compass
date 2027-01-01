@@ -6,12 +6,14 @@ import {
   canAccessOsnLevel,
   isOsnLevel,
   officialBanksFor,
+  osnLevelTrack,
   paperCountFor,
   subjectsForLevel,
 } from "@/data/osn/bank";
 import { OSN_LEVELS } from "@/data/osn/types";
 import { useLocale } from "@/lib/i18n/LocaleContext";
 import { useTkaMe } from "@/components/tka/TkaGate";
+import { GradeScaleNote } from "@/components/leaderboard/GradeScaleNote";
 
 export default function OsnLevelPage() {
   const { t, locale } = useLocale();
@@ -42,6 +44,10 @@ export default function OsnLevelPage() {
       <p className="eyebrow">{t("osn.hub.eyebrow")}</p>
       <h1>{locale === "id" ? meta.labelId : meta.labelEn}</h1>
       <p className="lede">{t("osn.levelLede")}</p>
+      <GradeScaleNote
+        studentTrack={me.profile?.tkaTrack}
+        contentTrack={osnLevelTrack(level)}
+      />
 
       <h2 className="tka-section">{t("osn.courses")}</h2>
       <div className="tka-grade-grid">

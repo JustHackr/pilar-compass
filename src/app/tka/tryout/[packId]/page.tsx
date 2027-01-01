@@ -10,6 +10,7 @@ import { useLocale } from "@/lib/i18n/LocaleContext";
 import { isPg, type LessonCheck, type PgkAnswer } from "@/lib/tka/scoring";
 import { TkaStimulus } from "@/components/tka/TkaStimulus";
 import { useTkaMe } from "@/components/tka/TkaGate";
+import { BoardAwardNote, GradeScaleNote } from "@/components/leaderboard/GradeScaleNote";
 
 type Review = {
   id: string;
@@ -20,7 +21,7 @@ type Review = {
 
 export default function TkaTryoutPage() {
   const { t, locale } = useLocale();
-  const { reload } = useTkaMe();
+  const { me, reload } = useTkaMe();
   const params = useParams<{ packId: string }>();
   const pack = tryoutById(params.packId);
   const questions = useMemo(
@@ -42,6 +43,9 @@ export default function TkaTryoutPage() {
     correct: number;
     total: number;
     review: Review[];
+    boardPoints?: number;
+    boardDuplicate?: boolean;
+    gradeScalePercent?: number;
   } | null>(null);
   const [choice, setChoice] = useState<number | null>(null);
   const [pgk, setPgk] = useState<PgkAnswer>({});
@@ -102,6 +106,9 @@ export default function TkaTryoutPage() {
       correct: data.attempt.correct,
       total: data.attempt.total,
       review: data.review,
+      boardPoints: data.boardPoints,
+      boardDuplicate: data.boardDuplicate,
+      gradeScalePercent: data.gradeScalePercent,
     });
     await reload();
   }
@@ -119,6 +126,7 @@ export default function TkaTryoutPage() {
     return (
       <div className="page-wrap tka-page">
         <h1>{locale === "id" ? pack.titleId : pack.titleEn}</h1>
+        <GradeScaleNote studentTrack={me.profile?.tkaTrack} contentTrack={pack.track} />
         <p className="lede">
           {questions.length} soal ·{" "}
           {pack.kind === "official"
@@ -152,6 +160,11 @@ export default function TkaTryoutPage() {
             total: result.total,
           })}
         </h1>
+        <BoardAwardNote
+          points={result.boardPoints}
+          duplicate={result.boardDuplicate}
+          percent={result.gradeScalePercent}
+        />
         <h2 className="tka-section">{t("tka.review")}</h2>
         <ul className="tka-skill-list">
           {result.review.map((r, i) => (

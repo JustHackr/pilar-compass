@@ -1,9 +1,12 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import type { IeltsPracticeSet, IeltsQuestion } from "@/data/ielts/types";
 import { gradeIeltsQuestion, scoreIeltsSet, type IeltsGiven } from "@/lib/ielts/scoring";
 import { useLocale } from "@/lib/i18n/LocaleContext";
+import { completeIeltsPractice, type BoardAwardPayload } from "@/lib/leaderboard/client";
+import { BoardAwardNote } from "@/components/leaderboard/GradeScaleNote";
+import { useTkaMe } from "@/components/tka/TkaGate";
 
 const TFNG = ["TRUE", "FALSE", "NOT GIVEN"] as const;
 const YNNG = ["YES", "NO", "NOT GIVEN"] as const;
@@ -16,13 +19,28 @@ function labelsFor(question: IeltsQuestion): readonly string[] | null {
 
 export function IeltsQuiz({ set }: { set: IeltsPracticeSet }) {
   const { t, locale } = useLocale();
+  const { reload } = useTkaMe();
   const questions = set.questions ?? [];
   const [index, setIndex] = useState(0);
   const [choice, setChoice] = useState<number | null>(null);
   const [text, setText] = useState("");
   const [phase, setPhase] = useState<"ask" | "feedback" | "done">("ask");
   const [answers, setAnswers] = useState<Record<string, IeltsGiven>>({});
+  const [award, setAward] = useState<BoardAwardPayload | null>(null);
   const question = questions[index];
+
+  useEffect(() => {
+    if (phase !== "done") return;
+    let cancelled = false;
+    void completeIeltsPractice({ setId: set.id, answers }).then(async (payload) => {
+      if (cancelled) return;
+      setAward(payload);
+      await reload();
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [answers, phase, reload, set.id]);
 
   const given: IeltsGiven = useMemo(() => {
     if (!question) return null;
@@ -69,6 +87,11 @@ export function IeltsQuiz({ set }: { set: IeltsPracticeSet }) {
             total: result.total,
           })}
         </p>
+        <BoardAwardNote
+          points={award?.boardPoints}
+          duplicate={award?.boardDuplicate}
+          percent={award?.gradeScalePercent}
+        />
         <ol className="ielts-review">
           {questions.map((q) => {
             const ok = gradeIeltsQuestion(q, answers[q.id]);

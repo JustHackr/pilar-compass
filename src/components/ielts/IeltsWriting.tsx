@@ -3,13 +3,19 @@
 import { useState } from "react";
 import type { IeltsPracticeSet } from "@/data/ielts/types";
 import { useLocale } from "@/lib/i18n/LocaleContext";
+import { completeIeltsPractice, type BoardAwardPayload } from "@/lib/leaderboard/client";
+import { BoardAwardNote } from "@/components/leaderboard/GradeScaleNote";
+import { useTkaMe } from "@/components/tka/TkaGate";
 
 export function IeltsWriting({ set }: { set: IeltsPracticeSet }) {
   const { t, locale } = useLocale();
+  const { reload } = useTkaMe();
   const task = set.writing;
   const [draft, setDraft] = useState("");
   const [checked, setChecked] = useState<Record<number, boolean>>({});
   const [showOutline, setShowOutline] = useState(false);
+  const [award, setAward] = useState<BoardAwardPayload | null>(null);
+  const [saving, setSaving] = useState(false);
 
   if (!task) return null;
 
@@ -70,6 +76,28 @@ export function IeltsWriting({ set }: { set: IeltsPracticeSet }) {
           ))}
         </ol>
       ) : null}
+      <div className="tka-actions">
+        <button
+          type="button"
+          className="btn-primary"
+          disabled={saving || words < 40}
+          onClick={() => {
+            setSaving(true);
+            void completeIeltsPractice({ setId: set.id, complete: true }).then(async (payload) => {
+              setAward(payload);
+              setSaving(false);
+              await reload();
+            });
+          }}
+        >
+          {t("board.markComplete")}
+        </button>
+      </div>
+      <BoardAwardNote
+        points={award?.boardPoints}
+        duplicate={award?.boardDuplicate}
+        percent={award?.gradeScalePercent}
+      />
     </div>
   );
 }

@@ -37,6 +37,10 @@ export default function TkaHubPage() {
           <strong>{me.monthXp}</strong>
           <span>{t("tka.xpMonth")}</span>
         </div>
+        <div className="tka-stat">
+          <strong>{me.monthScore}</strong>
+          <span>{t("board.pointsMonth")}</span>
+        </div>
       </div>
 
       <div className="tka-actions">

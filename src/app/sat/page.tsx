@@ -17,6 +17,7 @@ export default function SatHubPage() {
       <p className="eyebrow">{t("sat.hub.eyebrow")}</p>
       <h1>{t("sat.hub.title")}</h1>
       <p className="lede">{t("sat.hub.lede")}</p>
+      <p className="tka-hint-line">{t("tka.board.lede")}</p>
 
       <div className="tka-grade-grid">
         {SAT_SECTIONS.map((section) => (

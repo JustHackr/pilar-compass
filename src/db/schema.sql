@@ -86,8 +86,15 @@ CREATE TABLE IF NOT EXISTS tka_daily_activity (
   tryouts_submitted INTEGER NOT NULL DEFAULT 0,
   xp_earned INTEGER NOT NULL DEFAULT 0,
   streak_counted BOOLEAN NOT NULL DEFAULT FALSE,
+  practice_completed INTEGER NOT NULL DEFAULT 0,
+  board_points INTEGER,
   PRIMARY KEY (email, activity_date)
 );
+
+ALTER TABLE tka_daily_activity
+  ADD COLUMN IF NOT EXISTS practice_completed INTEGER NOT NULL DEFAULT 0;
+ALTER TABLE tka_daily_activity
+  ADD COLUMN IF NOT EXISTS board_points INTEGER;
 
 CREATE INDEX IF NOT EXISTS idx_tka_daily_date ON tka_daily_activity(activity_date);
 
@@ -135,3 +142,12 @@ CREATE TABLE IF NOT EXISTS tka_activity_events (
 
 CREATE INDEX IF NOT EXISTS idx_tka_events_at ON tka_activity_events(at DESC);
 CREATE INDEX IF NOT EXISTS idx_tka_events_email ON tka_activity_events(email, at DESC);
+
+CREATE TABLE IF NOT EXISTS tka_board_awards (
+  email TEXT NOT NULL,
+  month TEXT NOT NULL,
+  activity_key TEXT NOT NULL,
+  points INTEGER NOT NULL,
+  awarded_at TIMESTAMPTZ NOT NULL,
+  PRIMARY KEY (email, month, activity_key)
+);

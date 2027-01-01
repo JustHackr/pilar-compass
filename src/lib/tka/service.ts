@@ -1,17 +1,34 @@
 import { randomUUID } from "node:crypto";
 import { questionById, questionsForSubject, skillById } from "@/data/tka/bank";
 import { tryoutById } from "@/data/tka/tryouts";
-import { paperById } from "@/data/osn/bank";
 import { loadOsnQuestions } from "@/lib/osn/loadQuestions";
 import { scoreOsnPaper } from "@/lib/osn/scoring";
 import { isPilihanId } from "@/data/tka/catalog";
+import { osnLevelTrack, paperById as osnPaperById } from "@/data/osn/bank";
+import { practiceById as ieltsPracticeById } from "@/data/ielts/bank";
+import { practiceById as satPracticeById } from "@/data/sat/bank";
 import type { OsnQuestion } from "@/data/osn/types";
+import type { IeltsGiven } from "@/lib/ielts/scoring";
+import { scoreIeltsSet } from "@/lib/ielts/scoring";
+import type { SatGiven } from "@/lib/sat/scoring";
+import { scoreSatSet } from "@/lib/sat/scoring";
+import {
+  BOARD_POINTS_IELTS,
+  BOARD_POINTS_LESSON,
+  BOARD_POINTS_OSN,
+  BOARD_POINTS_SAT,
+  BOARD_POINTS_STREAK,
+  BOARD_POINTS_TRYOUT,
+  dailyBoardPoints,
+  gradeScalePercent,
+  monthKeyFromDate,
+  scaleBoardPoints,
+} from "@/lib/leaderboard/points";
 import { matchSpiClass } from "@/data/spi-classes";
 import { isDemoSeedEmail, isHiddenLeaderboardName } from "./demo";
-import { isTkaTrack, normalizeKelas, type TkaTrack } from "./grade";
+import { canAccessTrack, isTkaTrack, normalizeKelas, type TkaTrack } from "./grade";
 import {
   gradeItem,
-  monthlyActivityScore,
   xpForOutcome,
   XP_LESSON_BONUS,
   type ItemOutcome,
@@ -50,8 +67,13 @@ function bumpDaily(
   daily: DailyActivity[],
   email: string,
   today: string,
-  patch: Partial<Pick<DailyActivity, "lessonsCompleted" | "tryoutsSubmitted" | "xpEarned" | "streakCounted">>,
-): void {
+  patch: Partial<
+    Pick<
+      DailyActivity,
+      "lessonsCompleted" | "tryoutsSubmitted" | "practiceCompleted" | "xpEarned" | "streakCounted"
+    >
+  >,
+): DailyActivity {
   let row = daily.find((d) => d.email === email && d.date === today);
   if (!row) {
     row = {
@@ -59,15 +81,99 @@ function bumpDaily(
       date: today,
       lessonsCompleted: 0,
       tryoutsSubmitted: 0,
+      practiceCompleted: 0,
       xpEarned: 0,
       streakCounted: false,
+      boardPoints: 0,
     };
     daily.push(row);
+  } else if (typeof row.boardPoints !== "number") {
+    row.boardPoints = dailyBoardPoints(row);
   }
   row.lessonsCompleted += patch.lessonsCompleted ?? 0;
   row.tryoutsSubmitted += patch.tryoutsSubmitted ?? 0;
+  row.practiceCompleted = (row.practiceCompleted ?? 0) + (patch.practiceCompleted ?? 0);
   row.xpEarned += patch.xpEarned ?? 0;
   if (patch.streakCounted) row.streakCounted = true;
+  return row;
+}
+
+type BoardAwardResult = {
+  boardPoints: number;
+  boardDuplicate: boolean;
+  gradeScalePercent: number;
+};
+
+function awardBoardPoints(
+  db: { daily: DailyActivity[]; boardAwards: { email: string; month: string; activityKey: string; points: number; awardedAt: string }[] },
+  input: {
+    email: string;
+    today: string;
+    activityKey: string;
+    basePoints: number;
+    studentTrack: TkaTrack;
+    contentTrack: TkaTrack | null;
+  },
+): BoardAwardResult {
+  const percent = gradeScalePercent(input.studentTrack, input.contentTrack);
+  const month = monthKeyFromDate(input.today);
+  const already = db.boardAwards.some(
+    (award) =>
+      award.email === input.email &&
+      award.month === month &&
+      award.activityKey === input.activityKey,
+  );
+  if (already) {
+    return { boardPoints: 0, boardDuplicate: true, gradeScalePercent: percent };
+  }
+  const points = scaleBoardPoints(input.basePoints, input.studentTrack, input.contentTrack);
+  db.boardAwards.push({
+    email: input.email,
+    month,
+    activityKey: input.activityKey,
+    points,
+    awardedAt: new Date().toISOString(),
+  });
+  const row = db.daily.find((d) => d.email === input.email && d.date === input.today);
+  if (row) {
+    if (typeof row.boardPoints !== "number") row.boardPoints = dailyBoardPoints(row);
+    row.boardPoints += points;
+  }
+  return { boardPoints: points, boardDuplicate: false, gradeScalePercent: percent };
+}
+
+function applyPracticeDay(
+  db: {
+    daily: DailyActivity[];
+    boardAwards: { email: string; month: string; activityKey: string; points: number; awardedAt: string }[];
+    profiles: Record<string, { streakCount: number; streakLastDate: string | null }>;
+  },
+  profile: { streakCount: number; streakLastDate: string | null },
+  email: string,
+  today: string,
+  patch: Partial<
+    Pick<DailyActivity, "lessonsCompleted" | "tryoutsSubmitted" | "practiceCompleted" | "xpEarned">
+  >,
+): void {
+  const existing = db.daily.find((d) => d.email === email && d.date === today);
+  const alreadyCounted = Boolean(existing?.streakCounted);
+  const streak = applyQualifyingActivity(
+    { streakCount: profile.streakCount, streakLastDate: profile.streakLastDate },
+    today,
+  );
+  profile.streakCount = streak.streakCount;
+  profile.streakLastDate = streak.streakLastDate;
+  bumpDaily(db.daily, email, today, { ...patch, streakCounted: true });
+  if (!alreadyCounted) {
+    awardBoardPoints(db, {
+      email,
+      today,
+      activityKey: `streak:${today}`,
+      basePoints: BOARD_POINTS_STREAK,
+      studentTrack: "12",
+      contentTrack: null,
+    });
+  }
 }
 
 export async function getProfile(email: string): Promise<TkaProfile | null> {
@@ -87,7 +193,7 @@ export async function publicMe(email: string, role: "admin" | "student" = "stude
     .reduce((s, d) => s + d.xpEarned, 0);
   const monthScore = db.daily
     .filter((d) => d.email === key && d.date.startsWith(monthPrefix))
-    .reduce((s, d) => s + monthlyActivityScore(d), 0);
+    .reduce((s, d) => s + dailyBoardPoints(d), 0);
   return {
     email: key,
     role,
@@ -95,8 +201,10 @@ export async function publicMe(email: string, role: "admin" | "student" = "stude
     today: {
       lessonsCompleted: todayRow?.lessonsCompleted ?? 0,
       tryoutsSubmitted: todayRow?.tryoutsSubmitted ?? 0,
+      practiceCompleted: todayRow?.practiceCompleted ?? 0,
       xpEarned: todayRow?.xpEarned ?? 0,
       streakCounted: todayRow?.streakCounted ?? false,
+      boardPoints: todayRow ? dailyBoardPoints(todayRow) : 0,
     },
     monthXp,
     monthScore,
@@ -261,16 +369,21 @@ export async function completeLesson(input: {
   return mutateStore((db) => {
     const profile = db.profiles[email];
     if (!profile?.onboardingCompletedAt) return { ok: false as const, error: "onboarding" };
-    const streak = applyQualifyingActivity(
-      { streakCount: profile.streakCount, streakLastDate: profile.streakLastDate },
-      today,
-    );
-    profile.streakCount = streak.streakCount;
-    profile.streakLastDate = streak.streakLastDate;
-    bumpDaily(db.daily, email, today, {
+    const contentTrack = skill.track ?? "12";
+    if (!canAccessTrack(profile.tkaTrack, contentTrack)) {
+      return { ok: false as const, error: "track" };
+    }
+    applyPracticeDay(db, profile, email, today, {
       lessonsCompleted: 1,
       xpEarned: serverXp,
-      streakCounted: true,
+    });
+    const award = awardBoardPoints(db, {
+      email,
+      today,
+      activityKey: `tka-lesson:${skill.id}`,
+      basePoints: BOARD_POINTS_LESSON,
+      studentTrack: profile.tkaTrack,
+      contentTrack,
     });
     db.lessons.push({
       id: randomUUID(),
@@ -289,10 +402,16 @@ export async function completeLesson(input: {
     pushEvent(db, {
       email,
       type: "lesson_complete",
-      detail: `${skill.id} · ${serverXp} XP · ${status}`,
-      meta: { skillId: skill.id, xp: serverXp, status },
+      detail: `${skill.id} · ${serverXp} XP · ${status} · ${award.boardPoints} pts`,
+      meta: { skillId: skill.id, xp: serverXp, status, boardPoints: award.boardPoints },
     });
-    return { ok: true as const, streakCount: profile.streakCount, xp: serverXp, status };
+    return {
+      ok: true as const,
+      streakCount: profile.streakCount,
+      xp: serverXp,
+      status,
+      ...award,
+    };
   });
 }
 
@@ -326,15 +445,17 @@ export async function submitTryout(input: {
   return mutateStore((db) => {
     const profile = db.profiles[email];
     if (!profile?.onboardingCompletedAt) return { ok: false as const, error: "onboarding" };
-    const streak = applyQualifyingActivity(
-      { streakCount: profile.streakCount, streakLastDate: profile.streakLastDate },
+    if (!canAccessTrack(profile.tkaTrack, pack.track)) {
+      return { ok: false as const, error: "track" };
+    }
+    applyPracticeDay(db, profile, email, today, { tryoutsSubmitted: 1 });
+    const award = awardBoardPoints(db, {
+      email,
       today,
-    );
-    profile.streakCount = streak.streakCount;
-    profile.streakLastDate = streak.streakLastDate;
-    bumpDaily(db.daily, email, today, {
-      tryoutsSubmitted: 1,
-      streakCounted: true,
+      activityKey: `tka-tryout:${pack.id}`,
+      basePoints: BOARD_POINTS_TRYOUT,
+      studentTrack: profile.tkaTrack,
+      contentTrack: pack.track,
     });
     const attempt = {
       id: randomUUID(),
@@ -350,10 +471,10 @@ export async function submitTryout(input: {
     pushEvent(db, {
       email,
       type: "tryout_submit",
-      detail: `${input.packId} · ${scorePercent}% (${correct}/${total})`,
-      meta: { packId: input.packId, scorePercent, correct, total },
+      detail: `${input.packId} · ${scorePercent}% (${correct}/${total}) · ${award.boardPoints} pts`,
+      meta: { packId: input.packId, scorePercent, correct, total, boardPoints: award.boardPoints },
     });
-    return { ok: true as const, attempt, streakCount: profile.streakCount, review };
+    return { ok: true as const, attempt, streakCount: profile.streakCount, review, ...award };
   });
 }
 
@@ -365,7 +486,7 @@ export async function submitOsnPaper(input: {
   questions?: OsnQuestion[];
 }) {
   const email = emailKey(input.email);
-  const paper = paperById(input.paperId);
+  const paper = osnPaperById(input.paperId);
   if (!paper) return { ok: false as const, error: "paper" };
   const questions = input.questions?.length ? input.questions : loadOsnQuestions(paper.id);
   if (questions.length === 0) return { ok: false as const, error: "questions" };
@@ -375,15 +496,18 @@ export async function submitOsnPaper(input: {
   return mutateStore((db) => {
     const profile = db.profiles[email];
     if (!profile?.onboardingCompletedAt) return { ok: false as const, error: "onboarding" };
-    const streak = applyQualifyingActivity(
-      { streakCount: profile.streakCount, streakLastDate: profile.streakLastDate },
+    const contentTrack = osnLevelTrack(paper.level);
+    if (!canAccessTrack(profile.tkaTrack, contentTrack)) {
+      return { ok: false as const, error: "track" };
+    }
+    applyPracticeDay(db, profile, email, today, { tryoutsSubmitted: 1 });
+    const award = awardBoardPoints(db, {
+      email,
       today,
-    );
-    profile.streakCount = streak.streakCount;
-    profile.streakLastDate = streak.streakLastDate;
-    bumpDaily(db.daily, email, today, {
-      tryoutsSubmitted: 1,
-      streakCounted: true,
+      activityKey: `osn:${paper.id}`,
+      basePoints: BOARD_POINTS_OSN,
+      studentTrack: profile.tkaTrack,
+      contentTrack,
     });
     const attempt = {
       id: randomUUID(),
@@ -399,10 +523,119 @@ export async function submitOsnPaper(input: {
     pushEvent(db, {
       email,
       type: "osn_paper",
-      detail: `${paper.title.slice(0, 160)} · ${scored.scorePercent}% (${scored.correct}/${scored.total})`,
-      meta: { paperId: paper.id, scorePercent: scored.scorePercent, correct: scored.correct, total: scored.total },
+      detail: `${paper.title.slice(0, 160)} · ${scored.scorePercent}% (${scored.correct}/${scored.total}) · ${award.boardPoints} pts`,
+      meta: {
+        paperId: paper.id,
+        scorePercent: scored.scorePercent,
+        correct: scored.correct,
+        total: scored.total,
+        boardPoints: award.boardPoints,
+      },
     });
-    return { ok: true as const, attempt, streakCount: profile.streakCount, ...scored };
+    return { ok: true as const, attempt, streakCount: profile.streakCount, ...scored, ...award };
+  });
+}
+
+function answersCoverQuestions(questionIds: string[], answers: Record<string, unknown> | undefined): boolean {
+  if (!answers || typeof answers !== "object") return false;
+  return questionIds.every((id) => answers[id] !== undefined && answers[id] !== null && answers[id] !== "");
+}
+
+export async function submitIeltsPractice(input: {
+  email: string;
+  setId: string;
+  answers?: Record<string, IeltsGiven>;
+  complete?: boolean;
+}) {
+  const email = emailKey(input.email);
+  const set = ieltsPracticeById(input.setId);
+  if (!set) return { ok: false as const, error: "set" };
+  const today = wibDateStr();
+
+  if (set.kind === "quiz") {
+    const questions = set.questions ?? [];
+    if (questions.length === 0) return { ok: false as const, error: "questions" };
+    if (!answersCoverQuestions(questions.map((q) => q.id), input.answers)) {
+      return { ok: false as const, error: "answers" };
+    }
+    const scored = scoreIeltsSet(questions, input.answers ?? {});
+    return mutateStore((db) => {
+      const profile = db.profiles[email];
+      if (!profile?.onboardingCompletedAt) return { ok: false as const, error: "onboarding" };
+      applyPracticeDay(db, profile, email, today, { practiceCompleted: 1 });
+      const award = awardBoardPoints(db, {
+        email,
+        today,
+        activityKey: `ielts:${set.id}`,
+        basePoints: BOARD_POINTS_IELTS,
+        studentTrack: profile.tkaTrack,
+        contentTrack: null,
+      });
+      pushEvent(db, {
+        email,
+        type: "ielts_practice",
+        detail: `${set.id} · ${scored.scorePercent}% (${scored.correct}/${scored.total}) · ${award.boardPoints} pts`,
+        meta: { setId: set.id, scorePercent: scored.scorePercent, boardPoints: award.boardPoints },
+      });
+      return { ok: true as const, ...scored, streakCount: profile.streakCount, ...award };
+    });
+  }
+
+  if (!input.complete) return { ok: false as const, error: "complete" };
+  return mutateStore((db) => {
+    const profile = db.profiles[email];
+    if (!profile?.onboardingCompletedAt) return { ok: false as const, error: "onboarding" };
+    applyPracticeDay(db, profile, email, today, { practiceCompleted: 1 });
+    const award = awardBoardPoints(db, {
+      email,
+      today,
+      activityKey: `ielts:${set.id}`,
+      basePoints: BOARD_POINTS_IELTS,
+      studentTrack: profile.tkaTrack,
+      contentTrack: null,
+    });
+    pushEvent(db, {
+      email,
+      type: "ielts_practice",
+      detail: `${set.id} · ${set.kind} · ${award.boardPoints} pts`,
+      meta: { setId: set.id, boardPoints: award.boardPoints },
+    });
+    return { ok: true as const, streakCount: profile.streakCount, ...award };
+  });
+}
+
+export async function submitSatPractice(input: {
+  email: string;
+  setId: string;
+  answers: Record<string, SatGiven>;
+}) {
+  const email = emailKey(input.email);
+  const set = satPracticeById(input.setId);
+  if (!set) return { ok: false as const, error: "set" };
+  if (!answersCoverQuestions(set.questions.map((q) => q.id), input.answers)) {
+    return { ok: false as const, error: "answers" };
+  }
+  const scored = scoreSatSet(set.questions, input.answers);
+  const today = wibDateStr();
+  return mutateStore((db) => {
+    const profile = db.profiles[email];
+    if (!profile?.onboardingCompletedAt) return { ok: false as const, error: "onboarding" };
+    applyPracticeDay(db, profile, email, today, { practiceCompleted: 1 });
+    const award = awardBoardPoints(db, {
+      email,
+      today,
+      activityKey: `sat:${set.id}`,
+      basePoints: BOARD_POINTS_SAT,
+      studentTrack: profile.tkaTrack,
+      contentTrack: null,
+    });
+    pushEvent(db, {
+      email,
+      type: "sat_practice",
+      detail: `${set.id} · ${scored.scorePercent}% (${scored.correct}/${scored.total}) · ${award.boardPoints} pts`,
+      meta: { setId: set.id, scorePercent: scored.scorePercent, boardPoints: award.boardPoints },
+    });
+    return { ok: true as const, ...scored, streakCount: profile.streakCount, ...award };
   });
 }
 
@@ -415,7 +648,7 @@ export async function leaderboard(scope: "school" | "class", kelas?: string) {
   const scores = new Map<string, number>();
   for (const row of db.daily) {
     if (!row.date.startsWith(monthPrefix)) continue;
-    scores.set(row.email, (scores.get(row.email) ?? 0) + monthlyActivityScore(row));
+    scores.set(row.email, (scores.get(row.email) ?? 0) + dailyBoardPoints(row));
   }
   const rows = Object.values(db.profiles)
     .filter((p) => p.onboardingCompletedAt)

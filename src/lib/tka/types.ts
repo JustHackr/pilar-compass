@@ -1,3 +1,4 @@
+import type { BoardAward } from "@/lib/leaderboard/points";
 import type { TkaTrack } from "@/lib/tka/grade";
 import type { ItemOutcome } from "@/lib/tka/scoring";
 
@@ -19,8 +20,10 @@ export type DailyActivity = {
   date: string;
   lessonsCompleted: number;
   tryoutsSubmitted: number;
+  practiceCompleted?: number;
   xpEarned: number;
   streakCounted: boolean;
+  boardPoints?: number;
 };
 
 export type LessonAttempt = {
@@ -73,8 +76,10 @@ export type TkaPublicMe = {
   today: {
     lessonsCompleted: number;
     tryoutsSubmitted: number;
+    practiceCompleted?: number;
     xpEarned: number;
     streakCounted: boolean;
+    boardPoints?: number;
   };
   monthXp: number;
   monthScore: number;
@@ -89,6 +94,7 @@ export type TkaDb = {
   mastery: Record<string, SkillMastery>;
   otps: Record<string, OtpRecord>;
   events: ActivityEvent[];
+  boardAwards: BoardAward[];
 };
 
 export function emptyDb(): TkaDb {
@@ -100,6 +106,7 @@ export function emptyDb(): TkaDb {
     mastery: {},
     otps: {},
     events: [],
+    boardAwards: [],
   };
 }
 
